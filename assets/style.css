@@ -861,6 +861,16 @@ body[data-accent="daiso"] .rank-badge.is-top {
     margin-top: 2px;
     font-size: 0.84rem;
     line-height: 1.3;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 5px;
+  }
+
+  .preview-price .price-krw,
+  .preview-price .price-usd {
+    display: inline;
+    margin-top: 0;
   }
 
   .col-rank {
