@@ -1,0 +1,296 @@
+/* olivrank — 데이터 로딩 및 표 렌더링 (외부 라이브러리 없음) */
+(function () {
+  "use strict";
+
+  var FILES = {
+    oliveyoung: "data/oliveyoung.json",
+    daiso: "data/daiso.json",
+    daisoWeekly: "data/daiso-weekly.json"
+  };
+
+  var state = {
+    page: document.body.getAttribute("data-page") || ""
+  };
+
+  function esc(value) {
+    return String(value == null ? "" : value).replace(/[&<>"']/g, function (ch) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch];
+    });
+  }
+
+  function won(value) {
+    if (typeof value !== "number" || isNaN(value)) return "";
+    return value.toLocaleString("ko-KR") + "원";
+  }
+
+  function formatUpdated(iso) {
+    if (!iso) return "업데이트 시각 확인 중";
+    var d = new Date(iso);
+    if (isNaN(d.getTime())) return String(iso);
+    try {
+      var parts = new Intl.DateTimeFormat("ko-KR", {
+        timeZone: "Asia/Seoul",
+        year: "numeric",
+        month: "long",
+        day: "numeric",
+        hour: "2-digit",
+        minute: "2-digit",
+        hour12: false
+      }).format(d);
+      return parts + " (KST)";
+    } catch (e) {
+      return String(iso);
+    }
+  }
+
+  function getJSON(url) {
+    return fetch(url, { cache: "no-cache" }).then(function (res) {
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      return res.json();
+    });
+  }
+
+  function setUpdated(scope, iso) {
+    var nodes = document.querySelectorAll('[data-updated="' + scope + '"]');
+    for (var i = 0; i < nodes.length; i++) {
+      nodes[i].textContent = formatUpdated(iso);
+      if (iso) nodes[i].setAttribute("datetime", iso);
+    }
+  }
+
+  function errorBox(message) {
+    return '<p class="state-msg">' + esc(message || "랭킹 데이터를 불러오지 못했습니다. 잠시 후 다시 확인해 주세요.") + "</p>";
+  }
+
+  function errorRow(colspan, message) {
+    return '<tr><td class="state-cell" colspan="' + colspan + '">' +
+      esc(message || "랭킹 데이터를 불러오지 못했습니다. 잠시 후 다시 확인해 주세요.") + "</td></tr>";
+  }
+
+  /* ---------- 홈: TOP 10 미리보기 ---------- */
+
+  function renderPreview(container, items, source) {
+    if (!container) return;
+    if (!items || !items.length) {
+      container.innerHTML = errorBox("표시할 랭킹 데이터가 없습니다.");
+      return;
+    }
+    var top = items.slice(0, 10);
+    var html = '<ol class="preview-list">';
+    for (var i = 0; i < top.length; i++) {
+      var it = top[i];
+      var nameText = source === "oliveyoung"
+        ? '<span class="brand">' + esc(it.brand) + "</span> " + esc(it.name)
+        : esc(it.name);
+      var nameHtml = it.url
+        ? '<a href="' + esc(it.url) + '" target="_blank" rel="noopener noreferrer">' + nameText + "</a>"
+        : nameText;
+      var price = won(it.price) + (it.price_range ? "~" : "");
+      html += '<li class="preview-item">' +
+        '<span class="preview-rank">' + esc(it.rank) + "</span>" +
+        '<span class="preview-name">' + nameHtml + "</span>" +
+        '<span class="preview-price">' + esc(price) + "</span>" +
+        "</li>";
+    }
+    html += "</ol>";
+    container.innerHTML = html;
+  }
+
+  function initHome() {
+    var oyBox = document.getElementById("oy-top10");
+    var dsBox = document.getElementById("ds-top10");
+
+    var oyReq = getJSON(FILES.oliveyoung).catch(function () { return null; });
+    var dsReq = getJSON(FILES.daiso).catch(function () { return null; });
+
+    Promise.all([oyReq, dsReq]).then(function (results) {
+      var oy = results[0];
+      var ds = results[1];
+
+      if (oy) renderPreview(oyBox, oy.items, "oliveyoung");
+      else if (oyBox) oyBox.innerHTML = errorBox();
+
+      if (ds) renderPreview(dsBox, ds.items, "daiso");
+      else if (dsBox) dsBox.innerHTML = errorBox();
+
+      var dates = [];
+      if (oy && oy.updated_at) dates.push(oy.updated_at);
+      if (ds && ds.updated_at) dates.push(ds.updated_at);
+      if (dates.length) {
+        dates.sort(function (a, b) { return new Date(b).getTime() - new Date(a).getTime(); });
+        setUpdated("home", dates[0]);
+      }
+    });
+  }
+
+  /* ---------- 올리브영 표 ---------- */
+
+  function oyRow(it) {
+    var tags = "";
+    if (it.flags && it.flags.length) {
+      tags = '<div class="tags">';
+      for (var i = 0; i < it.flags.length; i++) {
+        var f = it.flags[i];
+        tags += '<span class="tag' + (f === "세일" ? " tag-sale" : "") + '">' + esc(f) + "</span>";
+      }
+      tags += "</div>";
+    }
+    var nameHtml = it.url
+      ? '<a class="product-link" href="' + esc(it.url) + '" target="_blank" rel="noopener noreferrer">' + esc(it.name) + "</a>"
+      : esc(it.name);
+    var price = '<span class="price-now">' + esc(won(it.price) + (it.price_range ? "~" : "")) + "</span>" +
+      (it.list_price ? '<span class="price-list">' + esc(won(it.list_price)) + "</span>" : "");
+
+    return "<tr>" +
+      '<td class="col-rank"><span class="rank-badge' + (it.rank <= 3 ? " is-top" : "") + '">' + esc(it.rank) + "</span></td>" +
+      '<td class="col-brand">' + esc(it.brand) + "</td>" +
+      '<td class="col-name"><span class="brand-inline">' + esc(it.brand) + "</span>" + nameHtml + tags + "</td>" +
+      '<td class="col-price"><div class="price">' + price + "</div></td>" +
+      "</tr>";
+  }
+
+  function initOliveYoung() {
+    var body = document.getElementById("oy-body");
+    if (!body) return;
+    getJSON(FILES.oliveyoung).then(function (data) {
+      var items = data.items || [];
+      if (!items.length) {
+        body.innerHTML = errorRow(4, "표시할 랭킹 데이터가 없습니다.");
+        return;
+      }
+      var html = "";
+      for (var i = 0; i < items.length; i++) html += oyRow(items[i]);
+      body.innerHTML = html;
+      setUpdated("oliveyoung", data.updated_at);
+    }).catch(function () {
+      body.innerHTML = errorRow(4);
+    });
+  }
+
+  /* ---------- 다이소 표 ---------- */
+
+  function dsRow(it) {
+    var badges = "";
+    if (it.badges && it.badges.length) {
+      badges = '<div class="tags">';
+      for (var i = 0; i < it.badges.length; i++) {
+        var b = it.badges[i];
+        badges += '<span class="tag' + (b === "급상승" ? " tag-rising" : "") + '">' + esc(b) + "</span>";
+      }
+      badges += "</div>";
+    }
+
+    var metaParts = [];
+    if (typeof it.rating === "number") metaParts.push("평점 " + it.rating.toFixed(1));
+    if (it.reviews) metaParts.push("리뷰 " + it.reviews + "건");
+    if (it.purchase) metaParts.push(it.purchase);
+    if (it.viewers) metaParts.push(it.viewers);
+    var meta = metaParts.length ? '<div class="meta">' + esc(metaParts.join(" · ")) + "</div>" : "";
+
+    var nameHtml = it.url
+      ? '<a class="product-link" href="' + esc(it.url) + '" target="_blank" rel="noopener noreferrer">' + esc(it.name) + "</a>"
+      : esc(it.name);
+
+    return "<tr>" +
+      '<td class="col-rank"><span class="rank-badge' + (it.rank <= 3 ? " is-top" : "") + '">' + esc(it.rank) + "</span></td>" +
+      '<td class="col-name">' + nameHtml + badges + meta + "</td>" +
+      '<td class="col-price"><div class="price"><span class="price-now">' + esc(won(it.price)) + "</span></div></td>" +
+      "</tr>";
+  }
+
+  function initDaiso() {
+    var body = document.getElementById("ds-body");
+    if (!body) return;
+    var tabButtons = document.querySelectorAll("[data-daiso-tab]");
+    var note = document.getElementById("ds-tab-note");
+    var cache = {};
+
+    function render(kind) {
+      var data = cache[kind];
+      if (!data) {
+        body.innerHTML = errorRow(3);
+        return;
+      }
+      var items = data.items || [];
+      if (!items.length) {
+        body.innerHTML = errorRow(3, "표시할 랭킹 데이터가 없습니다.");
+        return;
+      }
+      var html = "";
+      for (var i = 0; i < items.length; i++) html += dsRow(items[i]);
+      body.innerHTML = html;
+      setUpdated("daiso", data.updated_at);
+      if (note) {
+        note.textContent = (kind === "weekly" ? "주간" : "일간") + " 랭킹 " + items.length + "개 상품";
+      }
+      for (var j = 0; j < tabButtons.length; j++) {
+        var btn = tabButtons[j];
+        btn.setAttribute("aria-pressed", btn.getAttribute("data-daiso-tab") === kind ? "true" : "false");
+      }
+    }
+
+    function select(kind) {
+      if (kind === "weekly" && !cache.weekly) {
+        // 주간 데이터가 아직 없으면 일간으로 되돌린다.
+        kind = "daily";
+      }
+      render(kind);
+      if (window.history && window.history.replaceState) {
+        var hash = kind === "weekly" ? "#weekly" : "#daily";
+        if (window.location.hash !== hash) {
+          window.history.replaceState(null, "", hash);
+        }
+      }
+    }
+
+    for (var i = 0; i < tabButtons.length; i++) {
+      (function (btn) {
+        btn.addEventListener("click", function () {
+          select(btn.getAttribute("data-daiso-tab"));
+        });
+      })(tabButtons[i]);
+    }
+
+    var dailyReq = getJSON(FILES.daiso).then(function (data) {
+      cache.daily = data;
+      return data;
+    }).catch(function () {
+      cache.daily = null;
+      return null;
+    });
+
+    var weeklyReq = getJSON(FILES.daisoWeekly).then(function (data) {
+      cache.weekly = data;
+      return data;
+    }).catch(function () {
+      cache.weekly = null;
+      return null;
+    });
+
+    Promise.all([dailyReq, weeklyReq]).then(function () {
+      var weeklyBtn = document.querySelector('[data-daiso-tab="weekly"]');
+      if (!cache.weekly && weeklyBtn) weeklyBtn.hidden = true;
+      var initial = window.location.hash === "#weekly" && cache.weekly ? "weekly" : "daily";
+      select(initial);
+      if (initial === "daily" && window.location.hash === "#weekly") {
+        // 주간 데이터가 없는데 #weekly로 들어온 경우 정리
+        if (window.history && window.history.replaceState) {
+          window.history.replaceState(null, "", "#daily");
+        }
+      }
+    });
+  }
+
+  /* ---------- 시작 ---------- */
+  function init() {
+    if (state.page === "home") initHome();
+    else if (state.page === "oliveyoung") initOliveYoung();
+    else if (state.page === "daiso") initDaiso();
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+})();
