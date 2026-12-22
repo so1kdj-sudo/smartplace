@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>한국여행 가볼 만한 곳 – 외국인 인기 여행지·로컬 맛집 카페 | olivrank</title>
+  <meta name="description" content="인스타그램에서 화제인 한국여행 가볼 만한 곳을 모았습니다. 외국인이 찾은 서울·부산 여행지와 한국인이 추천한 로컬 맛집·카페를 내 위치에서 가까운 순으로도 볼 수 있어요.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://so1kdj-sudo.github.io/smartplace/travel.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="olivrank">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="한국여행 가볼 만한 곳 – 외국인 인기 여행지·로컬 맛집 카페 | olivrank">
+  <meta property="og:description" content="인스타그램에서 화제인 한국여행 가볼 만한 곳. 외국인이 찾은 여행지와 한국인이 추천한 로컬 맛집·카페를 가까운 순으로도 볼 수 있어요.">
+  <meta property="og:url" content="https://so1kdj-sudo.github.io/smartplace/travel.html">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/app.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "한국여행 가볼 만한 곳은 어떻게 골랐나요?",
+        "acceptedAnswer": {"@type": "Answer", "text": "인스타그램의 공개 해시태그 게시물을 표본 조사해 게시물에 이름이 언급된 횟수와 좋아요를 기준으로 정리했습니다. 실제 방문자 수나 매출 순위는 아닙니다."}
+      },
+      {
+        "@type": "Question",
+        "name": "외국인 추천과 한국인 추천은 무엇이 다른가요?",
+        "acceptedAnswer": {"@type": "Answer", "text": "외국인 쪽은 #koreatravel 같은 영어 해시태그에서 많이 언급된 여행지를, 한국인 쪽은 #서울맛집 #서울카페 같은 한국어 해시태그에서 많이 언급된 로컬 맛집·카페를 모은 것입니다."}
+      },
+      {
+        "@type": "Question",
+        "name": "내 위치에서 가까운 순으로 보려면 어떻게 하나요?",
+        "acceptedAnswer": {"@type": "Answer", "text": "내 위치로 가까운 순 보기 버튼을 누르고 브라우저의 위치 권한을 허용하면 됩니다. 위치 정보는 기기 안에서만 사용하고 서버에 저장하지 않습니다."}
+      },
+      {
+        "@type": "Question",
+        "name": "거리는 어떤 기준인가요?",
+        "acceptedAnswer": {"@type": "Answer", "text": "가까운 순 정렬은 두 지점 사이의 직선거리 기준이며, 좌표는 지도 조회 기준의 대표 지점이라 실제 매장 위치와 조금 다를 수 있습니다."}
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-page="travel" data-accent="olive">
+  <a class="skip-link" href="#main">본문으로 바로가기</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html" aria-label="olivrank 홈"><span class="logo-mark" aria-hidden="true"></span>oliv<span class="logo-accent">rank</span></a>
+      <nav aria-label="주요 메뉴">
+        <ul class="nav">
+          <li><a href="index.html">홈</a></li>
+          <li><a href="oliveyoung.html">올리브영 랭킹</a></li>
+          <li><a href="daiso.html">다이소 랭킹</a></li>
+          <li><a href="travel.html" aria-current="page">한국여행</a></li>
+          <li><a href="about.html">소개</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="wrap">
+        <h1>한국여행 가볼 만한 곳 – 인스타 추천</h1>
+        <p class="lead">인스타그램에 올라온 외국인 여행자와 한국인의 추천을 모아 정리했습니다. 위치를 허용하면 내 주변에서 가까운 곳부터 보여 드려요.</p>
+        <p class="updated">업데이트: <strong><time data-updated="travel">확인 중</time></strong></p>
+      </div>
+    </section>
+
+    <section class="section" aria-label="위치 기반 추천">
+      <div class="wrap">
+        <div class="card location-card" id="geo-box">
+          <div class="location-copy">
+            <h2>내 위치에서 가까운 곳 보기</h2>
+            <p>위치를 허용하면 가까운 순으로 정렬하고 거리를 표시해 드려요. 위치 정보는 기기 안에서만 쓰고 저장하지 않습니다.</p>
+          </div>
+          <button class="btn geo-btn" type="button" id="geo-btn">내 위치로 가까운 순 보기</button>
+          <p class="geo-msg" id="geo-msg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="travel-foreign-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="travel-foreign-heading">외국인이 인스타에 올린 한국 여행지</h2>
+        </div>
+        <p class="travel-note">#koreatravel #koreatrip #seoultravel #busantravel #jejutravel 등 공개 게시물을 2026년 12월 22일에 표본 조사한 결과입니다. 실제 방문자 수가 아닌 인스타 언급 기준 순위입니다.</p>
+        <div class="travel-list" id="travel-foreign" aria-live="polite">
+          <p class="state-msg">여행지 목록을 불러오는 중입니다…</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="travel-korean-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="travel-korean-heading">한국인이 인스타에 추천한 로컬 맛집·카페</h2>
+        </div>
+        <p class="travel-note">#서울맛집 #부산맛집 #제주맛집 #서울카페 #연남동카페 등 한국어 해시태그 게시물에서 상호명이 언급된 로컬 맛집·카페입니다. 인스타 언급 기준 순위입니다.</p>
+        <div class="travel-list" id="travel-korean" aria-live="polite">
+          <p class="state-msg">여행지 목록을 불러오는 중입니다…</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="travel-faq-heading">
+      <div class="wrap prose">
+        <div class="card">
+          <h2 id="travel-faq-heading">한국여행 추천 자주 묻는 질문</h2>
+          <h3>한국여행 가볼 만한 곳은 어떻게 골랐나요?</h3>
+          <p>인스타그램의 공개 해시태그 게시물을 표본 조사해 게시물에 이름이 언급된 횟수와 좋아요를 기준으로 정리했습니다. 실제 방문자 수나 매출 순위는 아닙니다.</p>
+          <h3>외국인 추천과 한국인 추천은 무엇이 다른가요?</h3>
+          <p>외국인 쪽은 #koreatravel 같은 영어 해시태그에서 많이 언급된 여행지를, 한국인 쪽은 #서울맛집 #서울카페 같은 한국어 해시태그에서 많이 언급된 로컬 맛집·카페를 모은 것입니다.</p>
+          <h3>내 위치에서 가까운 순으로 보려면 어떻게 하나요?</h3>
+          <p>위의 "내 위치로 가까운 순 보기" 버튼을 누르고 브라우저의 위치 권한을 허용하면 됩니다. 위치 정보는 기기 안에서만 사용하고 서버에 저장하지 않습니다. 위치 권한이 없으면 GPS를 켜라는 안내가 표시됩니다.</p>
+          <h3>거리는 어떤 기준인가요?</h3>
+          <p>가까운 순 정렬은 두 지점 사이의 직선거리 기준이며, 좌표는 지도 조회 기준의 대표 지점이라 실제 매장 위치와 조금 다를 수 있습니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="travel-source-heading">
+      <div class="wrap">
+        <div class="card source-box">
+          <h2 id="travel-source-heading">조사 기준과 출처</h2>
+          <p>2026년 12월 22일 인스타그램 공개 게시물 107개를 읽고 정리했습니다. 순위는 표본 게시물에서 장소 이름이 언급된 횟수(동률이면 좋아요 합) 기준입니다.</p>
+          <p>원문 게시물 링크는 각 카드에 걸어 두었습니다. 게시물의 사진이나 글은 옮기지 않고 장소와 특징만 요약했습니다.</p>
+          <p>이 코너는 인스타그램과 무관한 비공식 정리이며, 게시물 내용은 시간이 지나면 달라질 수 있습니다.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="disclaimer">본 사이트는 올리브영·다이소와 무관한 비공식 정보 사이트입니다. 상품명·상표의 권리는 각 권리자에게 있습니다. 순위와 가격은 공개된 공식 페이지를 기준으로 하며, 실제와 다를 수 있습니다.</p>
+      <ul class="footer-links">
+        <li><a href="about.html">소개</a></li>
+        <li><a href="oliveyoung.html">올리브영 랭킹</a></li>
+        <li><a href="daiso.html">다이소 랭킹</a></li>
+        <li><a href="travel.html">한국여행</a></li>
+        <li><a href="privacy.html">개인정보처리방침</a></li>
+        <li><a href="contact.html">문의</a></li>
+      </ul>
+      <p class="copyright">© 2026 olivrank</p>
+    </div>
+  </footer>
+</body>
+</html>

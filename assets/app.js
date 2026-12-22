@@ -5,7 +5,8 @@
   var FILES = {
     oliveyoung: "data/oliveyoung.json",
     daiso: "data/daiso.json",
-    daisoWeekly: "data/daiso-weekly.json"
+    daisoWeekly: "data/daiso-weekly.json",
+    travel: "data/travel.json"
   };
 
   var state = {
@@ -281,11 +282,149 @@
     });
   }
 
+  /* ---------- 한국여행 ---------- */
+
+  var travelState = { foreign: [], korean: [], pos: null };
+
+  function haversine(lat1, lng1, lat2, lng2) {
+    var toRad = Math.PI / 180;
+    var R = 6371000;
+    var dLat = (lat2 - lat1) * toRad;
+    var dLng = (lng2 - lng1) * toRad;
+    var a = Math.sin(dLat / 2) * Math.sin(dLat / 2) +
+      Math.cos(lat1 * toRad) * Math.cos(lat2 * toRad) *
+      Math.sin(dLng / 2) * Math.sin(dLng / 2);
+    return 2 * R * Math.asin(Math.sqrt(a));
+  }
+
+  function fmtDist(m) {
+    if (m < 1000) return Math.max(10, Math.round(m / 10) * 10) + "m";
+    return (m / 1000).toFixed(1) + "km";
+  }
+
+  function travelDistance(it) {
+    if (!travelState.pos || typeof it.lat !== "number" || typeof it.lng !== "number") return null;
+    return haversine(travelState.pos.latitude, travelState.pos.longitude, it.lat, it.lng);
+  }
+
+  function travelSources(it) {
+    var src = it.sources || [];
+    var parts = [];
+    for (var i = 0; i < src.length && i < 2; i++) {
+      if (src[i].url) {
+        parts.push('<a href="' + esc(src[i].url) + '" target="_blank" rel="noopener noreferrer">' +
+          (src[i].date ? esc(src[i].date) : "인스타 게시물") + "</a>");
+      }
+    }
+    return parts.length ? " · 원문 " + parts.join(", ") : "";
+  }
+
+  function travelCard(it) {
+    var dist = travelDistance(it);
+    var chip = it.category ? '<span class="travel-chip">' + esc(it.category) + "</span>" : "";
+    var distHtml = dist == null ? "" : '<span class="travel-distance">' + esc(fmtDist(dist)) + "</span>";
+    return '<article class="travel-item">' +
+      '<div class="travel-rank" aria-hidden="true">' + esc(it.rank) + "</div>" +
+      '<div class="travel-main">' +
+        '<div class="travel-top"><h3 class="travel-name">' + esc(it.name) + "</h3>" + chip + distHtml + "</div>" +
+        '<p class="travel-region">' + esc(it.region) + "</p>" +
+        '<p class="travel-summary">' + esc(it.summary) + "</p>" +
+        '<p class="travel-meta">인스타 언급 ' + esc(it.mentions) + "회" + travelSources(it) + "</p>" +
+      "</div>" +
+      "</article>";
+  }
+
+  function renderTravel() {
+    var secs = ["foreign", "korean"];
+    for (var s = 0; s < secs.length; s++) {
+      var box = document.getElementById("travel-" + secs[s]);
+      if (!box) continue;
+      var items = travelState[secs[s]].slice();
+      if (!items.length) {
+        box.innerHTML = errorBox("여행지 데이터가 없습니다.");
+        continue;
+      }
+      if (travelState.pos) {
+        items.sort(function (a, b) {
+          var da = travelDistance(a), db = travelDistance(b);
+          return (da == null ? Infinity : da) - (db == null ? Infinity : db);
+        });
+      }
+      var html = "";
+      for (var i = 0; i < items.length; i++) html += travelCard(items[i]);
+      box.innerHTML = html;
+    }
+  }
+
+  function initTravel() {
+    var btn = document.getElementById("geo-btn");
+    var msg = document.getElementById("geo-msg");
+
+    function say(text) { if (msg) msg.textContent = text; }
+
+    function denyText() {
+      return "위치 권한이 꺼져 있어요. 기기와 브라우저 설정에서 GPS(위치)를 켜고 허용하면 가까운 추천 장소가 보여요.";
+    }
+
+    function onSuccess(pos) {
+      travelState.pos = pos.coords;
+      renderTravel();
+      say("가까운 순으로 정렬했어요. 카드의 숫자는 인스타 인기 순위이고, 거리는 직선거리예요.");
+      if (btn) btn.hidden = true;
+    }
+
+    function onError(err) {
+      var text = "위치를 확인할 수 없어요. GPS를 켜고 다시 시도해 주세요.";
+      if (err && err.code === 1) text = denyText();
+      else if (err && err.code === 3) text = "위치 확인이 오래 걸려요. GPS를 켜고 다시 시도해 주세요.";
+      say(text);
+    }
+
+    function requestGeo() {
+      if (!navigator.geolocation) { say("이 브라우저에서는 위치 기능을 사용할 수 없어요."); return; }
+      say("위치를 확인하는 중이에요…");
+      navigator.geolocation.getCurrentPosition(onSuccess, onError, {
+        enableHighAccuracy: false,
+        timeout: 10000,
+        maximumAge: 300000
+      });
+    }
+
+    if (btn) btn.addEventListener("click", requestGeo);
+
+    getJSON(FILES.travel).then(function (data) {
+      var sec = data.sections || {};
+      travelState.foreign = (sec.foreign && sec.foreign.items) || [];
+      travelState.korean = (sec.korean && sec.korean.items) || [];
+      setUpdated("travel", data.updated_at);
+      renderTravel();
+
+      if (!navigator.geolocation) {
+        if (btn) btn.hidden = true;
+        say("이 브라우저에서는 위치 기능을 사용할 수 없어요.");
+        return;
+      }
+      if (navigator.permissions && navigator.permissions.query) {
+        navigator.permissions.query({ name: "geolocation" }).then(function (status) {
+          if (status.state === "granted") requestGeo();
+          else if (status.state === "denied") say(denyText());
+          status.onchange = function () { if (status.state === "granted") requestGeo(); };
+        }).catch(function () {});
+      }
+    }).catch(function () {
+      var f = document.getElementById("travel-foreign");
+      var k = document.getElementById("travel-korean");
+      if (f) f.innerHTML = errorBox();
+      if (k) k.innerHTML = errorBox();
+    });
+  }
+
   /* ---------- 시작 ---------- */
   function init() {
     if (state.page === "home") initHome();
     else if (state.page === "oliveyoung") initOliveYoung();
     else if (state.page === "daiso") initDaiso();
+    else if (state.page === "travel") initTravel();
   }
 
   if (document.readyState === "loading") {

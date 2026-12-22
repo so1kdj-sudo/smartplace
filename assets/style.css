@@ -782,3 +782,148 @@ body[data-accent="daiso"] .rank-badge.is-top {
     padding: 8px;
   }
 }
+
+/* 한국여행 */
+.location-card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 20px;
+  padding: 20px 22px;
+}
+
+.location-copy h2 {
+  margin: 0 0 6px;
+  font-size: 1.15rem;
+}
+
+.location-copy p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.geo-btn {
+  flex: 0 0 auto;
+  cursor: pointer;
+}
+
+.geo-msg {
+  flex: 1 0 100%;
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.geo-msg:empty {
+  display: none;
+}
+
+.travel-note {
+  margin: 0 0 12px;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.travel-list {
+  display: grid;
+  gap: 10px;
+}
+
+.travel-item {
+  display: flex;
+  gap: 14px;
+  padding: 16px 18px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.travel-rank {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--oy-soft);
+  color: var(--oy);
+  font-weight: 800;
+  font-size: 0.95rem;
+}
+
+.travel-main {
+  min-width: 0;
+  flex: 1;
+}
+
+.travel-top {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.travel-name {
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.35;
+}
+
+.travel-chip {
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--oy-soft);
+  color: var(--oy);
+}
+
+.travel-distance {
+  margin-left: auto;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--ds);
+  white-space: nowrap;
+}
+
+.travel-region {
+  margin: 2px 0 6px;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.travel-summary {
+  margin: 0 0 8px;
+  font-size: 0.94rem;
+}
+
+.travel-meta {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
+.travel-meta a {
+  color: var(--muted);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+@media (max-width: 559px) {
+  .location-card {
+    align-items: stretch;
+  }
+
+  .geo-btn {
+    width: 100%;
+  }
+
+  .travel-item {
+    padding: 14px;
+    gap: 10px;
+  }
+}

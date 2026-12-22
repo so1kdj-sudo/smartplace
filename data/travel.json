@@ -1,0 +1,560 @@
+{
+  "updated_at": "2026-12-22T15:00:59+09:00",
+  "note": "인스타그램 해시태그 페이지 표본 조사 기준(2026-12-22). 순위는 '인스타 언급 기준'(표본 게시물에서 장소가 이름으로 언급된 게시물 수, 동률이면 출처 게시물들의 좋아요 합)이며 실제 방문자 수·매출 순위가 아님. 자세한 조사 메모는 work/olivrank-travel/travel-research.md.",
+  "sections": {
+    "foreign": {
+      "title": "외국인이 인스타에 올린 한국 여행지",
+      "note": "영어권 외국인 여행 계정 게시물 표본(해시태그 #koreatravel #koreatrip #travelkorea #visitkorea #seoultravel #busantravel #jejutravel 등)에서 언급된 장소. 순위는 인스타 언급 기준.",
+      "items": [
+        {
+          "rank": 1,
+          "name": "익선동 한옥거리",
+          "region": "서울 종로구 익선동",
+          "summary": "을지로와 종로 사이, 좁은 골목마다 한옥이 이어진 동네. 한옥을 개조한 카페·베이커리·소품숍이 모여 있어 '사진 찍기 좋은 골목'으로 가장 많이 언급됐다.",
+          "mentions": 7,
+          "sources": [
+            {
+              "url": "https://www.instagram.com/p/Dg9ERF7k-WO/",
+              "date": "2026-12-15"
+            },
+            {
+              "url": "https://www.instagram.com/p/DTrWK7WjPTq/",
+              "date": "2026-01-19"
+            }
+          ],
+          "lat": 37.5743576,
+          "lng": 126.9897757
+        },
+        {
+          "rank": 2,
+          "name": "카페 어니언 (안국·성수)",
+          "region": "서울 종로구 안국 / 성동구 성수",
+          "summary": "안국역 근처 한옥을 개조한 베이커리 카페. '서울에서 꼭 가야 할 카페' 목록에 반복해서 오르며, 성수점(Onion Cafe Seongsu)도 따로 언급됐다.",
+          "mentions": 6,
+          "sources": [
+            {
+              "url": "https://www.instagram.com/p/DUa1imDDZ1j/",
+              "date": "2026-02-06"
+            },
+            {
+              "url": "https://www.instagram.com/p/DHIDFRDoxO6/",
+              "date": "2025-03-13"
+            }
+          ],
+          "lat": 37.5447135,
+          "lng": 127.0582322
+        },
+        {
+          "rank": 3,
+          "name": "북촌한옥마을",
+          "region": "서울 종로구",
+          "summary": "경복궁·창덕궁 사이의 전통 한옥 골목. 외국인 코스에서 궁과 세트로 자주 등장하며 한복 입고 걷는 곳으로 소개된다.",
+          "mentions": 6,
+          "sources": [
+            {
+              "url": "https://www.instagram.com/p/DTaYKZuCDfu/",
+              "date": "2026-01-12"
+            },
+            {
+              "url": "https://www.instagram.com/p/DhB-hV-kqI5/",
+              "date": "2026-12-17"
+            }
+          ],
+          "lat": 37.5823919,
+          "lng": 126.9858648
+        },
+        {
+          "rank": 4,
+          "name": "경복궁",
+          "region": "서울 종로구",
+          "summary": "조선왕조의 법궁. '서울 1일 코스'에 거의 빠지지 않고, 수원 나들이와 묶어 한국 전통 명소의 대표로 등장한다.",
+          "mentions": 5,
+          "sources": [
+            {
+              "url": "https://www.instagram.com/p/DfXR0tHTjNb/",
+              "date": "2026-11-05"
+            },
+            {
+              "url": "https://www.instagram.com/p/DTaYKZuCDfu/",
+              "date": "2026-01-12"
+            }
+          ],
+          "lat": 37.579754,
+          "lng": 126.9766818
+        },
+        {
+          "rank": 5,
+          "name": "광안리 해변",
+          "region": "부산 수영구",
+          "summary": "광안대교 야경을 보는 해변. '부산 가면 꼭 가야 할 곳' 목록과 야간 코스에서 반복 언급된다.",
+          "mentions": 5,
+          "sources": [
+            {
+              "url": "https://www.instagram.com/p/DfXR0tHTjNb/",
+              "date": "2026-11-05"
+            },
+            {
+              "url": "https://www.instagram.com/p/DfXNzqIn5Js/",
+              "date": "2026-11-05"
+            }
+          ],
+          "lat": 35.1508879,
+          "lng": 129.1167806
+        },
+        {
+          "rank": 6,
+          "name": "은평한옥마을",
+          "region": "서울 은평구 진관동",
+          "summary": "북한산 아래 조성된 한옥 마을. 1인1잔·카페폭포 같은 '뷰 좋은 카페' 코스와 함께 소개된다.",
+          "mentions": 5,
+          "sources": [
+            {
+              "url": "https://www.instagram.com/p/DCG7vMbN4HF/",
+              "date": "2024-11-08"
+            },
+            {
+              "url": "https://www.instagram.com/p/DUa1imDDZ1j/",
+              "date": "2026-02-06"
+            }
+          ],
+          "lat": 37.6403575,
+          "lng": 126.9391281
+        },
+        {
+          "rank": 7,
+          "name": "청수당 베이커리",
+          "region": "서울 종로구 익선동",
+          "summary": "익선동의 한옥 카페. '서울 꼭 가볼 카페' 목록에 반복 등장하고, 외국인 맛집 목록에도 이름을 올렸다.",
+          "mentions": 5,
+          "sources": [
+            {
+              "url": "https://www.instagram.com/p/DUa1imDDZ1j/",
+              "date": "2026-02-06"
+            },
+            {
+              "url": "https://www.instagram.com/p/DHIDFRDoxO6/",
+              "date": "2025-03-13"
+            }
+          ],
+          "lat": 37.5743576,
+          "lng": 126.9897757
+        },
+        {
+          "rank": 8,
+          "name": "홍대",
+          "region": "서울 마포구",
+          "summary": "버스킹·쇼핑·K-컬처 거리. '서울 갈 만한 곳'과 '숙소 잡기 좋은 동네' 목록에 자주 나온다.",
+          "mentions": 4,
+          "sources": [
+            {
+              "url": "https://www.instagram.com/p/DUIb4f3iHWz/",
+              "date": "2026-01-30"
+            },
+            {
+              "url": "https://www.instagram.com/p/Dfs1XyeEjxJ/",
+              "date": "2026-11-14"
+            }
+          ],
+          "lat": 37.5503552,
+          "lng": 126.9254349
+        },
+        {
+          "rank": 9,
+          "name": "남산서울타워",
+          "region": "서울 용산구",
+          "summary": "남산 위의 전망 타워. 전망대와 한식당(HanCook), 남산 케이블카 코스로 소개된다.",
+          "mentions": 4,
+          "sources": [
+            {
+              "url": "https://www.instagram.com/p/DTaYKZuCDfu/",
+              "date": "2026-01-12"
+            },
+            {
+              "url": "https://www.instagram.com/p/DUIb4f3iHWz/",
+              "date": "2026-01-30"
+            }
+          ],
+          "lat": 37.5512692,
+          "lng": 126.9882959
+        },
+        {
+          "rank": 10,
+          "name": "명동",
+          "region": "서울 중구",
+          "summary": "쇼핑·환전·노점 음식이 모인 번화가. 1일 코스의 마지막 장소나 '숙소 잡기 좋은 동네'로 꼽힌다.",
+          "mentions": 4,
+          "sources": [
+            {
+              "url": "https://www.instagram.com/p/DUIb4f3iHWz/",
+              "date": "2026-01-30"
+            },
+            {
+              "url": "https://www.instagram.com/p/DetmAm_lmCY/",
+              "date": "2026-10-20"
+            }
+          ],
+          "lat": 37.5613134,
+          "lng": 126.9850861
+        },
+        {
+          "rank": 11,
+          "name": "감천문화마을",
+          "region": "부산 사하구",
+          "summary": "알록달록한 계단 마을. 부산 여행 게시물 대부분의 목록에 들어가는 대표 명소.",
+          "mentions": 4,
+          "sources": [
+            {
+              "url": "https://www.instagram.com/p/DfXNzqIn5Js/",
+              "date": "2026-11-05"
+            },
+            {
+              "url": "https://www.instagram.com/p/DhFbDPzH-YE/",
+              "date": "2026-12-18"
+            }
+          ],
+          "lat": 35.0963371,
+          "lng": 129.0087897
+        },
+        {
+          "rank": 12,
+          "name": "자갈치시장",
+          "region": "부산 중구",
+          "summary": "해산물 시장. 부산 먹거리·시장 코스에서 자주 언급된다.",
+          "mentions": 4,
+          "sources": [
+            {
+              "url": "https://www.instagram.com/p/DfXNzqIn5Js/",
+              "date": "2026-11-05"
+            },
+            {
+              "url": "https://www.instagram.com/p/DfLRODDCRqa/",
+              "date": "2026-11-01"
+            }
+          ],
+          "lat": 35.0967314,
+          "lng": 129.0309932
+        },
+        {
+          "rank": 13,
+          "name": "별마당 도서관 (COEX)",
+          "region": "서울 강남구 삼성동",
+          "summary": "코엑스 몰 안의 대형 도서관. '서울 실내 가볼 곳'과 강남 코스로 소개된다.",
+          "mentions": 3,
+          "sources": [
+            {
+              "url": "https://www.instagram.com/p/DfXR0tHTjNb/",
+              "date": "2026-11-05"
+            },
+            {
+              "url": "https://www.instagram.com/p/DUIb4f3iHWz/",
+              "date": "2026-01-30"
+            }
+          ],
+          "lat": 37.5101676,
+          "lng": 127.0600884
+        },
+        {
+          "rank": 14,
+          "name": "청계천",
+          "region": "서울 종로·중구",
+          "summary": "도심을 흐르는 물길 산책로. 도심 코스의 저녁 산책 장소로 소개된다.",
+          "mentions": 3,
+          "sources": [
+            {
+              "url": "https://www.instagram.com/p/DfXR0tHTjNb/",
+              "date": "2026-11-05"
+            },
+            {
+              "url": "https://www.instagram.com/p/DetmAm_lmCY/",
+              "date": "2026-10-20"
+            }
+          ],
+          "lat": 37.5722871,
+          "lng": 127.0367285
+        },
+        {
+          "rank": 15,
+          "name": "해운대 블루라인파크",
+          "region": "부산 해운대구",
+          "summary": "해안열차와 스카이캡슐을 타는 해안 관광열차. 해운대 해변과 묶여 부산 필수 코스로 소개된다.",
+          "mentions": 3,
+          "sources": [
+            {
+              "url": "https://www.instagram.com/p/DfXR0tHTjNb/",
+              "date": "2026-11-05"
+            },
+            {
+              "url": "https://www.instagram.com/p/DfXNzqIn5Js/",
+              "date": "2026-11-05"
+            }
+          ],
+          "lat": 35.1594,
+          "lng": 129.1634
+        }
+      ]
+    },
+    "korean": {
+      "title": "한국인이 인스타에 추천한 로컬 맛집·카페",
+      "note": "한국어 계정 게시물 표본(해시태그 #서울맛집 #부산맛집 #제주맛집 #서울카페 #연남동카페 #을지로맛집 #성수맛집 #제주맛집 #부산여행 등)에서 상호명이 언급된 로컬 맛집·카페. 순위는 인스타 언급 기준(표본 내 언급 게시물 수, 동률이면 출처 게시물 좋아요 합). 실제 평점·방문자 수 순위가 아님.",
+      "items": [
+        {
+          "rank": 1,
+          "name": "조앤도슨",
+          "region": "서울 마포구 연남동 / 종로구 광화문",
+          "category": "카페",
+          "summary": "프렌치토스트와 밀크티 조합으로 알려진 카페. 서울 카페·연남동 카페·프렌치토스트 리스트 세 곳에서 겹쳐 소개됐다.",
+          "mentions": 3,
+          "sources": [
+            {
+              "url": "https://www.instagram.com/p/DhKuKqSE-yz/",
+              "date": "2026-12-20"
+            },
+            {
+              "url": "https://www.instagram.com/p/DcLhrDyk7UV/",
+              "date": "2026-08-18"
+            },
+            {
+              "url": "https://www.instagram.com/p/DgXA5q4n5NI/",
+              "date": "2026-11-30"
+            }
+          ],
+          "lat": 37.5626596,
+          "lng": 126.9226107
+        },
+        {
+          "rank": 2,
+          "name": "팽페르뒤",
+          "region": "서울 마포구 연남동",
+          "category": "카페",
+          "summary": "화덕에서 구워내는 프렌치토스트로 꼽히는 연남동 카페. '연남동 카페 7곳'과 '프렌치토스트 맛집 6곳'에 모두 등장했다.",
+          "mentions": 2,
+          "sources": [
+            {
+              "url": "https://www.instagram.com/p/DcLhrDyk7UV/",
+              "date": "2026-08-18"
+            },
+            {
+              "url": "https://www.instagram.com/p/DgXA5q4n5NI/",
+              "date": "2026-11-30"
+            }
+          ],
+          "lat": 37.5626596,
+          "lng": 126.9226107
+        },
+        {
+          "rank": 3,
+          "name": "남산요이",
+          "region": "서울 용산구 용리단길",
+          "category": "맛집",
+          "summary": "용리단길의 일식 다이닝. 서로 다른 서울맛집 게시물 두 곳에서 소개됐다.",
+          "mentions": 2,
+          "sources": [
+            {
+              "url": "https://www.instagram.com/p/Db29K-7B6wj/",
+              "date": "2026-08-10"
+            },
+            {
+              "url": "https://www.instagram.com/p/DaDgw11TGbL/",
+              "date": "2026-06-27"
+            }
+          ],
+          "lat": 37.5301792,
+          "lng": 126.9716973
+        },
+        {
+          "rank": 4,
+          "name": "삼덕통닭 (신촌점·방이점)",
+          "region": "서울 서대문구 신촌 / 송파구 방이",
+          "category": "맛집",
+          "summary": "감자를 입혀 튀긴 '감자치킨'으로 화제가 된 통닭집. 게시물 좋아요 230만 개를 넘으며 표본에서 반응이 가장 컸다.",
+          "mentions": 1,
+          "sources": [
+            {
+              "url": "https://www.instagram.com/p/DWLpTO-E2-F/",
+              "date": "2026-03-22"
+            }
+          ],
+          "lat": 37.558786,
+          "lng": 126.9362576
+        },
+        {
+          "rank": 5,
+          "name": "팔계집 연남본점",
+          "region": "서울 마포구 연남동",
+          "category": "맛집",
+          "summary": "연남동 성미산로의 돼지고기·야장(야외 테이블) 맛집으로 소개된 곳.",
+          "mentions": 1,
+          "sources": [
+            {
+              "url": "https://www.instagram.com/p/DHVU0LGJmwf/",
+              "date": "2025-03-18"
+            }
+          ],
+          "lat": 37.5626374,
+          "lng": 126.9262649
+        },
+        {
+          "rank": 6,
+          "name": "오우피제리아",
+          "region": "부산 수영구 광안리",
+          "category": "맛집",
+          "summary": "광안리 인근의 피자·양식집. 부산맛집 게시물에서 높은 반응(좋아요 2.7만)을 얻었다.",
+          "mentions": 1,
+          "sources": [
+            {
+              "url": "https://www.instagram.com/p/DgFlm8EpKqo/",
+              "date": "2026-11-23"
+            }
+          ],
+          "lat": 35.1508879,
+          "lng": 129.1167806
+        },
+        {
+          "rank": 7,
+          "name": "우대포 마곡점",
+          "region": "서울 강서구 마곡",
+          "category": "맛집",
+          "summary": "마곡의 삼겹살·고기집으로 서울맛집 게시물에서 소개됐다.",
+          "mentions": 1,
+          "sources": [
+            {
+              "url": "https://www.instagram.com/p/DX04vVTzk3y/",
+              "date": "2026-05-02"
+            }
+          ],
+          "lat": 37.561163,
+          "lng": 126.8269213
+        },
+        {
+          "rank": 8,
+          "name": "블루하우스 온 더 스테어스",
+          "region": "부산 사하구 감천문화마을",
+          "category": "카페",
+          "summary": "감천문화마을 계단길의 뷰 카페. 부산여행 게시물에서 큰 반응(좋아요 2.2만)을 얻었다.",
+          "mentions": 1,
+          "sources": [
+            {
+              "url": "https://www.instagram.com/p/DguZ3DVtLAc/",
+              "date": "2026-12-09"
+            }
+          ],
+          "lat": 35.0963371,
+          "lng": 129.0087897
+        },
+        {
+          "rank": 9,
+          "name": "정식당",
+          "region": "부산 기장군 정관읍",
+          "category": "맛집",
+          "summary": "정관의 한정식집으로 부산맛집 게시물에서 소개됐다.",
+          "mentions": 1,
+          "sources": [
+            {
+              "url": "https://www.instagram.com/p/Dao2rntyR5D/",
+              "date": "2026-07-11"
+            }
+          ],
+          "lat": 35.3252645,
+          "lng": 129.1805235
+        },
+        {
+          "rank": 10,
+          "name": "닭궁뎅이 본점",
+          "region": "서울 종로구 안국(북촌)",
+          "category": "맛집",
+          "summary": "안국역 근처 닭강정집으로 서울맛집 게시물에서 소개됐다.",
+          "mentions": 1,
+          "sources": [
+            {
+              "url": "https://www.instagram.com/p/Dg4uqsSBKcI/",
+              "date": "2026-12-13"
+            }
+          ],
+          "lat": 37.5768371,
+          "lng": 126.9861959
+        },
+        {
+          "rank": 11,
+          "name": "헤이베르트",
+          "region": "서울 서초구 서래마을",
+          "category": "카페",
+          "summary": "서래마을의 브런치 카페. 계절 과일을 올린 프렌치토스트가 소개됐다.",
+          "mentions": 1,
+          "sources": [
+            {
+              "url": "https://www.instagram.com/p/DgXA5q4n5NI/",
+              "date": "2026-11-30"
+            }
+          ],
+          "lat": 37.4965895,
+          "lng": 126.9978778
+        },
+        {
+          "rank": 12,
+          "name": "크레뮤클럽",
+          "region": "서울 송파구 잠실",
+          "category": "카페",
+          "summary": "계절마다 바뀌는 프렌치토스트로 소개된 잠실 카페.",
+          "mentions": 1,
+          "sources": [
+            {
+              "url": "https://www.instagram.com/p/DgXA5q4n5NI/",
+              "date": "2026-11-30"
+            }
+          ],
+          "lat": 37.5127453,
+          "lng": 127.0973401
+        },
+        {
+          "rank": 13,
+          "name": "도치돌가든",
+          "region": "제주 제주시 애월읍",
+          "category": "맛집",
+          "summary": "제주 가성비 맛집 목록에 오른 애월 식당.",
+          "mentions": 1,
+          "sources": [
+            {
+              "url": "https://www.instagram.com/p/DZH_tDAD7Fi/",
+              "date": "2026-06-03"
+            }
+          ],
+          "lat": 33.45079,
+          "lng": 126.3752
+        },
+        {
+          "rank": 14,
+          "name": "달팽이식당",
+          "region": "제주 서귀포시 안덕면",
+          "category": "맛집",
+          "summary": "제주 가성비 맛집 목록에 오른 안덕 식당.",
+          "mentions": 1,
+          "sources": [
+            {
+              "url": "https://www.instagram.com/p/DZH_tDAD7Fi/",
+              "date": "2026-06-03"
+            }
+          ],
+          "lat": 33.27688,
+          "lng": 126.34925
+        },
+        {
+          "rank": 15,
+          "name": "제주산돼지",
+          "region": "부산 영도구",
+          "category": "맛집",
+          "summary": "영도의 제주산 돼지고기 전문점으로 부산맛집 게시물에서 소개됐다.",
+          "mentions": 1,
+          "sources": [
+            {
+              "url": "https://www.instagram.com/p/Dfizrf-Nkeo/",
+              "date": "2026-11-10"
+            }
+          ],
+          "lat": 35.0908,
+          "lng": 129.0678
+        }
+      ]
+    }
+  },
+  "coord_note": "좌표는 지도 조회 기준의 대표 지점(동네·역·매장)이며 실제 매장 위치와 조금 다를 수 있습니다. 가까운 순 정렬은 두 지점 사이의 직선거리 기준입니다."
+}
