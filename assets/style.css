@@ -856,6 +856,53 @@ body[data-accent="daiso"] .rank-badge.is-top {
 }
 
 /* 한국여행 */
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.photo-card {
+  margin: 0;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.photo-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.photo-card figcaption {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 10px 12px 12px;
+}
+
+.photo-card strong {
+  font-size: 0.96rem;
+  letter-spacing: -0.01em;
+}
+
+.photo-card span {
+  color: var(--muted);
+  font-size: 0.72rem;
+  line-height: 1.45;
+}
+
+.photo-card a {
+  color: var(--muted);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
 .location-card {
   display: flex;
   flex-wrap: wrap;
@@ -996,6 +1043,11 @@ body[data-accent="daiso"] .rank-badge.is-top {
 
   .travel-item {
     padding: 14px;
+    gap: 10px;
+  }
+
+  .photo-grid {
+    grid-template-columns: 1fr;
     gap: 10px;
   }
 }
