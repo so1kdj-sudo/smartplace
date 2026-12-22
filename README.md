@@ -70,7 +70,7 @@ Replacing only the `items` array and `updated_at` in each JSON file updates the 
 | `items[].rising` | Whether the product is marked rising |
 | `items[].flags` | Delivery labels (택배배송 / 매장픽업 / 오늘배송) |
 
-Product and brand names in the product JSON files are kept in Korean exactly as listed on the official store pages so they can be matched in-store. `assets/app.js` maps the Korean flag, badge, shipping, and metadata strings to English labels for display; the JSON values themselves are not changed.
+Product and brand names in the ranking JSON files remain in Korean exactly as published on the official store pages. `data/product-en.json` holds English display names (`brands`, `oliveyoung`, `daiso` maps) keyed by the original Korean strings, and the original Korean name is kept in each product link's hover `title`. `assets/app.js` uses that map plus label maps for flags, badges, shipping, and metadata; any missing key falls back to the original string. After a ranking refresh, run `python3 work/olivrank-tools/check_product_en.py` to list any new names or brands that need an English entry.
 
 ## Preview locally
 

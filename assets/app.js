@@ -6,7 +6,8 @@
     oliveyoung: "data/oliveyoung.json",
     daiso: "data/daiso.json",
     daisoWeekly: "data/daiso-weekly.json",
-    travel: "data/travel.json"
+    travel: "data/travel.json",
+    productEn: "data/product-en.json"
   };
 
   /* Display labels for Korean values kept verbatim in the product JSON files.
@@ -49,6 +50,33 @@
   var state = {
     page: document.body.getAttribute("data-page") || ""
   };
+
+  /* English display names for the Korean product/brand strings kept in the ranking JSON files. */
+  var productMap = { brands: {}, oliveyoung: {}, daiso: {} };
+
+  function loadProductMap() {
+    return getJSON(FILES.productEn).then(function (data) {
+      productMap = {
+        brands: (data && data.brands) || {},
+        oliveyoung: (data && data.oliveyoung) || {},
+        daiso: (data && data.daiso) || {}
+      };
+      return productMap;
+    }).catch(function () { return productMap; });
+  }
+
+  function brandEn(raw) {
+    if (raw == null) return "";
+    var key = String(raw);
+    return Object.prototype.hasOwnProperty.call(productMap.brands, key) ? productMap.brands[key] : key;
+  }
+
+  function nameEn(source, raw) {
+    if (raw == null) return "";
+    var key = String(raw);
+    var map = source === "oliveyoung" ? productMap.oliveyoung : productMap.daiso;
+    return map && Object.prototype.hasOwnProperty.call(map, key) ? map[key] : key;
+  }
 
   function esc(value) {
     return String(value == null ? "" : value).replace(/[&<>"']/g, function (ch) {
@@ -181,12 +209,13 @@
     var html = '<ol class="preview-list">';
     for (var i = 0; i < top.length; i++) {
       var it = top[i];
+      var displayName = nameEn(source, it.name);
       var nameText = source === "oliveyoung"
-        ? '<span class="brand">' + esc(it.brand) + "</span> " + esc(it.name)
-        : esc(it.name);
+        ? '<span class="brand">' + esc(brandEn(it.brand)) + "</span> " + esc(displayName)
+        : esc(displayName);
       var nameHtml = it.url
-        ? '<a href="' + esc(it.url) + '" target="_blank" rel="noopener noreferrer">' + nameText + "</a>"
-        : nameText;
+        ? '<a href="' + esc(it.url) + '" target="_blank" rel="noopener noreferrer" title="' + esc(it.name) + '">' + nameText + "</a>"
+        : '<span title="' + esc(it.name) + '">' + nameText + "</span>";
       var price = won(it.price) + (it.price_range ? "~" : "");
       html += '<li class="preview-item">' +
         '<span class="preview-rank">' + esc(it.rank) + "</span>" +
@@ -204,8 +233,9 @@
 
     var oyReq = getJSON(FILES.oliveyoung).catch(function () { return null; });
     var dsReq = getJSON(FILES.daiso).catch(function () { return null; });
+    var mapReq = loadProductMap();
 
-    Promise.all([oyReq, dsReq]).then(function (results) {
+    Promise.all([oyReq, dsReq, mapReq]).then(function (results) {
       var oy = results[0];
       var ds = results[1];
 
@@ -228,6 +258,8 @@
   /* ---------- Olive Young table ---------- */
 
   function oyRow(it) {
+    var brand = brandEn(it.brand);
+    var displayName = nameEn("oliveyoung", it.name);
     var tags = "";
     if (it.flags && it.flags.length) {
       tags = '<div class="tags">';
@@ -238,15 +270,15 @@
       tags += "</div>";
     }
     var nameHtml = it.url
-      ? '<a class="product-link" href="' + esc(it.url) + '" target="_blank" rel="noopener noreferrer">' + esc(it.name) + "</a>"
-      : esc(it.name);
+      ? '<a class="product-link" href="' + esc(it.url) + '" target="_blank" rel="noopener noreferrer" title="' + esc(it.name) + '">' + esc(displayName) + "</a>"
+      : '<span class="product-link" title="' + esc(it.name) + '">' + esc(displayName) + "</span>";
     var price = '<span class="price-now">' + esc(won(it.price) + (it.price_range ? "~" : "")) + "</span>" +
       (it.list_price ? '<span class="price-list">' + esc(won(it.list_price)) + "</span>" : "");
 
     return "<tr>" +
       '<td class="col-rank"><span class="rank-badge' + (it.rank <= 3 ? " is-top" : "") + '">' + esc(it.rank) + "</span></td>" +
-      '<td class="col-brand">' + esc(it.brand) + "</td>" +
-      '<td class="col-name"><span class="brand-inline">' + esc(it.brand) + "</span>" + nameHtml + tags + "</td>" +
+      '<td class="col-brand">' + esc(brand) + "</td>" +
+      '<td class="col-name"><span class="brand-inline">' + esc(brand) + "</span>" + nameHtml + tags + "</td>" +
       '<td class="col-price"><div class="price">' + price + "</div></td>" +
       "</tr>";
   }
@@ -254,7 +286,8 @@
   function initOliveYoung() {
     var body = document.getElementById("oy-body");
     if (!body) return;
-    getJSON(FILES.oliveyoung).then(function (data) {
+    Promise.all([getJSON(FILES.oliveyoung), loadProductMap()]).then(function (results) {
+      var data = results[0];
       var items = data.items || [];
       if (!items.length) {
         body.innerHTML = errorRow(4, "No ranking data to display.");
@@ -272,6 +305,7 @@
   /* ---------- Daiso table ---------- */
 
   function dsRow(it) {
+    var displayName = nameEn("daiso", it.name);
     var badges = "";
     if (it.badges && it.badges.length) {
       badges = '<div class="tags">';
@@ -290,8 +324,8 @@
     var meta = metaParts.length ? '<div class="meta">' + esc(metaParts.join(" · ")) + "</div>" : "";
 
     var nameHtml = it.url
-      ? '<a class="product-link" href="' + esc(it.url) + '" target="_blank" rel="noopener noreferrer">' + esc(it.name) + "</a>"
-      : esc(it.name);
+      ? '<a class="product-link" href="' + esc(it.url) + '" target="_blank" rel="noopener noreferrer" title="' + esc(it.name) + '">' + esc(displayName) + "</a>"
+      : '<span class="product-link" title="' + esc(it.name) + '">' + esc(displayName) + "</span>";
 
     return "<tr>" +
       '<td class="col-rank"><span class="rank-badge' + (it.rank <= 3 ? " is-top" : "") + '">' + esc(it.rank) + "</span></td>" +
@@ -368,8 +402,9 @@
       cache.weekly = null;
       return null;
     });
+    var mapReq = loadProductMap();
 
-    Promise.all([dailyReq, weeklyReq]).then(function () {
+    Promise.all([dailyReq, weeklyReq, mapReq]).then(function () {
       var weeklyBtn = document.querySelector('[data-daiso-tab="weekly"]');
       if (!cache.weekly && weeklyBtn) weeklyBtn.hidden = true;
       var initial = window.location.hash === "#weekly" && cache.weekly ? "weekly" : "daily";
@@ -615,9 +650,10 @@
     return rows;
   }
 
-  function itemLink(name, url) {
-    if (!url) return esc(name);
-    return '<a href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">' + esc(name) + "</a>";
+  function itemLink(name, url, source) {
+    var display = nameEn(source || "daiso", name);
+    if (!url) return '<span title="' + esc(name) + '">' + esc(display) + "</span>";
+    return '<a href="' + esc(url) + '" target="_blank" rel="noopener noreferrer" title="' + esc(name) + '">' + esc(display) + "</a>";
   }
 
   function latestIso(list) {
@@ -684,7 +720,7 @@
 
     var brandMap = {};
     for (var k = 0; k < items.length; k++) {
-      var b = items[k].brand || "Brand not listed";
+      var b = brandEn(items[k].brand) || "Brand not listed";
       if (!brandMap[b]) brandMap[b] = { brand: b, count: 0, best: Infinity };
       brandMap[b].count++;
       if (isNum(items[k].rank) && items[k].rank < brandMap[b].best) brandMap[b].best = items[k].rank;
@@ -719,8 +755,8 @@
       html += '<h3 class="insight-sub">Highest and Lowest Priced Products</h3>' +
         '<table class="insight-table"><caption class="sr-only">Olive Young Top 100 highest and lowest priced products</caption>' +
         '<thead><tr><th>Type</th><th class="rank-num">Rank</th><th>Brand &amp; Product</th><th class="num">Sale Price</th></tr></thead><tbody>' +
-        '<tr><td>Highest</td><td class="rank-num">No. ' + esc(maxItem.rank) + '</td><td><strong>' + esc(maxItem.brand) + "</strong> " + itemLink(maxItem.name, maxItem.url) + '</td><td class="num">' + esc(won(maxItem.price)) + "</td></tr>" +
-        '<tr><td>Lowest</td><td class="rank-num">No. ' + esc(minItem.rank) + '</td><td><strong>' + esc(minItem.brand) + "</strong> " + itemLink(minItem.name, minItem.url) + '</td><td class="num">' + esc(won(minItem.price)) + "</td></tr>" +
+        '<tr><td>Highest</td><td class="rank-num">No. ' + esc(maxItem.rank) + '</td><td><strong>' + esc(brandEn(maxItem.brand)) + "</strong> " + itemLink(maxItem.name, maxItem.url, "oliveyoung") + '</td><td class="num">' + esc(won(maxItem.price)) + "</td></tr>" +
+        '<tr><td>Lowest</td><td class="rank-num">No. ' + esc(minItem.rank) + '</td><td><strong>' + esc(brandEn(minItem.brand)) + "</strong> " + itemLink(minItem.name, minItem.url, "oliveyoung") + '</td><td class="num">' + esc(won(minItem.price)) + "</td></tr>" +
         "</tbody></table>";
     }
 
@@ -795,7 +831,7 @@
       html += '<div class="rising-box" tabindex="0" role="region" aria-label="Rising products list"><ol class="rising-list">';
       for (var r = 0; r < rising.length; r++) {
         var ri = rising[r];
-        html += '<li><span class="rising-rank">No. ' + esc(ri.rank) + '</span><span>' + itemLink(ri.name, ri.url) + '</span><span class="rising-price">' + esc(won(ri.price)) + "</span></li>";
+        html += '<li><span class="rising-rank">No. ' + esc(ri.rank) + '</span><span>' + itemLink(ri.name, ri.url, "daiso") + '</span><span class="rising-price">' + esc(won(ri.price)) + "</span></li>";
       }
       html += "</ol></div>";
       html += '<p class="insight-note">Listed in rank order; scroll within the box to see them all.</p>';
@@ -852,7 +888,7 @@
     for (var t = 0; t < topWeekly.length; t++) {
       var w = topWeekly[t];
       var d = dItems.length ? dailyMap[normName(w.name)] : null;
-      html += '<tr><td class="rank-num">No. ' + esc(w.rank) + '</td><td>' + itemLink(w.name, w.url) + '</td><td class="num">' + esc(won(w.price)) + "</td>";
+      html += '<tr><td class="rank-num">No. ' + esc(w.rank) + '</td><td>' + itemLink(w.name, w.url, "daiso") + '</td><td class="num">' + esc(won(w.price)) + "</td>";
       if (dItems.length) html += '<td class="num">' + (d ? "No. " + esc(d.rank) : "—") + "</td>";
       html += "</tr>";
     }
@@ -982,8 +1018,9 @@
     var dsReq = getJSON(FILES.daiso).catch(function () { return null; });
     var weeklyReq = getJSON(FILES.daisoWeekly).catch(function () { return null; });
     var travelReq = getJSON(FILES.travel).catch(function () { return null; });
+    var mapReq = loadProductMap();
 
-    Promise.all([oyReq, dsReq, weeklyReq, travelReq]).then(function (res) {
+    Promise.all([oyReq, dsReq, weeklyReq, travelReq, mapReq]).then(function (res) {
       var oy = res[0], ds = res[1], weekly = res[2], travel = res[3];
 
       renderInsightsSummary(oy, ds, weekly, travel);
