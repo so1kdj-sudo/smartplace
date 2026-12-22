@@ -434,6 +434,10 @@
     return " · Likes " + fmtCount(it.likes) + (it.likes_partial ? "+" : "");
   }
 
+  function mentionText(n) {
+    return String(n) + (n === 1 ? " Instagram mention" : " Instagram mentions");
+  }
+
   function travelCard(it) {
     var dist = travelDistance(it);
     var chip = it.category ? '<span class="travel-chip">' + esc(it.category) + "</span>" : "";
@@ -444,7 +448,7 @@
         '<div class="travel-top"><h3 class="travel-name">' + esc(it.name) + "</h3>" + chip + distHtml + "</div>" +
         '<p class="travel-region">' + esc(it.region) + "</p>" +
         '<p class="travel-summary">' + esc(it.summary) + "</p>" +
-        '<p class="travel-meta">' + esc(it.mentions) + " Instagram mentions" + travelLikes(it) + travelSources(it) + "</p>" +
+        '<p class="travel-meta">' + esc(mentionText(it.mentions)) + travelLikes(it) + travelSources(it) + "</p>" +
       "</div>" +
       "</article>";
   }
@@ -905,7 +909,7 @@
     html += "</div>";
 
     function travelMeta(it) {
-      var meta = it.mentions + " Instagram mentions";
+      var meta = mentionText(it.mentions);
       if (isNum(it.likes)) meta += " · Likes " + fmtCount(it.likes) + (it.likes_partial ? "+" : "");
       return meta;
     }
