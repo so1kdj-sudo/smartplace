@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T15:00:59+09:00",
+  "updated_at": "2026-12-22T15:38:48+09:00",
   "note": "인스타그램 해시태그 페이지 표본 조사 기준(2026-12-22). 순위는 '인스타 언급 기준'(표본 게시물에서 장소가 이름으로 언급된 게시물 수, 동률이면 출처 게시물들의 좋아요 합)이며 실제 방문자 수·매출 순위가 아님. 자세한 조사 메모는 work/olivrank-travel/travel-research.md.",
   "sections": {
     "foreign": {
@@ -15,11 +15,13 @@
           "sources": [
             {
               "url": "https://www.instagram.com/p/Dg9ERF7k-WO/",
-              "date": "2026-12-15"
+              "date": "2026-12-15",
+              "likes": 790
             },
             {
               "url": "https://www.instagram.com/p/DTrWK7WjPTq/",
-              "date": "2026-01-19"
+              "date": "2026-01-19",
+              "likes": 7861
             }
           ],
           "lat": 37.5743576,
@@ -34,11 +36,13 @@
           "sources": [
             {
               "url": "https://www.instagram.com/p/DUa1imDDZ1j/",
-              "date": "2026-02-06"
+              "date": "2026-02-06",
+              "likes": 44289
             },
             {
               "url": "https://www.instagram.com/p/DHIDFRDoxO6/",
-              "date": "2025-03-13"
+              "date": "2025-03-13",
+              "likes": 91612
             }
           ],
           "lat": 37.5447135,
@@ -53,11 +57,13 @@
           "sources": [
             {
               "url": "https://www.instagram.com/p/DTaYKZuCDfu/",
-              "date": "2026-01-12"
+              "date": "2026-01-12",
+              "likes": 27753
             },
             {
               "url": "https://www.instagram.com/p/DhB-hV-kqI5/",
-              "date": "2026-12-17"
+              "date": "2026-12-17",
+              "likes": 197
             }
           ],
           "lat": 37.5823919,
@@ -72,11 +78,13 @@
           "sources": [
             {
               "url": "https://www.instagram.com/p/DfXR0tHTjNb/",
-              "date": "2026-11-05"
+              "date": "2026-11-05",
+              "likes": 473647
             },
             {
               "url": "https://www.instagram.com/p/DTaYKZuCDfu/",
-              "date": "2026-01-12"
+              "date": "2026-01-12",
+              "likes": 27753
             }
           ],
           "lat": 37.579754,
@@ -91,11 +99,13 @@
           "sources": [
             {
               "url": "https://www.instagram.com/p/DfXR0tHTjNb/",
-              "date": "2026-11-05"
+              "date": "2026-11-05",
+              "likes": 473647
             },
             {
               "url": "https://www.instagram.com/p/DfXNzqIn5Js/",
-              "date": "2026-11-05"
+              "date": "2026-11-05",
+              "likes": 860
             }
           ],
           "lat": 35.1508879,
@@ -110,11 +120,13 @@
           "sources": [
             {
               "url": "https://www.instagram.com/p/DCG7vMbN4HF/",
-              "date": "2024-11-08"
+              "date": "2024-11-08",
+              "likes": 65174
             },
             {
               "url": "https://www.instagram.com/p/DUa1imDDZ1j/",
-              "date": "2026-02-06"
+              "date": "2026-02-06",
+              "likes": 44289
             }
           ],
           "lat": 37.6403575,
@@ -129,11 +141,13 @@
           "sources": [
             {
               "url": "https://www.instagram.com/p/DUa1imDDZ1j/",
-              "date": "2026-02-06"
+              "date": "2026-02-06",
+              "likes": 44289
             },
             {
               "url": "https://www.instagram.com/p/DHIDFRDoxO6/",
-              "date": "2025-03-13"
+              "date": "2025-03-13",
+              "likes": 91612
             }
           ],
           "lat": 37.5743576,
@@ -148,11 +162,13 @@
           "sources": [
             {
               "url": "https://www.instagram.com/p/DUIb4f3iHWz/",
-              "date": "2026-01-30"
+              "date": "2026-01-30",
+              "likes": 50862
             },
             {
               "url": "https://www.instagram.com/p/Dfs1XyeEjxJ/",
-              "date": "2026-11-14"
+              "date": "2026-11-14",
+              "likes": 14569
             }
           ],
           "lat": 37.5503552,
@@ -167,11 +183,13 @@
           "sources": [
             {
               "url": "https://www.instagram.com/p/DTaYKZuCDfu/",
-              "date": "2026-01-12"
+              "date": "2026-01-12",
+              "likes": 27753
             },
             {
               "url": "https://www.instagram.com/p/DUIb4f3iHWz/",
-              "date": "2026-01-30"
+              "date": "2026-01-30",
+              "likes": 50862
             }
           ],
           "lat": 37.5512692,
@@ -186,11 +204,13 @@
           "sources": [
             {
               "url": "https://www.instagram.com/p/DUIb4f3iHWz/",
-              "date": "2026-01-30"
+              "date": "2026-01-30",
+              "likes": 50862
             },
             {
               "url": "https://www.instagram.com/p/DetmAm_lmCY/",
-              "date": "2026-10-20"
+              "date": "2026-10-20",
+              "likes": 1994
             }
           ],
           "lat": 37.5613134,
@@ -205,11 +225,13 @@
           "sources": [
             {
               "url": "https://www.instagram.com/p/DfXNzqIn5Js/",
-              "date": "2026-11-05"
+              "date": "2026-11-05",
+              "likes": 860
             },
             {
               "url": "https://www.instagram.com/p/DhFbDPzH-YE/",
-              "date": "2026-12-18"
+              "date": "2026-12-18",
+              "likes": 199
             }
           ],
           "lat": 35.0963371,
@@ -224,11 +246,13 @@
           "sources": [
             {
               "url": "https://www.instagram.com/p/DfXNzqIn5Js/",
-              "date": "2026-11-05"
+              "date": "2026-11-05",
+              "likes": 860
             },
             {
               "url": "https://www.instagram.com/p/DfLRODDCRqa/",
-              "date": "2026-11-01"
+              "date": "2026-11-01",
+              "likes": 471
             }
           ],
           "lat": 35.0967314,
@@ -243,11 +267,13 @@
           "sources": [
             {
               "url": "https://www.instagram.com/p/DfXR0tHTjNb/",
-              "date": "2026-11-05"
+              "date": "2026-11-05",
+              "likes": 473647
             },
             {
               "url": "https://www.instagram.com/p/DUIb4f3iHWz/",
-              "date": "2026-01-30"
+              "date": "2026-01-30",
+              "likes": 50862
             }
           ],
           "lat": 37.5101676,
@@ -262,11 +288,13 @@
           "sources": [
             {
               "url": "https://www.instagram.com/p/DfXR0tHTjNb/",
-              "date": "2026-11-05"
+              "date": "2026-11-05",
+              "likes": 473647
             },
             {
               "url": "https://www.instagram.com/p/DetmAm_lmCY/",
-              "date": "2026-10-20"
+              "date": "2026-10-20",
+              "likes": 1994
             }
           ],
           "lat": 37.5722871,
@@ -281,17 +309,20 @@
           "sources": [
             {
               "url": "https://www.instagram.com/p/DfXR0tHTjNb/",
-              "date": "2026-11-05"
+              "date": "2026-11-05",
+              "likes": 473647
             },
             {
               "url": "https://www.instagram.com/p/DfXNzqIn5Js/",
-              "date": "2026-11-05"
+              "date": "2026-11-05",
+              "likes": 860
             }
           ],
           "lat": 35.1594,
           "lng": 129.1634
         }
-      ]
+      ],
+      "sample_posts": 65
     },
     "korean": {
       "title": "한국인이 인스타에 추천한 로컬 맛집·카페",
@@ -311,15 +342,19 @@
             },
             {
               "url": "https://www.instagram.com/p/DcLhrDyk7UV/",
-              "date": "2026-08-18"
+              "date": "2026-08-18",
+              "likes": 553
             },
             {
               "url": "https://www.instagram.com/p/DgXA5q4n5NI/",
-              "date": "2026-11-30"
+              "date": "2026-11-30",
+              "likes": 1710
             }
           ],
           "lat": 37.5626596,
-          "lng": 126.9226107
+          "lng": 126.9226107,
+          "likes": 2263,
+          "likes_partial": true
         },
         {
           "rank": 2,
@@ -331,15 +366,19 @@
           "sources": [
             {
               "url": "https://www.instagram.com/p/DcLhrDyk7UV/",
-              "date": "2026-08-18"
+              "date": "2026-08-18",
+              "likes": 553
             },
             {
               "url": "https://www.instagram.com/p/DgXA5q4n5NI/",
-              "date": "2026-11-30"
+              "date": "2026-11-30",
+              "likes": 1710
             }
           ],
           "lat": 37.5626596,
-          "lng": 126.9226107
+          "lng": 126.9226107,
+          "likes": 2263,
+          "likes_partial": false
         },
         {
           "rank": 3,
@@ -351,15 +390,19 @@
           "sources": [
             {
               "url": "https://www.instagram.com/p/Db29K-7B6wj/",
-              "date": "2026-08-10"
+              "date": "2026-08-10",
+              "likes": 19211
             },
             {
               "url": "https://www.instagram.com/p/DaDgw11TGbL/",
-              "date": "2026-06-27"
+              "date": "2026-06-27",
+              "likes": 6564
             }
           ],
           "lat": 37.5301792,
-          "lng": 126.9716973
+          "lng": 126.9716973,
+          "likes": 25775,
+          "likes_partial": false
         },
         {
           "rank": 4,
@@ -371,11 +414,14 @@
           "sources": [
             {
               "url": "https://www.instagram.com/p/DWLpTO-E2-F/",
-              "date": "2026-03-22"
+              "date": "2026-03-22",
+              "likes": 2308329
             }
           ],
           "lat": 37.558786,
-          "lng": 126.9362576
+          "lng": 126.9362576,
+          "likes": 2308329,
+          "likes_partial": false
         },
         {
           "rank": 5,
@@ -387,11 +433,14 @@
           "sources": [
             {
               "url": "https://www.instagram.com/p/DHVU0LGJmwf/",
-              "date": "2025-03-18"
+              "date": "2025-03-18",
+              "likes": 30642
             }
           ],
           "lat": 37.5626374,
-          "lng": 126.9262649
+          "lng": 126.9262649,
+          "likes": 30642,
+          "likes_partial": false
         },
         {
           "rank": 6,
@@ -403,11 +452,14 @@
           "sources": [
             {
               "url": "https://www.instagram.com/p/DgFlm8EpKqo/",
-              "date": "2026-11-23"
+              "date": "2026-11-23",
+              "likes": 27430
             }
           ],
           "lat": 35.1508879,
-          "lng": 129.1167806
+          "lng": 129.1167806,
+          "likes": 27430,
+          "likes_partial": false
         },
         {
           "rank": 7,
@@ -419,11 +471,14 @@
           "sources": [
             {
               "url": "https://www.instagram.com/p/DX04vVTzk3y/",
-              "date": "2026-05-02"
+              "date": "2026-05-02",
+              "likes": 25458
             }
           ],
           "lat": 37.561163,
-          "lng": 126.8269213
+          "lng": 126.8269213,
+          "likes": 25458,
+          "likes_partial": false
         },
         {
           "rank": 8,
@@ -435,11 +490,14 @@
           "sources": [
             {
               "url": "https://www.instagram.com/p/DguZ3DVtLAc/",
-              "date": "2026-12-09"
+              "date": "2026-12-09",
+              "likes": 22924
             }
           ],
           "lat": 35.0963371,
-          "lng": 129.0087897
+          "lng": 129.0087897,
+          "likes": 22924,
+          "likes_partial": false
         },
         {
           "rank": 9,
@@ -451,11 +509,14 @@
           "sources": [
             {
               "url": "https://www.instagram.com/p/Dao2rntyR5D/",
-              "date": "2026-07-11"
+              "date": "2026-07-11",
+              "likes": 2754
             }
           ],
           "lat": 35.3252645,
-          "lng": 129.1805235
+          "lng": 129.1805235,
+          "likes": 2754,
+          "likes_partial": false
         },
         {
           "rank": 10,
@@ -467,11 +528,14 @@
           "sources": [
             {
               "url": "https://www.instagram.com/p/Dg4uqsSBKcI/",
-              "date": "2026-12-13"
+              "date": "2026-12-13",
+              "likes": 2435
             }
           ],
           "lat": 37.5768371,
-          "lng": 126.9861959
+          "lng": 126.9861959,
+          "likes": 2435,
+          "likes_partial": false
         },
         {
           "rank": 11,
@@ -483,11 +547,14 @@
           "sources": [
             {
               "url": "https://www.instagram.com/p/DgXA5q4n5NI/",
-              "date": "2026-11-30"
+              "date": "2026-11-30",
+              "likes": 1710
             }
           ],
           "lat": 37.4965895,
-          "lng": 126.9978778
+          "lng": 126.9978778,
+          "likes": 1710,
+          "likes_partial": false
         },
         {
           "rank": 12,
@@ -499,11 +566,14 @@
           "sources": [
             {
               "url": "https://www.instagram.com/p/DgXA5q4n5NI/",
-              "date": "2026-11-30"
+              "date": "2026-11-30",
+              "likes": 1710
             }
           ],
           "lat": 37.5127453,
-          "lng": 127.0973401
+          "lng": 127.0973401,
+          "likes": 1710,
+          "likes_partial": false
         },
         {
           "rank": 13,
@@ -515,11 +585,14 @@
           "sources": [
             {
               "url": "https://www.instagram.com/p/DZH_tDAD7Fi/",
-              "date": "2026-06-03"
+              "date": "2026-06-03",
+              "likes": 1590
             }
           ],
           "lat": 33.45079,
-          "lng": 126.3752
+          "lng": 126.3752,
+          "likes": 1590,
+          "likes_partial": false
         },
         {
           "rank": 14,
@@ -531,11 +604,14 @@
           "sources": [
             {
               "url": "https://www.instagram.com/p/DZH_tDAD7Fi/",
-              "date": "2026-06-03"
+              "date": "2026-06-03",
+              "likes": 1590
             }
           ],
           "lat": 33.27688,
-          "lng": 126.34925
+          "lng": 126.34925,
+          "likes": 1590,
+          "likes_partial": false
         },
         {
           "rank": 15,
@@ -547,13 +623,17 @@
           "sources": [
             {
               "url": "https://www.instagram.com/p/Dfizrf-Nkeo/",
-              "date": "2026-11-10"
+              "date": "2026-11-10",
+              "likes": 985
             }
           ],
           "lat": 35.0908,
-          "lng": 129.0678
+          "lng": 129.0678,
+          "likes": 985,
+          "likes_partial": false
         }
-      ]
+      ],
+      "sample_posts": 42
     }
   },
   "coord_note": "좌표는 지도 조회 기준의 대표 지점(동네·역·매장)이며 실제 매장 위치와 조금 다를 수 있습니다. 가까운 순 정렬은 두 지점 사이의 직선거리 기준입니다."

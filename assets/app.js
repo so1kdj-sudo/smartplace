@@ -322,16 +322,25 @@
     return haversine(travelState.pos.latitude, travelState.pos.longitude, it.lat, it.lng);
   }
 
+  function fmtCount(n) {
+    return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+  }
+
   function travelSources(it) {
     var src = it.sources || [];
     var parts = [];
-    for (var i = 0; i < src.length && i < 2; i++) {
+    for (var i = 0; i < src.length && i < 3; i++) {
       if (src[i].url) {
         parts.push('<a href="' + esc(src[i].url) + '" target="_blank" rel="noopener noreferrer">' +
           (src[i].date ? esc(src[i].date) : "인스타 게시물") + "</a>");
       }
     }
     return parts.length ? " · 원문 " + parts.join(", ") : "";
+  }
+
+  function travelLikes(it) {
+    if (typeof it.likes !== "number") return "";
+    return " · 좋아요 " + fmtCount(it.likes) + (it.likes_partial ? "+" : "");
   }
 
   function travelCard(it) {
@@ -344,7 +353,7 @@
         '<div class="travel-top"><h3 class="travel-name">' + esc(it.name) + "</h3>" + chip + distHtml + "</div>" +
         '<p class="travel-region">' + esc(it.region) + "</p>" +
         '<p class="travel-summary">' + esc(it.summary) + "</p>" +
-        '<p class="travel-meta">인스타 언급 ' + esc(it.mentions) + "회" + travelSources(it) + "</p>" +
+        '<p class="travel-meta">인스타 언급 ' + esc(it.mentions) + "회" + travelLikes(it) + travelSources(it) + "</p>" +
       "</div>" +
       "</article>";
   }
