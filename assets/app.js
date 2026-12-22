@@ -188,7 +188,8 @@
   /* "9,999+" -> "9,999+ reviews" */
   function formatReviews(raw) {
     if (raw == null || raw === "") return "";
-    return String(raw) + " reviews";
+    var s = String(raw);
+    return s + (s === "1" ? " review" : " reviews");
   }
 
   function getJSON(url) {
