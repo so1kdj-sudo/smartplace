@@ -87,12 +87,8 @@
         ? '<a href="' + esc(it.url) + '" target="_blank" rel="noopener noreferrer">' + nameText + "</a>"
         : nameText;
       var price = won(it.price) + (it.price_range ? "~" : "");
-      var thumbHtml = it.image
-        ? '<span class="preview-thumb"><img src="' + esc(it.image) + '" alt="" loading="lazy" width="40" height="40"></span>'
-        : "";
-      html += '<li class="preview-item' + (thumbHtml ? " has-thumb" : "") + '">' +
+      html += '<li class="preview-item">' +
         '<span class="preview-rank">' + esc(it.rank) + "</span>" +
-        thumbHtml +
         '<span class="preview-name">' + nameHtml + "</span>" +
         '<span class="preview-price">' + esc(price) + "</span>" +
         "</li>";
@@ -130,15 +126,6 @@
 
   /* ---------- 올리브영 표 ---------- */
 
-  function thumbCell(it) {
-    if (!it.image) return '<td class="col-thumb"><span class="thumb-empty" aria-hidden="true"></span></td>';
-    var img = '<img src="' + esc(it.image) + '" alt="" loading="lazy" width="52" height="52">';
-    var inner = it.url
-      ? '<a class="thumb-link" href="' + esc(it.url) + '" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">' + img + "</a>"
-      : '<span class="thumb-link">' + img + "</span>";
-    return '<td class="col-thumb">' + inner + "</td>";
-  }
-
   function oyRow(it) {
     var tags = "";
     if (it.flags && it.flags.length) {
@@ -157,7 +144,6 @@
 
     return "<tr>" +
       '<td class="col-rank"><span class="rank-badge' + (it.rank <= 3 ? " is-top" : "") + '">' + esc(it.rank) + "</span></td>" +
-      thumbCell(it) +
       '<td class="col-brand">' + esc(it.brand) + "</td>" +
       '<td class="col-name"><span class="brand-inline">' + esc(it.brand) + "</span>" + nameHtml + tags + "</td>" +
       '<td class="col-price"><div class="price">' + price + "</div></td>" +
@@ -170,7 +156,7 @@
     getJSON(FILES.oliveyoung).then(function (data) {
       var items = data.items || [];
       if (!items.length) {
-        body.innerHTML = errorRow(5, "표시할 랭킹 데이터가 없습니다.");
+        body.innerHTML = errorRow(4, "표시할 랭킹 데이터가 없습니다.");
         return;
       }
       var html = "";
@@ -178,7 +164,7 @@
       body.innerHTML = html;
       setUpdated("oliveyoung", data.updated_at);
     }).catch(function () {
-      body.innerHTML = errorRow(5);
+      body.innerHTML = errorRow(4);
     });
   }
 
@@ -208,7 +194,6 @@
 
     return "<tr>" +
       '<td class="col-rank"><span class="rank-badge' + (it.rank <= 3 ? " is-top" : "") + '">' + esc(it.rank) + "</span></td>" +
-      thumbCell(it) +
       '<td class="col-name">' + nameHtml + badges + meta + "</td>" +
       '<td class="col-price"><div class="price"><span class="price-now">' + esc(won(it.price)) + "</span></div></td>" +
       "</tr>";
@@ -224,12 +209,12 @@
     function render(kind) {
       var data = cache[kind];
       if (!data) {
-        body.innerHTML = errorRow(4);
+        body.innerHTML = errorRow(3);
         return;
       }
       var items = data.items || [];
       if (!items.length) {
-        body.innerHTML = errorRow(4, "표시할 랭킹 데이터가 없습니다.");
+        body.innerHTML = errorRow(3, "표시할 랭킹 데이터가 없습니다.");
         return;
       }
       var html = "";
@@ -683,7 +668,7 @@
     html += '<div class="insight-cols two">';
     if (badgeRows.length) {
       html += '<div class="insight-col"><h3 class="insight-sub">배지 상위(배지별 상품 수)</h3>' + barList(badgeRows, "ds") +
-        '<p class="insight-note">상품 이미지에 붙은 배지를 그대로 센 값입니다. 배지의 정확한 선정 기준은 다이소몰 공식 페이지를 확인하세요.</p></div>';
+        '<p class="insight-note">상품에 붙은 배지를 그대로 센 값입니다. 배지의 정확한 선정 기준은 다이소몰 공식 페이지를 확인하세요.</p></div>';
     }
     if (flagRows.length) {
       html += '<div class="insight-col"><h3 class="insight-sub">배송 표시 비율</h3>' + barList(flagRows, "ds") +
