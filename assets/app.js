@@ -106,6 +106,14 @@
     return "$" + groupNumber(whole) + "." + (rem < 10 ? "0" + rem : rem);
   }
 
+  function priceHtml(value, range) {
+    var krw = won(value);
+    if (!krw) return "";
+    var approx = usd(value);
+    return '<span class="price-krw">' + esc(krw + (range ? "~" : "")) + "</span>" +
+      (approx ? '<span class="price-usd">(≈' + esc(approx) + ")</span>" : "");
+  }
+
   function priceLabel(value, range) {
     var krw = won(value);
     if (!krw) return "";
@@ -235,11 +243,11 @@
       var nameHtml = it.url
         ? '<a href="' + esc(it.url) + '" target="_blank" rel="noopener noreferrer" title="' + esc(it.name) + '">' + nameText + "</a>"
         : '<span title="' + esc(it.name) + '">' + nameText + "</span>";
-      var price = priceLabel(it.price, it.price_range);
+      var price = priceHtml(it.price, it.price_range);
       html += '<li class="preview-item">' +
         '<span class="preview-rank">' + esc(it.rank) + "</span>" +
         '<span class="preview-name">' + nameHtml + "</span>" +
-        '<span class="preview-price">' + esc(price) + "</span>" +
+        '<span class="preview-price">' + price + "</span>" +
         "</li>";
     }
     html += "</ol>";
@@ -291,7 +299,7 @@
     var nameHtml = it.url
       ? '<a class="product-link" href="' + esc(it.url) + '" target="_blank" rel="noopener noreferrer" title="' + esc(it.name) + '">' + esc(displayName) + "</a>"
       : '<span class="product-link" title="' + esc(it.name) + '">' + esc(displayName) + "</span>";
-    var price = '<span class="price-now">' + esc(priceLabel(it.price, it.price_range)) + "</span>" +
+    var price = '<span class="price-now">' + priceHtml(it.price, it.price_range) + "</span>" +
       (it.list_price ? '<span class="price-list">' + esc(won(it.list_price)) + "</span>" : "");
 
     return "<tr>" +
@@ -349,7 +357,7 @@
     return "<tr>" +
       '<td class="col-rank"><span class="rank-badge' + (it.rank <= 3 ? " is-top" : "") + '">' + esc(it.rank) + "</span></td>" +
       '<td class="col-name">' + nameHtml + badges + meta + "</td>" +
-      '<td class="col-price"><div class="price"><span class="price-now">' + esc(priceLabel(it.price)) + "</span></div></td>" +
+      '<td class="col-price"><div class="price"><span class="price-now">' + priceHtml(it.price) + "</span></div></td>" +
       "</tr>";
   }
 
@@ -621,16 +629,16 @@
 
   function roundedWon(value) {
     if (typeof value !== "number" || !isFinite(value)) return "";
-    return priceLabel(Math.round(value));
+    return priceHtml(Math.round(value));
   }
 
   function isNum(value) {
     return typeof value === "number" && isFinite(value);
   }
 
-  function statTile(label, value, sub) {
+  function statTile(label, value, sub, valueIsHtml) {
     return '<div class="stat"><div class="stat-label">' + esc(label) + "</div>" +
-      '<div class="stat-value">' + esc(value) + "</div>" +
+      '<div class="stat-value">' + (valueIsHtml ? String(value) : esc(value)) + "</div>" +
       (sub ? '<div class="stat-sub">' + esc(sub) + "</div>" : "") +
       "</div>";
   }
@@ -763,8 +771,8 @@
     var flagRows = sortedBars(flagMap, items.length, " items", FLAG_LABELS);
 
     var html = '<div class="stat-grid">' +
-      statTile("Average Sale Price", roundedWon(mean(prices)), "Based on " + prices.length + " items with a sale price") +
-      statTile("Median Sale Price", roundedWon(median(prices)), "The middle value when prices are sorted");
+      statTile("Average Sale Price", roundedWon(mean(prices)), "Based on " + prices.length + " items with a sale price", true) +
+      statTile("Median Sale Price", roundedWon(median(prices)), "The middle value when prices are sorted", true);
     if (listedCount) {
       html += statTile("Average Discount Rate", fmtPct(mean(discounts)), "Based on " + listedCount + " items with a list price · vs. list price");
     }
@@ -774,8 +782,8 @@
       html += '<h3 class="insight-sub">Highest and Lowest Priced Products</h3>' +
         '<table class="insight-table"><caption class="sr-only">Olive Young Top 100 highest and lowest priced products</caption>' +
         '<thead><tr><th>Type</th><th class="rank-num">Rank</th><th>Brand &amp; Product</th><th class="num">Sale Price</th></tr></thead><tbody>' +
-        '<tr><td>Highest</td><td class="rank-num">No. ' + esc(maxItem.rank) + '</td><td><strong>' + esc(brandEn(maxItem.brand)) + "</strong> " + itemLink(maxItem.name, maxItem.url, "oliveyoung") + '</td><td class="num">' + esc(priceLabel(maxItem.price)) + "</td></tr>" +
-        '<tr><td>Lowest</td><td class="rank-num">No. ' + esc(minItem.rank) + '</td><td><strong>' + esc(brandEn(minItem.brand)) + "</strong> " + itemLink(minItem.name, minItem.url, "oliveyoung") + '</td><td class="num">' + esc(priceLabel(minItem.price)) + "</td></tr>" +
+        '<tr><td>Highest</td><td class="rank-num">No. ' + esc(maxItem.rank) + '</td><td><strong>' + esc(brandEn(maxItem.brand)) + "</strong> " + itemLink(maxItem.name, maxItem.url, "oliveyoung") + '</td><td class="num">' + priceHtml(maxItem.price) + "</td></tr>" +
+        '<tr><td>Lowest</td><td class="rank-num">No. ' + esc(minItem.rank) + '</td><td><strong>' + esc(brandEn(minItem.brand)) + "</strong> " + itemLink(minItem.name, minItem.url, "oliveyoung") + '</td><td class="num">' + priceHtml(minItem.price) + "</td></tr>" +
         "</tbody></table>";
     }
 
@@ -850,7 +858,7 @@
       html += '<div class="rising-box" tabindex="0" role="region" aria-label="Rising products list"><ol class="rising-list">';
       for (var r = 0; r < rising.length; r++) {
         var ri = rising[r];
-        html += '<li><span class="rising-rank">No. ' + esc(ri.rank) + '</span><span>' + itemLink(ri.name, ri.url, "daiso") + '</span><span class="rising-price">' + esc(priceLabel(ri.price)) + "</span></li>";
+        html += '<li><span class="rising-rank">No. ' + esc(ri.rank) + '</span><span>' + itemLink(ri.name, ri.url, "daiso") + '</span><span class="rising-price">' + priceHtml(ri.price) + "</span></li>";
       }
       html += "</ol></div>";
       html += '<p class="insight-note">Listed in rank order; scroll within the box to see them all.</p>';
@@ -907,7 +915,7 @@
     for (var t = 0; t < topWeekly.length; t++) {
       var w = topWeekly[t];
       var d = dItems.length ? dailyMap[normName(w.name)] : null;
-      html += '<tr><td class="rank-num">No. ' + esc(w.rank) + '</td><td>' + itemLink(w.name, w.url, "daiso") + '</td><td class="num">' + esc(priceLabel(w.price)) + "</td>";
+      html += '<tr><td class="rank-num">No. ' + esc(w.rank) + '</td><td>' + itemLink(w.name, w.url, "daiso") + '</td><td class="num">' + priceHtml(w.price) + "</td>";
       if (dItems.length) html += '<td class="num">' + (d ? "No. " + esc(d.rank) : "—") + "</td>";
       html += "</tr>";
     }

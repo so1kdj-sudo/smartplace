@@ -618,6 +618,22 @@ body[data-accent="daiso"] .rank-badge.is-top {
   color: var(--text);
 }
 
+.price-krw {
+  display: block;
+  white-space: nowrap;
+}
+
+.price-usd {
+  display: block;
+  margin-top: 1px;
+  color: var(--muted);
+  font-size: max(10px, 0.78em);
+  font-weight: 500;
+  line-height: 1.25;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
 .price-list {
   display: block;
   margin-top: 1px;
