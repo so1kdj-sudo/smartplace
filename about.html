@@ -1,37 +1,37 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>사이트 소개 | olivrank</title>
-  <meta name="description" content="olivrank는 올리브영과 다이소의 공개된 공식 판매 랭킹을 매일 모아 보여 주는 비공식 한국어 정보 사이트입니다. 수집 방식과 데이터 기준을 안내합니다.">
+  <title>About | olivrank</title>
+  <meta name="description" content="olivrank is an unofficial English-language information site that collects and presents Olive Young's and Daiso's public official sales rankings every day. Learn how we collect data and what standards we use.">
   <link rel="canonical" href="https://olivrank.com/about.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="olivrank">
-  <meta property="og:locale" content="ko_KR">
-  <meta property="og:title" content="사이트 소개 | olivrank">
-  <meta property="og:description" content="올리브영과 다이소의 공개된 공식 판매 랭킹을 매일 모아 보여 주는 비공식 한국어 정보 사이트입니다.">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="About | olivrank">
+  <meta property="og:description" content="An unofficial English-language information site that collects and presents Olive Young's and Daiso's public official sales rankings every day.">
   <meta property="og:url" content="https://olivrank.com/about.html">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="stylesheet" href="assets/style.css?v=20261222d">
-  <script src="assets/app.js?v=20261222e" defer></script>
+  <script src="assets/app.js?v=20261222f" defer></script>
 </head>
 <body data-page="about" data-accent="olive">
-  <a class="skip-link" href="#main">본문으로 바로가기</a>
+  <a class="skip-link" href="#main">Skip to main content</a>
 
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="logo" href="index.html" aria-label="olivrank 홈"><span class="logo-mark" aria-hidden="true"></span>oliv<span class="logo-accent">rank</span></a>
-      <nav aria-label="주요 메뉴">
+      <a class="logo" href="index.html" aria-label="olivrank home"><span class="logo-mark" aria-hidden="true"></span>oliv<span class="logo-accent">rank</span></a>
+      <nav aria-label="Main menu">
         <ul class="nav">
-          <li><a href="index.html">홈</a></li>
-          <li><a href="oliveyoung.html">올리브영 랭킹</a></li>
-          <li><a href="daiso.html">다이소 랭킹</a></li>
-          <li><a href="travel.html">한국여행</a></li>
-          <li><a href="insights.html">랭킹 분석</a></li>
-          <li><a href="guides.html">가이드</a></li>
-          <li><a href="about.html" aria-current="page">소개</a></li>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="oliveyoung.html">Olive Young Rankings</a></li>
+          <li><a href="daiso.html">Daiso Rankings</a></li>
+          <li><a href="travel.html">Korea Travel</a></li>
+          <li><a href="insights.html">Insights</a></li>
+          <li><a href="guides.html">Guides</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
         </ul>
       </nav>
     </div>
@@ -40,38 +40,38 @@
   <main id="main">
     <section class="page-head">
       <div class="wrap">
-        <h1>olivrank 소개</h1>
-        <p class="lead">올리브영과 다이소에서 지금 많이 팔리는 상품이 무엇인지 매일 한곳에 정리합니다.</p>
+        <h1>About olivrank</h1>
+        <p class="lead">We bring together what's selling best at Olive Young and Daiso each day in one place.</p>
       </div>
     </section>
 
     <section class="section">
       <div class="wrap prose">
         <div class="card">
-          <h2>무엇을 보여 주나요</h2>
-          <p>olivrank는 올리브영 공식 '랭킹 · 오늘의 랭킹'과 다이소몰 공식 '판매 랭킹' 페이지를 매일 확인해, 순위·상품명·가격 같은 정보를 표로 정리해 보여 주는 한국어 정보 사이트입니다. 지금은 올리브영 TOP 100과 다이소몰 일간·주간 판매 랭킹을 다룹니다. 편의점은 공식 판매순위를 따로 공개하지 않아 넣지 않았습니다.</p>
+          <h2>What We Show</h2>
+          <p>olivrank is an English-language information site that checks Olive Young's official "Ranking · Today's Ranking" and Daisomall's official "Sales Ranking" pages every day and organizes information such as rank, product name, and price into tables. We currently cover the Olive Young Top 100 and Daisomall's daily and weekly sales rankings. We don't include convenience stores because they don't publish separate official sales rankings. Product and brand names are kept as listed on the Korean official store page so you can match them in-store.</p>
 
-          <h2>어떻게 매일 정리하나요</h2>
-          <p>공개된 공식 랭킹 페이지에서 순위, 브랜드, 상품명, 가격, 평점, 배지 등에 해당하는 정보를 매일 자동으로 확인해 데이터 파일로 저장합니다. 저장한 파일은 <code>data/oliveyoung.json</code>, <code>data/daiso.json</code>, <code>data/daiso-weekly.json</code>이며, 각 페이지는 이 파일을 읽어 표를 그립니다. 그래서 데이터 파일만 새로 바꾸면 사이트 내용이 바로 갱신됩니다. 언제 기준의 데이터인지는 홈과 각 랭킹 페이지 상단의 업데이트 시각에 표시합니다.</p>
+          <h2>How We Compile It Daily</h2>
+          <p>Every day we automatically check the public official ranking pages for information such as rank, brand, product name, price, rating, and badges, and save it to data files. The files are <code>data/oliveyoung.json</code>, <code>data/daiso.json</code>, and <code>data/daiso-weekly.json</code>, and each page reads these files to draw its table. So replacing the data files updates the site right away. The data timestamp is shown in the updated time at the top of the home and ranking pages.</p>
 
-          <h2>데이터 기준</h2>
+          <h2>Data Standards</h2>
           <ul>
-            <li><strong>올리브영</strong>: 공식 '오늘의 랭킹' 전체 카테고리 상위 100개. 표시 판매가를 기준으로 하고, 정가가 함께 보이면 정가도 함께 적습니다. 옵션·구성에 따라 가격대가 있으면 '~'를 붙입니다.</li>
-            <li><strong>다이소몰</strong>: 공식 '판매 랭킹'의 전체 카테고리 일간·주간 순위. 페이지에 표시된 가격, 평점, 리뷰 수, 구매 표시, 배지(2026 BEST, SNS 핫템, 2026 ROOKIE, 국민득템, 천원의 행복 등)와 '급상승' 여부를 함께 옮깁니다.</li>
-            <li>화면에 확인할 수 없는 값은 비워 두며, 임의로 만들어 넣지 않습니다.</li>
+            <li><strong>Olive Young</strong>: Top 100 across all categories from the official "Today's Ranking." Based on the displayed sale price; when a list price is shown, we include it too. When the price varies by option or configuration, we add "~".</li>
+            <li><strong>Daisomall</strong>: Daily and weekly all-category rankings from the official "Sales Ranking." We include the price, rating, review count, purchase count, badges (2026 BEST, SNS Hot, 2026 Rookie, Best Value, ₩1,000 Deal, etc.), and Rising status shown on the page.</li>
+            <li>Values that can't be confirmed on the screen are left blank; we never invent them.</li>
           </ul>
 
-          <h2>알아 두실 점</h2>
-          <p>olivrank는 올리브영이나 다이소, 또는 두 회사와 아무런 제휴·후원 관계가 없는 <strong>비공식 정보 사이트</strong>입니다. 공식 로고나 상품 이미지는 사이트 화면에 표시하지 않으며, 상품명과 상표의 권리는 각 권리자에게 있습니다. 가격·재고·순위·행사 내용은 수시로 바뀌고 수집 시점과 차이가 날 수 있으니, 구매 전에는 반드시 올리브영·다이소몰의 공식 페이지에서 확인해 주세요.</p>
+          <h2>Things to Know</h2>
+          <p>olivrank is an <strong>unofficial information site</strong> with no affiliation, partnership, or sponsorship with Olive Young, Daiso, or either company. We don't display official logos or product images on the site, and product names and trademarks belong to their respective owners. Prices, stock, rankings, and promotions change often and may differ from the time of collection, so be sure to check Olive Young's and Daisomall's official pages before purchasing.</p>
 
-          <h2>출처</h2>
+          <h2>Sources</h2>
           <ul>
-            <li><a href="https://www.oliveyoung.co.kr/store/main/getBestList.do" target="_blank" rel="noopener noreferrer">올리브영 공식 랭킹 페이지</a></li>
-            <li><a href="https://www.daisomall.co.kr/ds/rank/C105" target="_blank" rel="noopener noreferrer">다이소몰 공식 판매 랭킹 페이지</a></li>
+            <li><a href="https://www.oliveyoung.co.kr/store/main/getBestList.do" target="_blank" rel="noopener noreferrer">Olive Young official ranking page</a></li>
+            <li><a href="https://www.daisomall.co.kr/ds/rank/C105" target="_blank" rel="noopener noreferrer">Daisomall official sales ranking page</a></li>
           </ul>
 
-          <h2>문의</h2>
-          <p>사이트에 대한 의견이나 잘못된 정보 정정 요청은 <a href="contact.html">문의 페이지</a>를 확인해 주세요.</p>
+          <h2>Contact</h2>
+          <p>For feedback about the site or requests to correct inaccurate information, see the <a href="contact.html">Contact page</a>.</p>
         </div>
       </div>
     </section>
@@ -79,16 +79,16 @@
 
   <footer class="site-footer">
     <div class="wrap">
-      <p class="disclaimer">본 사이트는 올리브영·다이소와 무관한 비공식 정보 사이트입니다. 상품명·상표의 권리는 각 권리자에게 있습니다. 순위와 가격은 공개된 공식 페이지를 기준으로 하며, 실제와 다를 수 있습니다.</p>
+      <p class="disclaimer">This site is an unofficial information site and is not affiliated with Olive Young or Daiso. Product names and trademarks belong to their respective owners. Rankings and prices are based on publicly available official pages and may differ from actual values.</p>
       <ul class="footer-links">
-        <li><a href="about.html">소개</a></li>
-        <li><a href="oliveyoung.html">올리브영 랭킹</a></li>
-        <li><a href="daiso.html">다이소 랭킹</a></li>
-        <li><a href="travel.html">한국여행</a></li>
-        <li><a href="insights.html">랭킹 분석</a></li>
-        <li><a href="guides.html">가이드</a></li>
-        <li><a href="privacy.html">개인정보처리방침</a></li>
-        <li><a href="contact.html">문의</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="oliveyoung.html">Olive Young Rankings</a></li>
+        <li><a href="daiso.html">Daiso Rankings</a></li>
+        <li><a href="travel.html">Korea Travel</a></li>
+        <li><a href="insights.html">Insights</a></li>
+        <li><a href="guides.html">Guides</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="contact.html">Contact</a></li>
       </ul>
       <p class="copyright">© 2026 olivrank</p>
     </div>

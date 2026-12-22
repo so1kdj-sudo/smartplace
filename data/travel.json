@@ -1,16 +1,16 @@
 {
   "updated_at": "2026-12-22T15:49:01+09:00",
-  "note": "인스타그램 해시태그 페이지 표본 조사 기준(2026-12-22). 순위는 '인스타 언급 기준'(표본 게시물에서 장소가 이름으로 언급된 게시물 수, 동률이면 출처 게시물들의 좋아요 합)이며 실제 방문자 수·매출 순위가 아님. 자세한 조사 메모는 work/olivrank-travel/travel-research.md.",
+  "note": "Based on a sample survey of Instagram hashtag pages (2026-12-22). Ranking is by 'Instagram mentions' (number of sample posts that name the place, ties broken by total likes of the source posts) and is not a ranking of actual visitor counts or revenue. Detailed research notes are in work/olivrank-travel/travel-research.md.",
   "sections": {
     "foreign": {
-      "title": "외국인이 인스타에 올린 한국 여행지",
-      "note": "영어권 외국인 여행 계정 게시물 표본(해시태그 #koreatravel #koreatrip #travelkorea #visitkorea #seoultravel #busantravel #jejutravel 등)에서 언급된 장소. 순위는 인스타 언급 기준.",
+      "title": "Korea Travel Destinations from International Instagram Posts",
+      "note": "Places mentioned in a sample of posts from English-language international travel accounts (hashtags such as #koreatravel, #koreatrip, #travelkorea, #visitkorea, #seoultravel, #busantravel, #jejutravel). Ranked by Instagram mentions.",
       "items": [
         {
           "rank": 1,
-          "name": "익선동 한옥거리",
-          "region": "서울 종로구 익선동",
-          "summary": "을지로와 종로 사이, 좁은 골목마다 한옥이 이어진 동네. 한옥을 개조한 카페·베이커리·소품숍이 모여 있어 '사진 찍기 좋은 골목'으로 가장 많이 언급됐다.",
+          "name": "Ikseon-dong Hanok Street",
+          "region": "Ikseon-dong, Jongno-gu, Seoul",
+          "summary": "A neighborhood of hanok houses lining narrow alleys between Euljiro and Jongno. Renovated hanok cafes, bakeries, and gift shops cluster here, making it the most-mentioned 'photogenic alley.'",
           "mentions": 7,
           "sources": [
             {
@@ -29,9 +29,9 @@
         },
         {
           "rank": 2,
-          "name": "카페 어니언 (안국·성수)",
-          "region": "서울 종로구 안국 / 성동구 성수",
-          "summary": "안국역 근처 한옥을 개조한 베이커리 카페. '서울에서 꼭 가야 할 카페' 목록에 반복해서 오르며, 성수점(Onion Cafe Seongsu)도 따로 언급됐다.",
+          "name": "Onion Cafe (Anguk / Seongsu)",
+          "region": "Anguk, Jongno-gu / Seongsu, Seongdong-gu, Seoul",
+          "summary": "A bakery cafe in a renovated hanok near Anguk Station. It appears repeatedly on 'must-visit cafes in Seoul' lists, and its Seongsu branch (Onion Cafe Seongsu) was mentioned separately.",
           "mentions": 6,
           "sources": [
             {
@@ -50,9 +50,9 @@
         },
         {
           "rank": 3,
-          "name": "북촌한옥마을",
-          "region": "서울 종로구",
-          "summary": "경복궁·창덕궁 사이의 전통 한옥 골목. 외국인 코스에서 궁과 세트로 자주 등장하며 한복 입고 걷는 곳으로 소개된다.",
+          "name": "Bukchon Hanok Village",
+          "region": "Jongno-gu, Seoul",
+          "summary": "Traditional hanok alleys between Gyeongbokgung and Changdeokgung palaces. It often appears paired with palaces on international itineraries and is described as a place to walk in hanbok.",
           "mentions": 6,
           "sources": [
             {
@@ -71,9 +71,9 @@
         },
         {
           "rank": 4,
-          "name": "경복궁",
-          "region": "서울 종로구",
-          "summary": "조선왕조의 법궁. '서울 1일 코스'에 거의 빠지지 않고, 수원 나들이와 묶어 한국 전통 명소의 대표로 등장한다.",
+          "name": "Gyeongbokgung Palace",
+          "region": "Jongno-gu, Seoul",
+          "summary": "The main palace of the Joseon dynasty. It is almost always included on 'one-day Seoul itineraries' and appears as the representative Korean heritage site, often paired with a Suwon day trip.",
           "mentions": 5,
           "sources": [
             {
@@ -92,9 +92,9 @@
         },
         {
           "rank": 5,
-          "name": "광안리 해변",
-          "region": "부산 수영구",
-          "summary": "광안대교 야경을 보는 해변. '부산 가면 꼭 가야 할 곳' 목록과 야간 코스에서 반복 언급된다.",
+          "name": "Gwangalli Beach",
+          "region": "Suyeong-gu, Busan",
+          "summary": "A beach with views of the Gwangandaegyo Bridge at night. It is repeatedly mentioned in 'must-visit Busan' lists and night itineraries.",
           "mentions": 5,
           "sources": [
             {
@@ -113,9 +113,9 @@
         },
         {
           "rank": 6,
-          "name": "은평한옥마을",
-          "region": "서울 은평구 진관동",
-          "summary": "북한산 아래 조성된 한옥 마을. 1인1잔·카페폭포 같은 '뷰 좋은 카페' 코스와 함께 소개된다.",
+          "name": "Eunpyeong Hanok Village",
+          "region": "Jingwan-dong, Eunpyeong-gu, Seoul",
+          "summary": "A hanok village built below Bukhansan mountain. It is introduced together with 'cafes with a view' itineraries such as 1in1jan and Cafe Pokpo.",
           "mentions": 5,
           "sources": [
             {
@@ -134,9 +134,9 @@
         },
         {
           "rank": 7,
-          "name": "청수당 베이커리",
-          "region": "서울 종로구 익선동",
-          "summary": "익선동의 한옥 카페. '서울 꼭 가볼 카페' 목록에 반복 등장하고, 외국인 맛집 목록에도 이름을 올렸다.",
+          "name": "Cheongsudang Bakery",
+          "region": "Ikseon-dong, Jongno-gu, Seoul",
+          "summary": "A hanok cafe in Ikseon-dong. It appears repeatedly on 'must-visit cafes in Seoul' lists and also made international traveler food lists.",
           "mentions": 5,
           "sources": [
             {
@@ -155,9 +155,9 @@
         },
         {
           "rank": 8,
-          "name": "홍대",
-          "region": "서울 마포구",
-          "summary": "버스킹·쇼핑·K-컬처 거리. '서울 갈 만한 곳'과 '숙소 잡기 좋은 동네' 목록에 자주 나온다.",
+          "name": "Hongdae",
+          "region": "Mapo-gu, Seoul",
+          "summary": "A street of busking, shopping, and K-culture. It shows up often on 'places to visit in Seoul' and 'neighborhoods good for lodging' lists.",
           "mentions": 4,
           "sources": [
             {
@@ -176,9 +176,9 @@
         },
         {
           "rank": 9,
-          "name": "남산서울타워",
-          "region": "서울 용산구",
-          "summary": "남산 위의 전망 타워. 전망대와 한식당(HanCook), 남산 케이블카 코스로 소개된다.",
+          "name": "Namsan Seoul Tower",
+          "region": "Yongsan-gu, Seoul",
+          "summary": "An observation tower atop Namsan. It is introduced as an observatory, a Korean restaurant (HanCook), and a Namsan cable car itinerary.",
           "mentions": 4,
           "sources": [
             {
@@ -197,9 +197,9 @@
         },
         {
           "rank": 10,
-          "name": "명동",
-          "region": "서울 중구",
-          "summary": "쇼핑·환전·노점 음식이 모인 번화가. 1일 코스의 마지막 장소나 '숙소 잡기 좋은 동네'로 꼽힌다.",
+          "name": "Myeongdong",
+          "region": "Jung-gu, Seoul",
+          "summary": "A bustling district of shopping, currency exchange, and street food. It is often picked as the last stop of a one-day itinerary or as a 'neighborhood good for lodging.'",
           "mentions": 4,
           "sources": [
             {
@@ -218,9 +218,9 @@
         },
         {
           "rank": 11,
-          "name": "감천문화마을",
-          "region": "부산 사하구",
-          "summary": "알록달록한 계단 마을. 부산 여행 게시물 대부분의 목록에 들어가는 대표 명소.",
+          "name": "Gamcheon Culture Village",
+          "region": "Saha-gu, Busan",
+          "summary": "A hillside village of colorful stairways. It is a representative attraction that appears on most Busan travel post lists.",
           "mentions": 4,
           "sources": [
             {
@@ -239,9 +239,9 @@
         },
         {
           "rank": 12,
-          "name": "자갈치시장",
-          "region": "부산 중구",
-          "summary": "해산물 시장. 부산 먹거리·시장 코스에서 자주 언급된다.",
+          "name": "Jagalchi Market",
+          "region": "Jung-gu, Busan",
+          "summary": "A seafood market. It is frequently mentioned on Busan food and market itineraries.",
           "mentions": 4,
           "sources": [
             {
@@ -260,9 +260,9 @@
         },
         {
           "rank": 13,
-          "name": "별마당 도서관 (COEX)",
-          "region": "서울 강남구 삼성동",
-          "summary": "코엑스 몰 안의 대형 도서관. '서울 실내 가볼 곳'과 강남 코스로 소개된다.",
+          "name": "Starfield Library (COEX)",
+          "region": "Samseong-dong, Gangnam-gu, Seoul",
+          "summary": "A large library inside COEX Mall. It is introduced on 'indoor places to visit in Seoul' and Gangnam itineraries.",
           "mentions": 3,
           "sources": [
             {
@@ -281,9 +281,9 @@
         },
         {
           "rank": 14,
-          "name": "청계천",
-          "region": "서울 종로·중구",
-          "summary": "도심을 흐르는 물길 산책로. 도심 코스의 저녁 산책 장소로 소개된다.",
+          "name": "Cheonggyecheon Stream",
+          "region": "Jongno/Jung-gu, Seoul",
+          "summary": "A streamside walking path through downtown. It is introduced as an evening stroll spot on downtown itineraries.",
           "mentions": 3,
           "sources": [
             {
@@ -302,9 +302,9 @@
         },
         {
           "rank": 15,
-          "name": "해운대 블루라인파크",
-          "region": "부산 해운대구",
-          "summary": "해안열차와 스카이캡슐을 타는 해안 관광열차. 해운대 해변과 묶여 부산 필수 코스로 소개된다.",
+          "name": "Haeundae Blueline Park",
+          "region": "Haeundae-gu, Busan",
+          "summary": "A coastal sightseeing train with a beach train and Sky Capsule. It is introduced with Haeundae Beach as an essential Busan itinerary.",
           "mentions": 3,
           "sources": [
             {
@@ -325,15 +325,15 @@
       "sample_posts": 65
     },
     "korean": {
-      "title": "한국인이 인스타에 추천한 로컬 맛집·카페",
-      "note": "한국어 계정 게시물 표본(해시태그 #서울맛집 #부산맛집 #제주맛집 #서울카페 #연남동카페 #을지로맛집 #성수맛집 #제주맛집 #부산여행 등)에서 상호명이 언급된 로컬 맛집·카페. 순위는 인스타 언급 기준(표본 내 언급 게시물 수, 동률이면 출처 게시물 좋아요 합). 실제 평점·방문자 수 순위가 아님. 2026-12-22 추가 표본: #성수카페 #연남동맛집 #홍대맛집 #을지로카페 #부산카페 #제주카페 #전주맛집 #한국여행.",
+      "title": "Local Restaurants and Cafes Recommended by Koreans on Instagram",
+      "note": "Local restaurants and cafes whose business names were mentioned in a sample of Korean-language account posts (hashtags such as #SeoulEats #BusanEats #JejuEats #SeoulCafe #YeonnamDongCafe #EuljiroEats #SeongsuEats #BusanTravel). Ranked by Instagram mentions (number of mentioning posts in the sample, ties broken by total likes of the source posts). Not a ranking of actual ratings or visitor counts. Additional sample (2026-12-22): #SeongsuCafe #YeonnamDongEats #HongdaeEats #EuljiroCafe #BusanCafe #JejuCafe #JeonjuEats #KoreaTravel.",
       "items": [
         {
           "rank": 1,
-          "name": "팀홀튼 밴프 타운 성수점",
-          "region": "서울 성동구 성수동",
-          "category": "카페",
-          "summary": "캐나다 밴프 마을을 옮겨 놓은 듯한 플래그십 카페. 폭포·카누·산장 분위기와 화덕 베이글·베이커리로 성수 카페 게시물 세 곳에서 반복 언급됐다.",
+          "name": "Tim Hortons Banff Town Seongsu",
+          "region": "Seongsu-dong, Seongdong-gu, Seoul",
+          "category": "Cafe",
+          "summary": "A flagship cafe that feels like Banff town in Canada transplanted to Seoul. Its waterfall, canoe, and cabin atmosphere, plus wood-fired bagels and bakery items, were mentioned repeatedly in three Seongsu cafe posts.",
           "mentions": 3,
           "sources": [
             {
@@ -358,10 +358,10 @@
         },
         {
           "rank": 2,
-          "name": "따우전드",
-          "region": "서울 성동구 성수동",
-          "category": "카페",
-          "summary": "아메리칸 스타일 파이 전문 카페. 성수 카페 추천 목록 세 곳에서 겹쳐 언급됐다.",
+          "name": "Ttaujeondeu",
+          "region": "Seongsu-dong, Seongdong-gu, Seoul",
+          "category": "Cafe",
+          "summary": "An American-style pie cafe. It was mentioned across three Seongsu cafe recommendation lists.",
           "mentions": 3,
           "sources": [
             {
@@ -387,10 +387,10 @@
         },
         {
           "rank": 3,
-          "name": "도토리오븐",
-          "region": "서울 성동구 성수동",
-          "category": "카페",
-          "summary": "지브리 감성의 디저트 카페. 성수 카페 추천 목록 세 곳에서 겹쳐 언급됐다.",
+          "name": "Dotori Oven",
+          "region": "Seongsu-dong, Seongdong-gu, Seoul",
+          "category": "Cafe",
+          "summary": "A dessert cafe with Studio Ghibli vibes. It was mentioned across three Seongsu cafe recommendation lists.",
           "mentions": 3,
           "sources": [
             {
@@ -416,10 +416,10 @@
         },
         {
           "rank": 4,
-          "name": "성수율",
-          "region": "서울 성동구 성수동",
-          "category": "카페",
-          "summary": "30만 장 벽돌로 만든 청음(음악 감상) 카페. 성수 카페 리스트 세 곳에서 반복 등장했다.",
+          "name": "Seongsuyul",
+          "region": "Seongsu-dong, Seongdong-gu, Seoul",
+          "category": "Cafe",
+          "summary": "A listening (music appreciation) cafe built from 300,000 bricks. It appeared repeatedly in three Seongsu cafe lists.",
           "mentions": 3,
           "sources": [
             {
@@ -445,10 +445,10 @@
         },
         {
           "rank": 5,
-          "name": "조앤도슨",
-          "region": "서울 마포구 연남동 / 종로구 광화문",
-          "category": "카페",
-          "summary": "프렌치토스트와 밀크티 조합으로 알려진 카페. 서울 카페·연남동 카페·프렌치토스트 리스트 세 곳에서 겹쳐 소개됐다.",
+          "name": "Joan Dodson",
+          "region": "Yeonnam-dong, Mapo-gu / Gwanghwamun, Jongno-gu, Seoul",
+          "category": "Cafe",
+          "summary": "A cafe known for the French toast and milk tea combination. It was featured across three lists: Seoul cafes, Yeonnam-dong cafes, and French toast.",
           "mentions": 3,
           "sources": [
             {
@@ -473,10 +473,10 @@
         },
         {
           "rank": 6,
-          "name": "남산요이",
-          "region": "서울 용산구 용리단길",
-          "category": "맛집",
-          "summary": "용리단길의 일식 다이닝. 서로 다른 서울맛집 게시물 두 곳에서 소개됐다.",
+          "name": "Namsan Yoi",
+          "region": "Yongridan-gil, Yongsan-gu, Seoul",
+          "category": "Restaurant",
+          "summary": "A Japanese restaurant on Yongridan-gil. It was featured in two different Seoul restaurant posts.",
           "mentions": 2,
           "sources": [
             {
@@ -497,10 +497,10 @@
         },
         {
           "rank": 7,
-          "name": "웨이브온",
-          "region": "부산 기장군 장안읍",
-          "category": "카페",
-          "summary": "기장 해맞이로의 오션뷰 카페. 부산 오션뷰 카페 목록과 부산 커피 추천 목록에 모두 이름을 올렸다.",
+          "name": "Wave On",
+          "region": "Jangan-eup, Gijang-gun, Busan",
+          "category": "Cafe",
+          "summary": "An ocean-view cafe on Gijang Haemaji-ro. It made both a Busan ocean-view cafe list and a Busan coffee recommendation list.",
           "mentions": 2,
           "sources": [
             {
@@ -521,10 +521,10 @@
         },
         {
           "rank": 8,
-          "name": "로우키 커피",
-          "region": "서울 성동구 성수동",
-          "category": "카페",
-          "summary": "성수 연무장3길의 스페셜티 커피 카페(로우키 성수점). 서울 카페 라떼·성수 카페 리스트 두 곳에 올랐다.",
+          "name": "Lowkey Coffee",
+          "region": "Seongsu-dong, Seongdong-gu, Seoul",
+          "category": "Cafe",
+          "summary": "A specialty coffee cafe on Yeonmujang 3-gil in Seongsu (Lowkey Seongsu). It appeared on two lists: Seoul cafe lattes and Seongsu cafes.",
           "mentions": 2,
           "sources": [
             {
@@ -545,10 +545,10 @@
         },
         {
           "rank": 9,
-          "name": "언라인",
-          "region": "서울 성동구 성수동",
-          "category": "카페",
-          "summary": "바게트 샌드위치 전문 신상 카페. 성수 카페 코스 게시물 두 곳에서 겹쳐 소개됐다(한 곳은 광고 표기).",
+          "name": "Unline",
+          "region": "Seongsu-dong, Seongdong-gu, Seoul",
+          "category": "Cafe",
+          "summary": "A new cafe specializing in baguette sandwiches. It was featured across two Seongsu cafe itinerary posts (one marked as an ad).",
           "mentions": 2,
           "sources": [
             {
@@ -569,10 +569,10 @@
         },
         {
           "rank": 10,
-          "name": "팽페르뒤",
-          "region": "서울 마포구 연남동",
-          "category": "카페",
-          "summary": "화덕에서 구워내는 프렌치토스트로 꼽히는 연남동 카페. '연남동 카페 7곳'과 '프렌치토스트 맛집 6곳'에 모두 등장했다.",
+          "name": "Pang Perdue",
+          "region": "Yeonnam-dong, Mapo-gu, Seoul",
+          "category": "Cafe",
+          "summary": "A Yeonnam-dong cafe highly rated for French toast baked in a wood-fired oven. It appeared on both '7 Yeonnam-dong cafes' and '6 French toast spots.'",
           "mentions": 2,
           "sources": [
             {
@@ -593,10 +593,10 @@
         },
         {
           "rank": 11,
-          "name": "모모스커피",
-          "region": "부산 영도구 봉래동",
-          "category": "카페",
-          "summary": "부산 영도 본점을 둔 스페셜티 커피 브랜드. 부산 커피 맛집 목록과 '2026 인기 카페' 게시물에서 반복 언급됐다.",
+          "name": "Momos Coffee",
+          "region": "Bongnae-dong, Yeongdo-gu, Busan",
+          "category": "Cafe",
+          "summary": "A specialty coffee brand with its main branch in Yeongdo, Busan. It was repeatedly mentioned in a Busan coffee list and a '2026 popular cafes' post.",
           "mentions": 2,
           "sources": [
             {
@@ -617,10 +617,10 @@
         },
         {
           "rank": 12,
-          "name": "밀라노식당",
-          "region": "서울 마포구 연남동",
-          "category": "맛집",
-          "summary": "연남동의 경양식·파스타집. 연남동 맛집 리스트 두 곳에서 소개됐다.",
+          "name": "Milano Sikdang",
+          "region": "Yeonnam-dong, Mapo-gu, Seoul",
+          "category": "Restaurant",
+          "summary": "A Western-style and pasta restaurant in Yeonnam-dong. It was featured in two Yeonnam-dong restaurant lists.",
           "mentions": 2,
           "sources": [
             {
@@ -640,10 +640,10 @@
         },
         {
           "rank": 13,
-          "name": "삼덕통닭 (신촌점·방이점)",
-          "region": "서울 서대문구 신촌 / 송파구 방이",
-          "category": "맛집",
-          "summary": "감자를 입혀 튀긴 '감자치킨'으로 화제가 된 통닭집. 게시물 좋아요 230만 개를 넘으며 표본에서 반응이 가장 컸다.",
+          "name": "Samdeok Tongdak (Sinchon · Bangi)",
+          "region": "Sinchon, Seodaemun-gu / Bangi, Songpa-gu, Seoul",
+          "category": "Restaurant",
+          "summary": "A fried chicken shop that went viral for its 'potato chicken' coated in potatoes. Its post drew over 2.3 million likes—the strongest response in the sample.",
           "mentions": 1,
           "sources": [
             {
@@ -659,10 +659,10 @@
         },
         {
           "rank": 14,
-          "name": "팔계집 연남본점",
-          "region": "서울 마포구 연남동",
-          "category": "맛집",
-          "summary": "연남동 성미산로의 돼지고기·야장(야외 테이블) 맛집으로 소개된 곳.",
+          "name": "Palgyejip Yeonnam Main Branch",
+          "region": "Yeonnam-dong, Mapo-gu, Seoul",
+          "category": "Restaurant",
+          "summary": "A pork and outdoor-table (yajang) restaurant on Seongmisan-ro in Yeonnam-dong.",
           "mentions": 1,
           "sources": [
             {
@@ -678,10 +678,10 @@
         },
         {
           "rank": 15,
-          "name": "오우피제리아",
-          "region": "부산 수영구 광안리",
-          "category": "맛집",
-          "summary": "광안리 인근의 피자·양식집. 부산맛집 게시물에서 높은 반응(좋아요 2.7만)을 얻었다.",
+          "name": "Ou Pizzeria",
+          "region": "Gwangalli, Suyeong-gu, Busan",
+          "category": "Restaurant",
+          "summary": "A pizza and Western restaurant near Gwangalli. It drew strong reactions (about 27K likes) on a Busan restaurant post.",
           "mentions": 1,
           "sources": [
             {
@@ -697,8 +697,8 @@
         }
       ],
       "sample_posts": 76,
-      "read_note": "2026-12-22 추가 표본 확대: 새 해시태그(#성수카페 #연남동맛집 #홍대맛집 #을지로카페 #부산카페 #제주카페 #전주맛집 #한국여행)에서 새 한국어 게시물 34개를 더 읽음(그중 캡션에 상호명 확인 27개). 기존 42개 + 새 34개 = 76개 게시물 표본 기준으로 재정렬. 좋아요를 볼 수 없는 게시물은 likes_partial 처리."
+      "read_note": "Additional sample expansion on 2026-12-22: read 34 more Korean-language posts from new hashtags (#SeongsuCafe #YeonnamDongEats #HongdaeEats #EuljiroCafe #BusanCafe #JejuCafe #JeonjuEats #KoreaTravel), 27 of which had a business name visible in the caption. Re-ranked on a sample of 42 original + 34 new = 76 posts. Posts whose likes were not visible are flagged likes_partial."
     }
   },
-  "coord_note": "좌표는 지도 조회 기준의 대표 지점(동네·역·매장)이며 실제 매장 위치와 조금 다를 수 있습니다. 가까운 순 정렬은 두 지점 사이의 직선거리 기준입니다."
+  "coord_note": "Coordinates are representative points from map lookups (neighborhood, station, or store) and may differ slightly from the actual store location. Nearest-first sorting uses straight-line distance between two points."
 }

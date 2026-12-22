@@ -1,80 +1,89 @@
 # olivrank
 
-올리브영·다이소의 공개된 공식 판매 랭킹을 매일 모아 보여 주는 순수 정적 사이트입니다.
-외부 라이브러리·CDN·이미지 없이 HTML/CSS/JS만으로 동작하며, GitHub Pages 같은 정적 호스팅에 그대로 올릴 수 있습니다.
+A purely static site that collects and presents Olive Young's and Daiso's public official sales rankings every day.
+It runs on HTML/CSS/JS alone with no external libraries, CDNs, or images, and can be deployed as-is to static hosting such as GitHub Pages.
 
-## 폴더 구조
+## Folder structure
 
 ```
 olivrank/
-├── index.html          홈 (TOP 10 미리보기, 출처 안내)
-├── oliveyoung.html     올리브영 오늘의 랭킹 TOP 100
-├── daiso.html          다이소몰 판매 랭킹 (일간/주간)
-├── about.html          사이트 소개
-├── privacy.html        개인정보처리방침 (애드센스 대비)
-├── contact.html        문의 (이메일 미정, TODO 주석 있음)
-├── robots.txt          전체 허용 + sitemap
-├── sitemap.xml         https://olivrank.com/ 기준 주요 URL
+├── index.html          Home (Top 10 previews, source notes)
+├── oliveyoung.html     Olive Young Today's Ranking Top 100
+├── daiso.html          Daisomall sales ranking (daily/weekly)
+├── travel.html         Korea travel recommendations from Instagram
+├── insights.html       Today's ranking insights
+├── guides.html         Guides index
+├── guide-oliveyoung.html
+├── guide-daiso.html
+├── guide-travel-instagram.html
+├── about.html          About the site
+├── privacy.html        Privacy policy
+├── contact.html        Contact
+├── robots.txt          Allow all + sitemap
+├── sitemap.xml         Main URLs under https://olivrank.com/
 ├── assets/
-│   ├── style.css       공통 스타일 (모바일 우선)
-│   ├── app.js          JSON을 읽어 표·미리보기 렌더링
-│   └── favicon.svg     사이트 아이콘 (직접 만든 단순 도형)
+│   ├── style.css       Shared styles (mobile first)
+│   ├── app.js          Reads JSON and renders tables/previews
+│   └── favicon.svg     Site icon (simple shapes, made by hand)
 └── data/
-    ├── oliveyoung.json       올리브영 오늘의 랭킹 TOP 100
-    ├── daiso.json            다이소몰 일간 랭킹 상위 90
-    └── daiso-weekly.json     다이소몰 주간 랭킹 상위 60
+    ├── oliveyoung.json       Olive Young Today's Ranking Top 100
+    ├── daiso.json            Daisomall daily ranking top 90
+    ├── daiso-weekly.json     Daisomall weekly ranking top 60
+    └── travel.json           Korea travel recommendation sample
 ```
 
-## 데이터 갱신 방법
+## Updating the data
 
-각 JSON 파일의 `items` 배열과 `updated_at`만 새 값으로 바꾸면 사이트가 바로 갱신됩니다.
+Replacing only the `items` array and `updated_at` in each JSON file updates the site immediately.
 
 ### `data/oliveyoung.json`
 
-| 필드 | 설명 |
+| Field | Description |
 | --- | --- |
-| `source`, `source_url` | 출처 이름과 주소 |
-| `collected_at` | 수집 날짜 (YYYY-MM-DD) |
-| `updated_at` | 갱신 시각 (ISO 8601, +09:00) |
-| `items[].rank` | 순위 (1~100) |
-| `items[].brand` | 브랜드 |
-| `items[].name` | 상품명 |
-| `items[].price` | 표시 판매가 (원, 숫자) |
-| `items[].list_price` | 정가 (원). 별도 정가 표시가 없으면 `null` |
-| `items[].url` | 상품 URL (확인 못 하면 `null`) |
-| `items[].flags` | 세일·쿠폰·증정·오늘드림·1+1·2+1 등 표시 |
-| `items[].price_range` | 옵션 등으로 가격대가 있으면 `true` ('~' 표시) |
+| `source`, `source_url` | Source name and URL |
+| `collected_at` | Collection date (YYYY-MM-DD) |
+| `updated_at` | Update time (ISO 8601, +09:00) |
+| `items[].rank` | Rank (1–100) |
+| `items[].brand` | Brand |
+| `items[].name` | Product name |
+| `items[].price` | Displayed sale price (KRW, number) |
+| `items[].list_price` | List price (KRW). `null` if no separate list price is shown |
+| `items[].url` | Product URL (`null` if it could not be confirmed) |
+| `items[].flags` | Labels such as Sale, Coupon, Gift, Today Delivery, 1+1, 2+1 (stored in Korean) |
+| `items[].price_range` | `true` when the price varies by option (`~` suffix) |
 
 ### `data/daiso.json`, `data/daiso-weekly.json`
 
-| 필드 | 설명 |
+| Field | Description |
 | --- | --- |
-| `ranking_type` | `일간` 또는 `주간` |
-| `updated_at` | 갱신 시각 (ISO 8601, +09:00) |
-| `items[].rank` | 순위 |
-| `items[].name` | 상품명 |
-| `items[].price` | 가격 (원, 숫자) |
-| `items[].url` | 상품 URL. 확인 못 하면 `null` |
-| `items[].rating` | 평점 (없으면 `null`) |
-| `items[].reviews` | 리뷰 수 표시 문자열 (예: `"9,999+"`, 없으면 `null`) |
-| `items[].purchase` | 구매 표시 (예: `"구매 57만+"`, 없으면 `null`) |
-| `items[].viewers` | 보는 중 표시 (예: `"2.2천명 보는 중"`, 없으면 `null`) |
-| `items[].badges` | 배지 목록 (2026 BEST, SNS 핫템, 2026 ROOKIE, 국민득템, 천원의 행복, 생활꿀템, UV 차단, 급상승 등) |
-| `items[].rising` | 급상승 표시 여부 |
-| `items[].flags` | 배송 표시 (택배배송/매장픽업/오늘배송) |
+| `ranking_type` | `일간` (daily) or `주간` (weekly) |
+| `updated_at` | Update time (ISO 8601, +09:00) |
+| `items[].rank` | Rank |
+| `items[].name` | Product name |
+| `items[].price` | Price (KRW, number) |
+| `items[].url` | Product URL. `null` if it could not be confirmed |
+| `items[].rating` | Rating (`null` if none) |
+| `items[].reviews` | Review count display string (e.g. `"9,999+"`, `null` if none) |
+| `items[].purchase` | Purchase count display string (e.g. `"구매 57만+"`, `null` if none) |
+| `items[].viewers` | Watching-now display string (e.g. `"2.2천명 보는 중"`, `null` if none) |
+| `items[].badges` | Badge list (2026 BEST, SNS 핫템, 2026 ROOKIE, 국민득템, 천원의 행복, 생활꿀템, UV 차단, 급상승, etc.) |
+| `items[].rising` | Whether the product is marked rising |
+| `items[].flags` | Delivery labels (택배배송 / 매장픽업 / 오늘배송) |
 
-## 로컬에서 미리 보기
+Product and brand names in the product JSON files are kept in Korean exactly as listed on the official store pages so they can be matched in-store. `assets/app.js` maps the Korean flag, badge, shipping, and metadata strings to English labels for display; the JSON values themselves are not changed.
 
-`fetch`로 JSON을 읽으므로 `file://`로 열면 동작하지 않습니다. 폴더에서 간단한 HTTP 서버를 띄워 확인하세요.
+## Preview locally
+
+The pages read JSON with `fetch`, so opening them via `file://` won't work. Start a simple HTTP server in the folder:
 
 ```bash
 cd work/olivrank
 python3 -m http.server 8000
-# 브라우저에서 http://localhost:8000/ 열기
+# Open http://localhost:8000/ in a browser
 ```
 
-## 아직 정하지 않은 것
+## Notes
 
-- 문의 이메일: `contact.html`, `privacy.html`에 "문의 이메일 준비 중"으로 표시되어 있고 TODO 주석이 있습니다.
-- 애드센스 코드: 승인 전이므로 넣지 않았습니다.
-- 도메인 `olivrank.com`: 아직 구매 전이며, canonical·OG·sitemap URL은 이 도메인 기준으로 작성했습니다.
+- Contact email: `so1kdj@gmail.com` (shown on `contact.html` and `privacy.html`)
+- AdSense code: not included yet (pending approval)
+- Domain `olivrank.com` is live; canonical, OG, and sitemap URLs use this domain
