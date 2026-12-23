@@ -11,6 +11,10 @@
     productEn: "data/product-en.json"
   };
 
+  /* Korea Travel is temporarily hidden (noindex, files kept for later) while we focus on AdSense.
+     When false, the insights page does not load travel.json, does not show the travel tile/section. */
+  var TRAVEL_ENABLED = false;
+
   /* Display labels for Korean values kept verbatim in the product JSON files.
      Comparisons and styling still use the original Korean keys. */
   var FLAG_LABELS = {
@@ -1134,7 +1138,7 @@
     var oyReq = getJSON(FILES.oliveyoung).catch(function () { return null; });
     var dsReq = getJSON(FILES.daiso).catch(function () { return null; });
     var weeklyReq = getJSON(FILES.daisoWeekly).catch(function () { return null; });
-    var travelReq = getJSON(FILES.travel).catch(function () { return null; });
+    var travelReq = TRAVEL_ENABLED ? getJSON(FILES.travel).catch(function () { return null; }) : Promise.resolve(null);
     var mapReq = loadProductMap();
 
     Promise.all([oyReq, dsReq, weeklyReq, travelReq, mapReq]).then(function (res) {
@@ -1145,14 +1149,14 @@
         oy && oy.updated_at,
         ds && ds.updated_at,
         weekly && weekly.updated_at,
-        travel && travel.updated_at
+        TRAVEL_ENABLED && travel && travel.updated_at
       ]);
       if (latest) setUpdated("insights", latest);
 
       show("oy", renderInsightsOy(oy));
       show("ds", renderInsightsDs(ds));
       show("weekly", renderInsightsWeekly(weekly, ds));
-      show("travel", renderInsightsTravel(travel));
+      show("travel", TRAVEL_ENABLED && renderInsightsTravel(travel));
     });
   }
 
