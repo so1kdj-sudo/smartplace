@@ -4,6 +4,7 @@
 
   var FILES = {
     oliveyoung: "data/oliveyoung.json",
+    oliveyoungCategories: "data/oliveyoung-categories.json",
     daiso: "data/daiso.json",
     daisoWeekly: "data/daiso-weekly.json",
     travel: "data/travel.json",
@@ -310,20 +311,109 @@
       "</tr>";
   }
 
+  var OY_CATEGORY_KEYS = ["skincare", "mask", "suncare", "makeup"];
+
   function initOliveYoung() {
     var body = document.getElementById("oy-body");
     if (!body) return;
-    Promise.all([getJSON(FILES.oliveyoung), loadProductMap()]).then(function (results) {
-      var data = results[0];
-      var items = data.items || [];
+    var tabButtons = document.querySelectorAll("[data-oy-tab]");
+    var panels = document.querySelectorAll("[data-oy-panel]");
+    var note = document.getElementById("oy-tab-note");
+    var categories = null;
+    var overallCount = 0;
+
+    function setNote(key) {
+      if (!note) return;
+      if (key === "overall") {
+        note.textContent = overallCount ? "Overall Top " + overallCount : "";
+      } else if (categories && categories[key]) {
+        var cat = categories[key];
+        note.textContent = (cat.title || key) + " Top " + ((cat.items || []).length);
+      } else {
+        note.textContent = "";
+      }
+    }
+
+    function select(key) {
+      if (key !== "overall" && !(categories && categories[key])) key = "overall";
+      for (var i = 0; i < tabButtons.length; i++) {
+        var on = tabButtons[i].getAttribute("data-oy-tab") === key;
+        tabButtons[i].setAttribute("aria-pressed", on ? "true" : "false");
+      }
+      for (var j = 0; j < panels.length; j++) {
+        panels[j].hidden = panels[j].getAttribute("data-oy-panel") !== key;
+      }
+      setNote(key);
+      if (window.history && window.history.replaceState) {
+        var hash = "#" + key;
+        if (window.location.hash !== hash) window.history.replaceState(null, "", hash);
+      }
+    }
+
+    function renderCategory(key, cat) {
+      var tbody = document.getElementById("oy-cat-" + key + "-body");
+      if (!tbody) return;
+      var items = (cat && cat.items) || [];
       if (!items.length) {
-        body.innerHTML = errorRow(4, "No ranking data to display.");
+        tbody.innerHTML = errorRow(4, "No ranking data to display.");
         return;
       }
       var html = "";
       for (var i = 0; i < items.length; i++) html += oyRow(items[i]);
-      body.innerHTML = html;
-      setUpdated("oliveyoung", data.updated_at);
+      tbody.innerHTML = html;
+    }
+
+    for (var t = 0; t < tabButtons.length; t++) {
+      (function (btn) {
+        btn.addEventListener("click", function () {
+          select(btn.getAttribute("data-oy-tab"));
+        });
+      })(tabButtons[t]);
+    }
+
+    window.addEventListener("hashchange", function () {
+      var k = (window.location.hash || "").replace(/^#/, "");
+      if (k === "overall" || (categories && categories[k])) select(k);
+    });
+
+    var overallReq = getJSON(FILES.oliveyoung).catch(function () { return null; });
+    var catsReq = getJSON(FILES.oliveyoungCategories).catch(function () { return null; });
+    var mapReq = loadProductMap();
+
+    Promise.all([overallReq, catsReq, mapReq]).then(function (results) {
+      var data = results[0];
+      var catData = results[1];
+      if (data && data.items && data.items.length) {
+        overallCount = data.items.length;
+        var html = "";
+        for (var i = 0; i < data.items.length; i++) html += oyRow(data.items[i]);
+        body.innerHTML = html;
+      } else {
+        body.innerHTML = errorRow(4);
+      }
+
+      if (catData && catData.categories) {
+        categories = catData.categories;
+        for (var c = 0; c < OY_CATEGORY_KEYS.length; c++) {
+          var key = OY_CATEGORY_KEYS[c];
+          if (categories[key]) renderCategory(key, categories[key]);
+        }
+      } else {
+        // Category data unavailable: hide the category tabs and keep the overall table only.
+        for (var b = 0; b < tabButtons.length; b++) {
+          if (tabButtons[b].getAttribute("data-oy-tab") !== "overall") tabButtons[b].hidden = true;
+        }
+        for (var q = 0; q < panels.length; q++) {
+          if (panels[q].getAttribute("data-oy-panel") !== "overall") panels[q].hidden = true;
+        }
+      }
+
+      var latest = latestIso([data && data.updated_at, catData && catData.updated_at]);
+      if (latest) setUpdated("oliveyoung", latest);
+
+      var initial = (window.location.hash || "").replace(/^#/, "");
+      if (initial !== "overall" && !(categories && categories[initial])) initial = "overall";
+      select(initial);
     }).catch(function () {
       body.innerHTML = errorRow(4);
     });

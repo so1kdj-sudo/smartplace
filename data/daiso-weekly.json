@@ -4,7 +4,7 @@
   "ranking_type": "주간",
   "tab": "주간",
   "collected_at": "2026-12-23",
-  "updated_at": "2026-12-23T07:36:44+09:00",
+  "updated_at": "2026-12-23T09:57:23+09:00",
   "note": "'주간' 탭·전체 카테고리 기준, 상위 60위까지 수집. rating/reviews/purchase/viewers는 페이지에 표시된 값. badges는 상품 이미지의 엠블럼과 급상승 표시. image는 다이소몰 공식 상품 이미지 CDN 주소(2026-12-22 확인)이며, 원본 상품 이미지는 각 권리자에게 있습니다.",
   "items": [
     {
@@ -15,7 +15,7 @@
       "rating": 4.9,
       "reviews": "9,999+",
       "purchase": "구매 110만+",
-      "viewers": "116명 보는 중",
+      "viewers": "79명 보는 중",
       "badges": [
         "국민득템",
         "급상승"
@@ -36,7 +36,7 @@
       "rating": 4.8,
       "reviews": "9,999+",
       "purchase": "구매 99만+",
-      "viewers": "53명 보는 중",
+      "viewers": null,
       "badges": [
         "천원의 행복",
         "급상승"
@@ -57,7 +57,7 @@
       "rating": 4.9,
       "reviews": "9,999+",
       "purchase": "구매 77만+",
-      "viewers": "65명 보는 중",
+      "viewers": "57명 보는 중",
       "badges": [
         "천원의 행복",
         "급상승"
@@ -74,7 +74,7 @@
       "price": 500,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1023371",
       "rating": 4.9,
-      "reviews": "7,320",
+      "reviews": "7,321",
       "purchase": "구매 63만+",
       "viewers": null,
       "badges": [
@@ -94,9 +94,9 @@
       "price": 1000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=031386195",
       "rating": 4.7,
-      "reviews": "1,918",
+      "reviews": "1,919",
       "purchase": "구매 9.1만+",
-      "viewers": "122명 보는 중",
+      "viewers": "77명 보는 중",
       "badges": [
         "급상승"
       ],
@@ -114,7 +114,7 @@
       "rating": 4.9,
       "reviews": "9,999+",
       "purchase": "구매 57만+",
-      "viewers": "1.1천명 보는 중",
+      "viewers": "892명 보는 중",
       "badges": [
         "2026 BEST",
         "SNS 핫템",
@@ -157,7 +157,7 @@
       "rating": 4.8,
       "reviews": "2,060",
       "purchase": "구매 7.5만+",
-      "viewers": "103명 보는 중",
+      "viewers": "59명 보는 중",
       "badges": [
         "급상승"
       ],
@@ -174,9 +174,9 @@
       "price": 5000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1087776",
       "rating": 4.8,
-      "reviews": "1,860",
+      "reviews": "1,862",
       "purchase": "구매 4만+",
-      "viewers": "1천명 보는 중",
+      "viewers": "621명 보는 중",
       "badges": [
         "2026 ROOKIE",
         "급상승"
@@ -233,7 +233,7 @@
       "rating": 4.9,
       "reviews": "9,999+",
       "purchase": "구매 56만+",
-      "viewers": "84명 보는 중",
+      "viewers": "69명 보는 중",
       "badges": [
         "2026 BEST",
         "SNS 핫템",
@@ -255,7 +255,7 @@
       "rating": 4.8,
       "reviews": "9,138",
       "purchase": "구매 25만+",
-      "viewers": "82명 보는 중",
+      "viewers": "72명 보는 중",
       "badges": [
         "급상승"
       ],
@@ -273,7 +273,7 @@
       "price": 1000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1018161",
       "rating": 4.7,
-      "reviews": "6,740",
+      "reviews": "6,742",
       "purchase": "구매 20만+",
       "viewers": null,
       "badges": [
@@ -294,9 +294,9 @@
       "price": 5000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1083991",
       "rating": 4.9,
-      "reviews": "3,489",
+      "reviews": "3,492",
       "purchase": "구매 8.5만+",
-      "viewers": "998명 보는 중",
+      "viewers": "432명 보는 중",
       "badges": [
         "2026 ROOKIE",
         "급상승"
@@ -313,9 +313,9 @@
       "price": 1000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=031386203",
       "rating": 4.6,
-      "reviews": "2,070",
+      "reviews": "2,072",
       "purchase": "구매 8.4만+",
-      "viewers": "91명 보는 중",
+      "viewers": null,
       "badges": [
         "급상승"
       ],
@@ -332,9 +332,9 @@
       "price": 1000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1066900",
       "rating": 4.8,
-      "reviews": "7,923",
+      "reviews": "7,924",
       "purchase": "구매 18만+",
-      "viewers": "76명 보는 중",
+      "viewers": "62명 보는 중",
       "badges": [
         "급상승"
       ],
@@ -354,7 +354,7 @@
       "rating": 4.7,
       "reviews": "9,999+",
       "purchase": "구매 26만+",
-      "viewers": "169명 보는 중",
+      "viewers": "143명 보는 중",
       "badges": [
         "SNS 핫템",
         "급상승"
@@ -375,7 +375,7 @@
       "rating": 4.8,
       "reviews": "9,999+",
       "purchase": "구매 27만+",
-      "viewers": "199명 보는 중",
+      "viewers": "183명 보는 중",
       "badges": [
         "2026 BEST",
         "SNS 핫템",
@@ -397,7 +397,7 @@
       "rating": 4.7,
       "reviews": "1,733",
       "purchase": "구매 5.6만+",
-      "viewers": "55명 보는 중",
+      "viewers": null,
       "badges": [
         "급상승"
       ],
@@ -414,9 +414,9 @@
       "price": 2000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1072430",
       "rating": 4.8,
-      "reviews": "587",
+      "reviews": "588",
       "purchase": "구매 1.2만+",
-      "viewers": "250명 보는 중",
+      "viewers": "212명 보는 중",
       "badges": [
         "생활꿀템",
         "급상승"
@@ -437,7 +437,7 @@
       "rating": 4.6,
       "reviews": "9,999+",
       "purchase": "구매 21만+",
-      "viewers": "106명 보는 중",
+      "viewers": "98명 보는 중",
       "badges": [
         "급상승"
       ],
@@ -454,7 +454,7 @@
       "price": 1000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1031649",
       "rating": 4.8,
-      "reviews": "7,416",
+      "reviews": "7,417",
       "purchase": "구매 16만+",
       "viewers": null,
       "badges": [
@@ -474,7 +474,7 @@
       "price": 2000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1060626",
       "rating": 4.8,
-      "reviews": "7,986",
+      "reviews": "7,987",
       "purchase": "구매 13만+",
       "viewers": null,
       "badges": [
@@ -491,26 +491,6 @@
     },
     {
       "rank": 25,
-      "name": "[신상 립케어 1위] 후시덤 큐어 립 마스크",
-      "price": 3000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1079336",
-      "rating": 4.9,
-      "reviews": "1,418",
-      "purchase": "구매 2.5만+",
-      "viewers": "219명 보는 중",
-      "badges": [
-        "2026 ROOKIE",
-        "급상승"
-      ],
-      "rising": true,
-      "flags": [
-        "택배배송",
-        "매장픽업"
-      ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20260831/0N7uCMLebZqdbEHEMlEz1079336_00_020N7uCMLebZqdbEHEMlEz.jpg"
-    },
-    {
-      "rank": 26,
       "name": "네오셀 알카라인 건전지 LR03 AAA 16개입",
       "price": 3000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1039567",
@@ -530,14 +510,14 @@
       "image": "https://cdn.daisomall.co.kr/file/PD/20241203/tfUIZQ5I7pp2wO8bNMtF1039567_00_00tfUIZQ5I7pp2wO8bNMtF.jpg"
     },
     {
-      "rank": 27,
+      "rank": 26,
       "name": "더랩바이블랑두 클리어히알속광 스킨팩 80매입",
       "price": 5000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1087763",
       "rating": 4.8,
       "reviews": "862",
-      "purchase": "구매 1.9만+",
-      "viewers": "331명 보는 중",
+      "purchase": "구매 2만+",
+      "viewers": "174명 보는 중",
       "badges": [
         "급상승"
       ],
@@ -548,14 +528,14 @@
       "image": "https://cdn.daisomall.co.kr/file/PD/20261016/2tQ7SEY5JT3aCFxsye111087763_00_012tQ7SEY5JT3aCFxsye11.jpg"
     },
     {
-      "rank": 28,
+      "rank": 27,
       "name": "김정문알로에 라센스 로에 큐어 인텐시브 2x 크림 3.5 g",
       "price": 1000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1076691",
       "rating": 4.8,
       "reviews": "5,225",
       "purchase": "구매 7.4만+",
-      "viewers": "164명 보는 중",
+      "viewers": "82명 보는 중",
       "badges": [
         "천원의 행복",
         "급상승"
@@ -567,14 +547,14 @@
       "image": "https://cdn.daisomall.co.kr/file/PD/20260427/1VCQURj7eRYZtAmSYdJY1076691_00_001VCQURj7eRYZtAmSYdJY.jpg"
     },
     {
-      "rank": 29,
+      "rank": 28,
       "name": "본셉 레티놀 2500 IU 링클샷 퍼펙터 15 ml",
       "price": 5000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1055168",
       "rating": 4.8,
       "reviews": "9,999+",
       "purchase": "구매 15만+",
-      "viewers": "145명 보는 중",
+      "viewers": "127명 보는 중",
       "badges": [
         "SNS 핫템",
         "급상승"
@@ -588,14 +568,14 @@
       "image": "https://cdn.daisomall.co.kr/file/PD/20251218/d8NqIeDpOKYbm6p44Fzf1055168_00_00d8NqIeDpOKYbm6p44Fzf.jpg"
     },
     {
-      "rank": 30,
+      "rank": 29,
       "name": "[열탕 소독] 슬라이드 실리콘 지퍼백 1 L",
       "price": 2000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1072429",
       "rating": 4.8,
       "reviews": "474",
-      "purchase": "구매 8.4천+",
-      "viewers": "139명 보는 중",
+      "purchase": "구매 8.5천+",
+      "viewers": "110명 보는 중",
       "badges": [
         "생활꿀템",
         "급상승"
@@ -609,14 +589,14 @@
       "image": "https://cdn.daisomall.co.kr/file/PD/20260804/VgGOiylC8xg7EGvcmaXJ1072429_00_01VgGOiylC8xg7EGvcmaXJ.jpg"
     },
     {
-      "rank": 31,
+      "rank": 30,
       "name": "[앰플 1위] [기미잡티리셋]본셉 비타씨 동결 건조 더블샷 앰플 키트",
       "price": 5000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1061918",
       "rating": 4.8,
       "reviews": "9,999+",
       "purchase": "구매 24만+",
-      "viewers": "122명 보는 중",
+      "viewers": "104명 보는 중",
       "badges": [
         "2026 BEST",
         "급상승"
@@ -630,14 +610,14 @@
       "image": "https://cdn.daisomall.co.kr/file/PD/20260918/cOjIuD2gIKa2yxTTz9tz1061918_00_00cOjIuD2gIKa2yxTTz9tz.jpg"
     },
     {
-      "rank": 32,
+      "rank": 31,
       "name": "[열탕 소독] 슬라이드 실리콘 지퍼백 500 ml",
       "price": 1000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1072428",
       "rating": 4.8,
       "reviews": "483",
       "purchase": "구매 8.4천+",
-      "viewers": "113명 보는 중",
+      "viewers": "95명 보는 중",
       "badges": [
         "천원의 행복",
         "급상승"
@@ -651,14 +631,14 @@
       "image": "https://cdn.daisomall.co.kr/file/PD/20260804/ZR1V6KQxUZmBWUyR8slM1072428_00_01ZR1V6KQxUZmBWUyR8slM.jpg"
     },
     {
-      "rank": 33,
+      "rank": 32,
       "name": "일체형 직사각 보관함 26 X 10 X 9 cm",
       "price": 1000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1044144",
       "rating": 4.9,
-      "reviews": "6,096",
+      "reviews": "6,097",
       "purchase": "구매 15만+",
-      "viewers": "104명 보는 중",
+      "viewers": "90명 보는 중",
       "badges": [
         "급상승"
       ],
@@ -670,14 +650,14 @@
       "image": "https://cdn.daisomall.co.kr/file/PD/20260402/h40jnvm7rTobL9kMxo631044144_00_00h40jnvm7rTobL9kMxo63.jpg"
     },
     {
-      "rank": 34,
+      "rank": 33,
       "name": "불스원 김 서림 방지 티슈 10매입",
       "price": 1000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1076590",
       "rating": 4.6,
       "reviews": "1,598",
       "purchase": "구매 2.6만+",
-      "viewers": "166명 보는 중",
+      "viewers": "113명 보는 중",
       "badges": [
         "천원의 행복",
         "급상승"
@@ -691,14 +671,14 @@
       "image": "https://cdn.daisomall.co.kr/file/PD/20260327/urdQSj6vxwWlirmFzMkl1076590_00_00urdQSj6vxwWlirmFzMkl.jpg"
     },
     {
-      "rank": 35,
+      "rank": 34,
       "name": "[미스트 1위] 마데카21 테카 솔루션 수딩 미스트 토너 200 ml",
       "price": 5000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1044553",
       "rating": 4.9,
       "reviews": "9,999+",
       "purchase": "구매 18만+",
-      "viewers": "146명 보는 중",
+      "viewers": "134명 보는 중",
       "badges": [
         "2026 BEST",
         "급상승"
@@ -710,6 +690,26 @@
       "image": "https://cdn.daisomall.co.kr/file/PD/20260402/YAGyPq2hshglHl0qRLSj1044553_00_00YAGyPq2hshglHl0qRLSj.jpg"
     },
     {
+      "rank": 35,
+      "name": "뽑아쓰는 키친타월 150매입",
+      "price": 1000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1060065",
+      "rating": 4.9,
+      "reviews": "6,536",
+      "purchase": "구매 19만+",
+      "viewers": null,
+      "badges": [
+        "급상승"
+      ],
+      "rising": true,
+      "flags": [
+        "택배배송",
+        "매장픽업",
+        "오늘배송"
+      ],
+      "image": "https://cdn.daisomall.co.kr/file/CMS/20261119/1060065_00_00HnplTFt2uoqBhtHvPt7r.jpg"
+    },
+    {
       "rank": 36,
       "name": "개인 정보 지우개 10 ml 라벤더 향",
       "price": 1000,
@@ -717,7 +717,7 @@
       "rating": 4.8,
       "reviews": "9,999+",
       "purchase": "구매 19만+",
-      "viewers": "82명 보는 중",
+      "viewers": "80명 보는 중",
       "badges": [
         "천원의 행복",
         "SNS 핫템",
@@ -759,9 +759,9 @@
       "price": 5000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1070654",
       "rating": 4.8,
-      "reviews": "6,466",
+      "reviews": "6,471",
       "purchase": "구매 9.3만+",
-      "viewers": "410명 보는 중",
+      "viewers": "402명 보는 중",
       "badges": [
         "2026 BEST",
         "SNS 핫템",
@@ -803,7 +803,7 @@
       "rating": 4.8,
       "reviews": "2,393",
       "purchase": "구매 7.8만+",
-      "viewers": "125명 보는 중",
+      "viewers": "108명 보는 중",
       "badges": [
         "급상승"
       ],
@@ -820,9 +820,9 @@
       "price": 5000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1060644",
       "rating": 4.8,
-      "reviews": "9,625",
+      "reviews": "9,630",
       "purchase": "구매 13만+",
-      "viewers": "131명 보는 중",
+      "viewers": "122명 보는 중",
       "badges": [
         "2026 BEST",
         "급상승"
@@ -840,7 +840,7 @@
       "price": 500,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1034517",
       "rating": 4.8,
-      "reviews": "8,775",
+      "reviews": "8,777",
       "purchase": "구매 23만+",
       "viewers": null,
       "badges": [
@@ -880,7 +880,7 @@
       "price": 500,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1007362",
       "rating": 4.7,
-      "reviews": "2,148",
+      "reviews": "2,149",
       "purchase": "구매 8만+",
       "viewers": null,
       "badges": [
@@ -920,9 +920,9 @@
       "price": 3000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1043315",
       "rating": 4.9,
-      "reviews": "8,585",
+      "reviews": "8,586",
       "purchase": "구매 13만+",
-      "viewers": "51명 보는 중",
+      "viewers": "57명 보는 중",
       "badges": [
         "급상승"
       ],
@@ -942,7 +942,7 @@
       "rating": 4.8,
       "reviews": "9,866",
       "purchase": "구매 12만+",
-      "viewers": "123명 보는 중",
+      "viewers": "95명 보는 중",
       "badges": [
         "2026 BEST",
         "급상승"
@@ -961,7 +961,7 @@
       "price": 500,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1072678",
       "rating": 4.8,
-      "reviews": "3,458",
+      "reviews": "3,460",
       "purchase": "구매 6.3만+",
       "viewers": null,
       "badges": [
@@ -999,9 +999,9 @@
       "price": 2000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1028014",
       "rating": 4.8,
-      "reviews": "2,413",
+      "reviews": "2,414",
       "purchase": "구매 5.7만+",
-      "viewers": "86명 보는 중",
+      "viewers": "64명 보는 중",
       "badges": [
         "급상승"
       ],
@@ -1018,7 +1018,7 @@
       "price": 1000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=23018",
       "rating": 4.8,
-      "reviews": "4,703",
+      "reviews": "4,704",
       "purchase": "구매 5.9만+",
       "viewers": null,
       "badges": [
@@ -1039,7 +1039,7 @@
       "rating": 4.6,
       "reviews": "7,408",
       "purchase": "구매 12만+",
-      "viewers": "51명 보는 중",
+      "viewers": null,
       "badges": [
         "국민득템",
         "급상승"
@@ -1078,7 +1078,7 @@
       "price": 2000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1029927",
       "rating": 4.8,
-      "reviews": "7,025",
+      "reviews": "7,026",
       "purchase": "구매 6.3만+",
       "viewers": null,
       "badges": [
@@ -1119,9 +1119,9 @@
       "price": 3000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1082582",
       "rating": 4.7,
-      "reviews": "1,013",
+      "reviews": "1,015",
       "purchase": "구매 2.2만+",
-      "viewers": "168명 보는 중",
+      "viewers": "75명 보는 중",
       "badges": [
         "급상승"
       ],
@@ -1161,7 +1161,7 @@
       "rating": 4.8,
       "reviews": "1,474",
       "purchase": "구매 2.7만+",
-      "viewers": "167명 보는 중",
+      "viewers": "110명 보는 중",
       "badges": [
         "급상승"
       ],
@@ -1199,9 +1199,9 @@
       "price": 2000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=10530042",
       "rating": 4.8,
-      "reviews": "2,003",
-      "purchase": "구매 4만+",
-      "viewers": "188명 보는 중",
+      "reviews": "2,004",
+      "purchase": "구매 4.1만+",
+      "viewers": "136명 보는 중",
       "badges": [],
       "rising": false,
       "flags": [

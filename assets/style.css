@@ -437,6 +437,16 @@ a:focus-visible {
   outline-offset: 2px;
 }
 
+/* 탭 (올리브영 카테고리 Top 30) */
+.tabs.oy-tabs {
+  flex-wrap: wrap;
+  border-radius: 20px;
+}
+
+.table-card[hidden] {
+  display: none;
+}
+
 /* 랭킹 표 */
 .table-card {
   margin-top: 4px;
@@ -826,6 +836,15 @@ body[data-accent="daiso"] .rank-badge.is-top {
 @media (max-width: 559px) {
   .col-brand {
     display: none;
+  }
+
+  .oy-tabs {
+    border-radius: 16px;
+  }
+
+  .oy-tabs button {
+    padding: 6px 10px;
+    font-size: 0.8rem;
   }
 
   .brand-inline {
