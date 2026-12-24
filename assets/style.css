@@ -1593,3 +1593,121 @@ body[data-accent="daiso"] .rank-badge.is-top {
   }
 }
 
+/* Foreigner Buzz — compact hero so products come first */
+.buzz-head {
+  padding: 18px 0 0;
+}
+
+.buzz-head h1 {
+  margin-bottom: 6px;
+  font-size: clamp(1.4rem, 5vw, 2.05rem);
+}
+
+.buzz-head p.lead {
+  margin-bottom: 8px;
+  font-size: 0.92rem;
+}
+
+.buzz-products {
+  padding-top: 4px;
+}
+
+@media (min-width: 640px) {
+  .buzz-head {
+    padding: 26px 0 2px;
+  }
+
+  .buzz-head p.lead {
+    font-size: 0.96rem;
+  }
+}
+
+/* Foreigner Buzz — product links */
+.buzz-table a.buzz-product {
+  color: var(--text);
+  text-decoration: underline;
+  text-decoration-color: rgba(85, 119, 42, 0.45);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+
+.buzz-table a.buzz-product:hover {
+  color: var(--oy);
+  text-decoration-color: currentColor;
+}
+
+.buzz-mention {
+  color: var(--oy);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: rgba(85, 119, 42, 0.35);
+  text-underline-offset: 2px;
+}
+
+.buzz-mention:hover {
+  text-decoration-color: currentColor;
+}
+
+/* Foreigner Buzz — stacked cards on narrow screens (no clipped columns) */
+@media (max-width: 639px) {
+  .buzz-table.cards,
+  .buzz-table.cards tbody,
+  .buzz-table.cards tr,
+  .buzz-table.cards td {
+    display: block;
+    width: auto;
+  }
+
+  .buzz-table.cards thead {
+    display: none;
+  }
+
+  .buzz-table.cards tr {
+    padding: 11px 0 12px;
+    border-top: 1px solid var(--line-soft);
+  }
+
+  .buzz-table.cards tr:first-child {
+    border-top: 0;
+  }
+
+  .buzz-table.cards td,
+  .buzz-table.cards .col-cat,
+  .buzz-table.cards .col-rank,
+  .buzz-table.cards td.buzz-nowrap {
+    width: auto;
+    padding: 2px 0;
+    border-top: 0;
+    white-space: normal;
+  }
+
+  .buzz-table.cards td::before {
+    content: attr(data-label);
+    display: block;
+    margin-bottom: 1px;
+    color: var(--muted);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+  .buzz-table.cards td.cell-main {
+    padding-bottom: 4px;
+    font-size: 0.95rem;
+  }
+
+  .buzz-table.cards td.cell-main::before {
+    display: none;
+  }
+
+  .buzz-table.cards td.col-cat {
+    font-size: 0.78rem;
+  }
+
+  .buzz-table.cards td.col-rank {
+    margin-top: 4px;
+    font-size: 0.82rem;
+  }
+}
+
