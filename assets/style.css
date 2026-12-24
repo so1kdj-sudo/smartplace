@@ -1460,3 +1460,136 @@ body[data-accent="daiso"] .rank-badge.is-top {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
+
+/* Foreigner Buzz */
+.buzz-method {
+  margin: 0 0 12px;
+  padding: 12px 14px;
+  border: 1px solid var(--line-soft);
+  border-left: 3px solid var(--oy);
+  border-radius: 8px;
+  background: #f8faf5;
+  color: #343a33;
+  font-size: 0.86rem;
+  line-height: 1.6;
+}
+
+.buzz-method strong {
+  color: var(--text);
+}
+
+.buzz-grid {
+  display: grid;
+  gap: 12px;
+}
+
+.buzz-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 15px 16px 16px;
+  border: 1px solid var(--line-soft);
+  border-radius: 12px;
+  background: #f8faf5;
+}
+
+.buzz-card .buzz-kicker {
+  color: var(--oy);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.buzz-card h3 {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+}
+
+.buzz-card p {
+  margin: 0;
+  color: #343a33;
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+.buzz-card .buzz-foot {
+  margin-top: auto;
+  padding-top: 4px;
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.buzz-card .buzz-foot a {
+  color: var(--oy);
+  text-decoration: none;
+  text-underline-offset: 2px;
+}
+
+.buzz-card .buzz-foot a:hover {
+  text-decoration: underline;
+}
+
+.buzz-product {
+  font-weight: 600;
+}
+
+.buzz-brand {
+  display: block;
+  margin-top: 1px;
+  color: var(--muted);
+  font-size: 0.76rem;
+  font-weight: 600;
+}
+
+.buzz-table td {
+  font-size: 0.85rem;
+}
+
+.buzz-table .col-cat {
+  width: 92px;
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.buzz-table .col-rank {
+  width: 152px;
+  font-size: 0.8rem;
+}
+
+.buzz-table .col-rank a {
+  color: var(--oy);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.buzz-table .col-rank a:hover {
+  text-decoration: underline;
+}
+
+.buzz-table .is-none {
+  color: var(--muted);
+}
+
+.buzz-src a {
+  color: var(--oy);
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-underline-offset: 2px;
+  word-break: break-all;
+}
+
+.buzz-nowrap {
+  white-space: nowrap;
+}
+
+@media (min-width: 720px) {
+  .buzz-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
