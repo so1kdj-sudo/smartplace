@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T07:50:24+09:00",
+  "updated_at": "2026-12-26T07:43:15+09:00",
   "brands": {
     "VDL": "VDL",
     "구달": "Goodal",
@@ -157,7 +157,18 @@
     "테라브레스": "TheraBreath",
     "판토모나": "Pantomona",
     "피지오겔": "Physiogel",
-    "하아르": "H'AR"
+    "하아르": "H'AR",
+    "낫포유": "NOT4U",
+    "뉴오리진": "NEWORIGIN",
+    "동아제약": "Dong-A Pharm",
+    "세타필": "Cetaphil",
+    "아로셀": "AROCELL",
+    "얼리언스": "Earlyance",
+    "에딧비": "EDIT.B",
+    "에틀리에": "etleé",
+    "차앤박": "CNP",
+    "쿼드쎄라": "Quadthera",
+    "필립스": "Philips"
   },
   "oliveyoung": {
     "[1+1+1/1등 선크림/화잘먹] 구달 맑은 어성초 진정 수분 선크림 40ml*3개입 트리플 기획": "[1+1+1 / No. 1 Sunscreen / Makeup Grip] Goodal Clear Heartleaf Calming Moisture Sunscreen 40ml x 3 Triple Set",
@@ -454,7 +465,30 @@
     "이옴 트러블 바이옴 패치 마스크 3매": "EIOM Trouble Biome Patch Mask, 3 Sheets",
     "이즈앤트리 참마 비건 밀크 클렌저 220ml 리필 기획": "Isntree Yam Vegan Milk Cleanser 220ml Refill Set",
     "판토모나 비오틴 하이퍼포머 240정 (60일분)": "Pantomona Biotin Hyperformer, 240 Tablets (60 Days)",
-    "피지오겔 DMT 페이셜 크림 150ml 기획(+토너 50ml)": "Physiogel DMT Facial Cream 150ml Set (+ Toner 50ml)"
+    "피지오겔 DMT 페이셜 크림 150ml 기획(+토너 50ml)": "Physiogel DMT Facial Cream 150ml Set (+ Toner 50ml)",
+    "(50%용량증정) 에스트라 더마UV365 비타C 광채수분 선크림 40ml 기획(+20ml)": "(50% Extra Volume) AESTURA Derma UV365 Vita C Glow Moisture Sunscreen 40ml Set (+20ml)",
+    "VDL 톤 스테인 컬러 코렉팅 프라이머 30ml": "VDL Tone Stain Color Correcting Primer 30ml",
+    "[100만장 돌파/단독기획] 프롬리에 EGF 피지팩 하이퍼 액티브 모공 피지 마스크 4+1 증정 기획/단품": "[1 Million Sold / Exclusive Set] Fromrie EGF Pore Pack Hyper Active Pore Sebum Mask 4+1 Gift Set / Single",
+    "[12월 올영픽] 동아제약 색소침착 프로 크림제 75ml 어워즈 한정기획(+15ml)": "[December Olive Young Pick] Dong-A Pharm Hyperpigmentation Pro Cream 75ml Awards Limited Set (+15ml)",
+    "[26년 어워즈 수상/2년 연속 수상] 달바 퍼플 톤업 선크림 듀오 기획 (50ml+50ml)": "[2026 Awards Winner / 2-Time Winner] d'Alba Purple Tone-Up Sunscreen Duo Set (50ml+50ml)",
+    "[3차원쫀광완성] 아로셀 슈퍼 콜라겐 마스크 2.0 ECM Active 3+1매 기획": "[3D Bouncy Glow] AROCELL Super Collagen Mask 2.0 ECM Active 3+1 Sheets Set",
+    "[5매입] 제로이드 인텐시브 크림 마스크": "[5 Sheets] ZEROID Intensive Cream Mask",
+    "[7년연속1위/트러블진정] 낫포유 트러블 클리어 바디미스트 200ml": "[No. 1 for 7 Consecutive Years / Trouble Soothing] NOT4U Trouble Clear Body Mist 200ml",
+    "[MLBB컬러런칭/3초 립타투] 얼리언스 티슈오프 글로우 립스테인 6종": "[MLBB Color Launch / 3-Second Lip Tattoo] Earlyance Tissue-Off Glow Lip Stain, 6 Types",
+    "[간편휴대용/리필기획] 구달 맑은 어성초 진정 쿨링 선스틱 19g 1+1 기획": "[Portable / Refill Set] Goodal Clear Heartleaf Calming Cooling Sun Stick 19g 1+1 Set",
+    "[국민선크림] 식물나라 가벼운 수분 선 젤(60ml/60*2/기획/트래블키트)": "[Nationwide Sun Cream] SHINGMULNARA Light Moisture Sun Gel (60ml / 60ml x 2 / Set / Travel Kit)",
+    "[더블/즉각쿨링] 라운드랩 자작나무 수분 선스틱 19g(더블+수분패드 4매/더블)": "[Double / Instant Cooling] Round Lab Birch Juice Moisturizing Sun Stick 19g (Double + 4 Moisture Pads / Double)",
+    "[리뷰이벤트/1등비비] 에딧비 베일온 스킨 핏 선 앰플 비비 30ml 본품 기획(+팡팡 퍼프+퍼프케이스+핑거 퍼프2P)": "[Review Event / No. 1 BB] EDIT.B Veil On Skin Fit Sun Ampoule BB 30ml Full-Size Set (+ Pang Pang Puff + Puff Case + 2 Finger Puffs)",
+    "[박지훈PICK/화잘먹광채] 메이크프렘 이온 스플래쉬 수분 앰플 미스트 100ml": "[Park Ji-hoon's Pick / Makeup Grip Glow] Make P:rem Ion Splash Moisture Ampoule Mist 100ml",
+    "[보송핑크톤업] 차앤박 애프터레이 톤업 프로텍션 선 50ml 더블기획": "[Soft Pink Tone-Up] CNP After-Ray Tone-Up Protection Sun 50ml Double Set",
+    "[앰플한병팩] 메디힐 하이퍼 마스크 1매 겔마스크 4종 (콜라겐/PDRN/마데카소사이드/히알루론산)": "[One Bottle of Ampoule Mask] Mediheal Hyper Mask, 1 Sheet, Gel Mask, 4 Types (Collagen/PDRN/Madecassoside/Hyaluronic Acid)",
+    "[어워즈 수상템/크림 50g증정] 세타필 모이스춰라이징 로션 1L 어워즈 한정기획": "[Awards Winner / Free 50g Cream] Cetaphil Moisturizing Lotion 1L Awards Limited Set",
+    "[엔믹스PICK] 에틀리에 오 드 퍼퓸 기획(30ml+7ml)/30ml/10ml": "[NMIXX's Pick] etleé Eau de Parfum Set (30ml+7ml) / 30ml / 10ml",
+    "[올영단독컬러/물방울초음파] 쿼드쎄라 미니튠 홈케어 디바이스 (화이트/핑크/실버)": "[Olive Young Exclusive Color / Water Drop Ultrasound] Quadthera Minitune Home Care Device (White/Pink/Silver)",
+    "[파데프리/톤업] 조선미녀 데일리 틴티드 선세럼 50ml (기획/단품)": "[Foundation-Free / Tone-Up] Beauty of Joseon Daily Tinted Sun Serum 50ml (Set / Single)",
+    "고려은단 비타민C1000 이지+비타민D 120정 (60일분)": "Korea Eundan Vitamin C 1000 Easy + Vitamin D, 120 Tablets (60 Days)",
+    "뉴오리진 이너플로라 60캡슐 기획(+ 이노시톨 3포 증정)(2개월분)": "NEWORIGIN Inner Flora 60 Capsules Set (+ 3 Inositol Sticks) (2 Months)",
+    "필립스 전자동 에스프레소 커피머신 라떼고 5500 시리즈 EP5547/93": "Philips Fully Automatic Espresso Coffee Machine LatteGo 5500 Series EP5547/93"
   },
   "daiso": {
     "2080 닥터크리닉 치석 치약 120 g": "2080 Dr. Clinic Tartar Toothpaste, 120 g",
@@ -623,6 +657,18 @@
     "충전식 핸디 무선 청소기 일자형": "Rechargeable Handy Cordless Vacuum Cleaner, Stick Type",
     "층층이 서랍장 대형": "Stackable Drawer Unit, Large",
     "클리어 뚜껑 수납함 11.5 X 8 X 11 cm": "Storage Box with Clear Lid 11.5 X 8 X 11 cm",
-    "포포몽 카사벤토 고양이 모래 3.2 kg (깨끗한나라) (100g당 156원)": "Poupoum Casabento Cat Litter 3.2 kg (Clean Nara) (156 won per 100g)"
+    "포포몽 카사벤토 고양이 모래 3.2 kg (깨끗한나라) (100g당 156원)": "Poupoum Casabento Cat Litter 3.2 kg (Clean Nara) (156 won per 100g)",
+    "10핀 도시형 스파이크 아이젠": "10-Pin Urban Spike Crampons",
+    "[마스카라 1위] 플레이 101 바이 에뛰드 엣지 컬 틴트 마스카라 블랙": "[No. 1 Mascara] Play 101 By Etude Edge Curl Tint Mascara, Black",
+    "[신상 비비크림 1위] 후시덤 베리어 리페어 비비크림 40 ml": "[No. 1 New BB Cream] Hushiderm Barrier Repair BB Cream, 40 ml",
+    "[신상 앰플 1위] [톤온광채]VT PDRN 톤온 젤리 에센스 50 ml": "[No. 1 New Ampoule] [Tone-On Glow] VT PDRN Tone-On Jelly Essence, 50 ml",
+    "[신상 토너 1위] 후시덤 흔적리페어 크림 토너 200 ml": "[No. 1 New Toner] Hushiderm Trace Repair Cream Toner, 200 ml",
+    "[쫀쫀모공탄력]본셉 레티놀 동결건조 더블샷 앰플 키트": "[Firm Pore Elasticity] Boncep Retinol Freeze-Dried Double Shot Ampoule Kit",
+    "[피부결케어]VT 리들샷 300 페이셜 부스팅 퍼스트 앰플 2 ml*6개입": "[Skin Texture Care] VT Reedle Shot 300 Facial Boosting First Ampoule, 2 ml x 6 Pack",
+    "[헤어에센스 1위] 리노이아 노워시 크림팩 에센스 200 ml": "[No. 1 Hair Essence] RE:NOIA No-Wash Cream Pack Essence, 200 ml",
+    "알루미늄 호일 25 cm x 22 m": "Aluminum Foil 25 cm x 22 m",
+    "일회용 부직포 행주 24X30cm 100매입": "Disposable Non-Woven Cloths 24 x 30 cm, 100 Pack",
+    "자우버 알콜 스왑 100매입": "Jauber Alcohol Swabs, 100 Pack",
+    "홈스타 퍼펙트 세탁조 클리너 450 ml": "Homestar Perfect Washing Machine Tub Cleaner, 450 ml"
   }
 }
