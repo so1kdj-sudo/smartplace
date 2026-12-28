@@ -1,59 +1,26 @@
 {
   "source": "올리브영 랭킹",
   "source_url": "https://www.oliveyoung.co.kr/store/main/getBestList.do",
-  "collected_at": "2026-12-28",
-  "updated_at": "2026-12-28T07:45:08+09:00",
+  "collected_at": "2026-12-29",
+  "updated_at": "2026-12-29T07:44:42+09:00",
   "note": "'오늘의 랭킹' 전체 카테고리 기준. price는 표시 판매가, list_price는 정가(할인 전 가격)이며 null이면 별도 정가 표시 없음. price_range가 true면 옵션/구성에 따라 '~' 가격대가 있음을 뜻함. image는 올리브영 공식 상품 썸네일 주소이며, 원본 상품 이미지 권리는 각 권리자에게 있음.",
   "items": [
     {
       "rank": 1,
-      "brand": "닥터지",
-      "name": "[리뉴얼/1+1/속광볼륨] 닥터지 블랙 스네일 글로우 퍼밍 크림 50ml 더블 기획 (+20ml)",
-      "price": 28300,
-      "list_price": 58000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005540&dispCatNo=90000010009",
+      "brand": "메디힐",
+      "name": "[2026 어워즈/15년 연속 1위] 메디힐 에센셜 마스크팩 10+1매/10매 7종 골라담기",
+      "price": 10000,
+      "list_price": 20000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000223414&dispCatNo=90000010009",
       "flags": [
         "세일",
-        "쿠폰",
-        "증정",
         "오늘드림"
       ],
-      "price_range": false,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100554013ko.jpg?l=ko"
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0022/A000000223414132ko.jpg?l=ko"
     },
     {
       "rank": 2,
-      "brand": "닥터지",
-      "name": "[리뉴얼/증정기획] 닥터지 블랙 스네일 글로우 퍼밍 세럼 50ml 기획 (+링클 리프팅 마스크팩 1매)",
-      "price": 20000,
-      "list_price": 35000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005547&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "쿠폰",
-        "증정",
-        "오늘드림"
-      ],
-      "price_range": false,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100554709ko.jpg?l=ko"
-    },
-    {
-      "rank": 3,
-      "brand": "에스네이처",
-      "name": "[단하루특가/4년연속수상/수분천재크림] 에스네이처 아쿠아 스쿠알란 수분크림 60ml 더블기획 (+10ml+세럼10ml)",
-      "price": 20700,
-      "list_price": 43000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001003698&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "쿠폰",
-        "오늘드림"
-      ],
-      "price_range": false,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100369811ko.jpg?l=ko"
-    },
-    {
-      "rank": 4,
       "brand": "에스트라",
       "name": "[어워즈1등] 에스트라 아토베리어365 크림 80ml 어워즈 한정기획 (+립밤 본품 10g)",
       "price": 26400,
@@ -68,53 +35,39 @@
       "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100477804ko.jpg?l=ko"
     },
     {
-      "rank": 5,
-      "brand": "아누아",
-      "name": "[어워즈 수상] 아누아 피디알엔 히알루론산 캡슐 100 세럼 30ml 더블 어워즈 기획 (+크림 30ml +마스크1매)",
-      "price": 26500,
-      "list_price": 57500,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001004697&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "쿠폰",
-        "증정",
-        "오늘드림"
-      ],
-      "price_range": false,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100469704ko.jpg?l=ko"
-    },
-    {
-      "rank": 6,
-      "brand": "메디힐",
-      "name": "[2026 어워즈/15년 연속 1위] 메디힐 에센셜 마스크팩 10+1매/10매 7종 골라담기",
-      "price": 9900,
-      "list_price": 20000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000223414&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "쿠폰",
-        "오늘드림"
-      ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0022/A000000223414133ko.jpg?l=ko"
-    },
-    {
-      "rank": 7,
+      "rank": 3,
       "brand": "라로슈포제",
       "name": "[어워즈] 라로슈포제 시카플라스트 밤 B5+ 100ml (+파우치+시카 토너 50ml+히알루 세럼 3ml)",
-      "price": 30750,
+      "price": 28900,
       "list_price": 41000,
       "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001004805&dispCatNo=90000010009",
       "flags": [
         "세일",
+        "쿠폰",
         "증정",
         "오늘드림"
       ],
       "price_range": false,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100480509ko.jpg?l=ko"
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100480510ko.jpg?l=ko"
     },
     {
-      "rank": 8,
+      "rank": 4,
+      "brand": "토리든",
+      "name": "토리든 다이브인 저분자 히알루론산 세럼 50ml 어워즈 한정기획(+리필50ml*2+세럼20ml*2+인텐시브크림20ml)",
+      "price": 34400,
+      "list_price": 50000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005333&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "쿠폰",
+        "증정",
+        "오늘드림"
+      ],
+      "price_range": false,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100533313ko.jpg?l=ko"
+    },
+    {
+      "rank": 5,
       "brand": "정샘물",
       "name": "[1위 쿠션/어워즈 기획] 정샘물 에센셜 스킨 누더 쿠션 (미니블러+BB 5ml+퍼프2p)",
       "price": 38400,
@@ -128,22 +81,21 @@
       "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100545712ko.jpg?l=ko"
     },
     {
-      "rank": 9,
-      "brand": "프레시안",
-      "name": "[2026어워즈] 프레시안 에그라이크 크림 블러쉬 어워즈 한정기획",
-      "price": 18600,
-      "list_price": 23000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005101&dispCatNo=90000010009",
+      "rank": 6,
+      "brand": "메디힐",
+      "name": "[2026 어워즈/3년 연속 1위] 메디힐 더마 토너패드 100+100매 기획 7종 골라담기",
+      "price": 28900,
+      "list_price": 39900,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001004450&dispCatNo=90000010009",
       "flags": [
         "세일",
-        "쿠폰",
         "오늘드림"
       ],
       "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100510109ko.png?l=ko"
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100445003ko.jpg?l=ko"
     },
     {
-      "rank": 10,
+      "rank": 7,
       "brand": "웰라쥬",
       "name": "[2026어워즈] 웰라쥬 리얼 히알루로닉 블루 100 앰플 75ml 더블 어워즈 한정기획(+리필+크림+PDRN원데이)",
       "price": 31550,
@@ -159,64 +111,22 @@
       "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100546704ko.jpg?l=ko"
     },
     {
-      "rank": 11,
-      "brand": "바이오던스",
-      "name": "[2026어워즈/1등 겔 마스크] 바이오던스 리얼 딥 마스크 7+1매 기획 5종(콜라겐/세라놀/PDRN/씨켈프/비타)",
-      "price": 29900,
-      "list_price": 35000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005254&dispCatNo=90000010009",
+      "rank": 8,
+      "brand": "리베르",
+      "name": "[NEW/사이 컬렉션] 리베르 오 드 퍼퓸 30ml (스노우 사이/클라우드 사이)",
+      "price": 49900,
+      "list_price": 59000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001008149&dispCatNo=90000010009",
       "flags": [
-        "세일",
-        "오늘드림"
-      ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100525405ko.jpg?l=ko"
-    },
-    {
-      "rank": 12,
-      "brand": "토리든",
-      "name": "토리든 다이브인 저분자 히알루론산 세럼 50ml 어워즈 한정기획(+리필50ml*2+세럼20ml*2+인텐시브크림20ml)",
-      "price": 36400,
-      "list_price": 50000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005333&dispCatNo=90000010009",
-      "flags": [
-        "세일",
+        "쿠폰",
         "증정",
         "오늘드림"
       ],
-      "price_range": false,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100533309ko.png?l=ko"
-    },
-    {
-      "rank": 13,
-      "brand": "홀리카홀리카",
-      "name": "[해리포터 에디션/NEW 젤테일]홀리카홀리카 마이페이브 피스 아이섀도우/젤테일/피스 밤",
-      "price": 4900,
-      "list_price": 6000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005367&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "오늘드림"
-      ],
       "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100536710ko.jpg?l=ko"
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100814908ko.jpg?l=ko"
     },
     {
-      "rank": 14,
-      "brand": "메디힐",
-      "name": "[2026 어워즈/3년 연속 1위] 메디힐 더마 토너패드 100+100매 기획 7종 골라담기",
-      "price": 28900,
-      "list_price": 39900,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001004450&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "오늘드림"
-      ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100445003ko.jpg?l=ko"
-    },
-    {
-      "rank": 15,
+      "rank": 9,
       "brand": "일리윤",
       "name": "[6년연속1위]일리윤 세라마이드 아토 로션 어워즈기획(600ml+334ml기획)",
       "price": 25000,
@@ -230,7 +140,138 @@
       "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100542101ko.jpg?l=ko"
     },
     {
+      "rank": 10,
+      "brand": "코링코",
+      "name": "[2026 어워즈 1등 속눈썹] 코링코 톡톡하라 노글루 속눈썹 20종 택1",
+      "price": 14900,
+      "list_price": 20000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000213569&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0021/A00000021356942ko.jpg?l=ko"
+    },
+    {
+      "rank": 11,
+      "brand": "에스네이처",
+      "name": "[2026어워즈/4년연속수상/수분천재크림] 에스네이처 아쿠아 스쿠알란 수분크림 60ml더블기획(+10ml+세럼10ml)",
+      "price": 23500,
+      "list_price": 43000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001003698&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "오늘드림"
+      ],
+      "price_range": false,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100369805ko.jpg?l=ko"
+    },
+    {
+      "rank": 12,
+      "brand": "VDL",
+      "name": "[2026 어워즈/한정기획 ]VDL 커버 스테인 퍼펙팅 쿠션 (+블러셔 +프라이머 증정)",
+      "price": 26410,
+      "list_price": 36000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005097&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "쿠폰",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100509706ko.jpg?l=ko"
+    },
+    {
+      "rank": 13,
+      "brand": "비플레인",
+      "name": "[12월올영픽/클렌징1위]비플레인 녹두 약산성 클렌징폼 160ml 더블 어워즈 기획 (+폼 20ml+밀크밤 3ml*3)",
+      "price": 24900,
+      "list_price": 26000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001003985&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "증정",
+        "오늘드림"
+      ],
+      "price_range": false,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100398512ko.jpg?l=ko"
+    },
+    {
+      "rank": 14,
+      "brand": "페리페라",
+      "name": "[2026 어워즈] 페리페라 스피디 스키니 브로우 & 브로우 마스카라  (단품/더블)",
+      "price": 7500,
+      "list_price": 12000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000246286&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "쿠폰",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0024/A00000024628671ko.jpg?l=ko"
+    },
+    {
+      "rank": 15,
+      "brand": "헤라",
+      "name": "[2026 어워즈] [NEW단독컬러 출시] 헤라 센슈얼 누드 글로스 17 Colors 기획/단품",
+      "price": 31620,
+      "list_price": 40000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000177984&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "쿠폰",
+        "증정",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0017/A000000177984122ko.png?l=ko"
+    },
+    {
       "rank": 16,
+      "brand": "홀리카홀리카",
+      "name": "[해리포터 에디션/NEW 젤테일]홀리카홀리카 마이페이브 피스 아이섀도우/젤테일/피스 밤",
+      "price": 4900,
+      "list_price": 6000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005367&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100536710ko.jpg?l=ko"
+    },
+    {
+      "rank": 17,
+      "brand": "어노브",
+      "name": "[5년연속1위] 어노브 딥 데미지 리페어 헤어 마스크 (트리트먼트/헤어팩) 320ml 더블/듀오 기획",
+      "price": 29800,
+      "list_price": 42000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005235&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100523512ko.png?l=ko"
+    },
+    {
+      "rank": 18,
+      "brand": "어뮤즈",
+      "name": "[NEW컬러/세럼광블러셔] 어뮤즈 듀 세럼 리퀴드 블러쉬",
+      "price": 15300,
+      "list_price": 18000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000263020&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0026/A000000263020129ko.jpg?l=ko"
+    },
+    {
+      "rank": 19,
       "brand": "메디힐",
       "name": "[1+1/업그레이드 수분흔적세럼] 메디힐 마데카소사이드 더마 세럼 50ml+50ml 스페셜 한정 기획 (+10ml)",
       "price": 24400,
@@ -245,374 +286,36 @@
       "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100466810ko.jpg?l=ko"
     },
     {
-      "rank": 17,
-      "brand": "코링코",
-      "name": "[2026 어워즈 1등 속눈썹] 코링코 톡톡하라 노글루 속눈썹 20종 택1",
-      "price": 14900,
-      "list_price": 20000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000213569&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "오늘드림"
-      ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0021/A00000021356942ko.jpg?l=ko"
-    },
-    {
-      "rank": 18,
-      "brand": "좋은느낌",
-      "name": "좋은느낌 센서티브스킨 생리대 6종 택1 (중형/대형/특대형/라이너 롱/입는 오버나이트)",
-      "price": 6950,
-      "list_price": 8700,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000237596&dispCatNo=90000010009",
-      "flags": [
-        "1+1",
-        "쿠폰",
-        "증정",
-        "오늘드림"
-      ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0023/A00000023759647ko.jpg?l=ko"
-    },
-    {
-      "rank": 19,
-      "brand": "토리든",
-      "name": "[수분장벽/판테놀코팅] 토리든 다이브인 저분자 히알루론산 인텐시브 크림 랩핑 마스크 4매 기획 (+1매)",
-      "price": 10300,
-      "list_price": 24000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000267653&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "쿠폰",
-        "증정",
-        "오늘드림"
-      ],
-      "price_range": false,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0026/A00000026765318ko.png?l=ko"
-    },
-    {
       "rank": 20,
-      "brand": "에뛰드",
-      "name": "[2026 어워즈 수상] 에뛰드 컬 픽스 마스카라 1+1 어워즈 한정 기획 (+ 스키니 메탈 마스카라 증정)",
-      "price": 15090,
-      "list_price": 16000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000238632&dispCatNo=90000010009",
+      "brand": "어노브",
+      "name": "[NEW 서울에디션/한정기획] 어노브 트래블 키트 (3종 택1)",
+      "price": 16700,
+      "list_price": 18500,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000226676&dispCatNo=90000010009",
       "flags": [
         "세일",
-        "쿠폰",
         "오늘드림"
       ],
       "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0023/A00000023863296ko.png?l=ko"
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0022/A00000022667613ko.png?l=ko"
     },
     {
       "rank": 21,
-      "brand": "어뮤즈",
-      "name": "[NEW컬러/세럼광블러셔] 어뮤즈 듀 세럼 리퀴드 블러쉬",
-      "price": 15300,
-      "list_price": 18000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000263020&dispCatNo=90000010009",
+      "brand": "바이오던스",
+      "name": "[2026어워즈/1등 겔 마스크] 바이오던스 리얼 딥 마스크 7+1매 기획 5종(콜라겐/세라놀/PDRN/씨켈프/비타)",
+      "price": 28900,
+      "list_price": 35000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005254&dispCatNo=90000010009",
       "flags": [
         "세일",
+        "쿠폰",
         "오늘드림"
       ],
       "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0026/A000000263020129ko.jpg?l=ko"
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100525415ko.jpg?l=ko"
     },
     {
       "rank": 22,
-      "brand": "메디힐",
-      "name": "[12/28 하루특가/화잘먹선세럼] 메디힐 마데카소사이드 수분 선세럼 50+50g 스페셜 한정기획 (+15g)",
-      "price": 21200,
-      "list_price": 34900,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000232672&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "쿠폰",
-        "증정",
-        "오늘드림"
-      ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0023/A00000023267277ko.jpg?l=ko"
-    },
-    {
-      "rank": 23,
-      "brand": "클리오",
-      "name": "[어워즈 기획] 클리오 프로아이팔레트 에어 단품/기획 (+섀도우 스틱 2종 증정)",
-      "price": 23800,
-      "list_price": 34000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005047&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "오늘드림"
-      ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100504710ko.jpg?l=ko"
-    },
-    {
-      "rank": 24,
-      "brand": "어노브",
-      "name": "[5년연속1위] 어노브 딥 데미지 리페어 헤어 마스크 (트리트먼트/헤어팩) 320ml 더블/듀오 기획",
-      "price": 29800,
-      "list_price": 42000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005235&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "오늘드림"
-      ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100523512ko.png?l=ko"
-    },
-    {
-      "rank": 25,
-      "brand": "온그리디언츠",
-      "name": "[3초광 미스트/수분 속광] 온그리디언츠 스킨 베리어 속광 미스트 100ml 기획 (+50ml)",
-      "price": 17200,
-      "list_price": 25000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000243502&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "쿠폰",
-        "오늘드림"
-      ],
-      "price_range": false,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0024/A00000024350219ko.png?l=ko"
-    },
-    {
-      "rank": 26,
-      "brand": "비플레인",
-      "name": "[12월올영픽/클렌징1위]비플레인 녹두 약산성 클렌징폼 160ml 더블 어워즈 기획 (+폼 20ml+밀크밤 3ml*3)",
-      "price": 24900,
-      "list_price": 26000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001003985&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "증정",
-        "오늘드림"
-      ],
-      "price_range": false,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100398510ko.jpg?l=ko"
-    },
-    {
-      "rank": 27,
-      "brand": "홀리카홀리카",
-      "name": "[해리포터 에디션/NEW기획세트] 홀리카홀리카 마이페이브 무드 아이 팔레트",
-      "price": 20900,
-      "list_price": 28000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005344&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "오늘드림"
-      ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100534405ko.jpg?l=ko"
-    },
-    {
-      "rank": 28,
-      "brand": "헤라",
-      "name": "[2026 어워즈] 헤라 블랙 쿠션 파운데이션 10 Colors 본품+리필 기획",
-      "price": 62900,
-      "list_price": 74000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000202777&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "증정",
-        "오늘드림"
-      ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0020/A000000202777106ko.png?l=ko"
-    },
-    {
-      "rank": 29,
-      "brand": "비디비치",
-      "name": "[리필+틴트 증정/72H 슬림커버] 비디비치 블랙 퍼펙션 커버 핏 쿠션",
-      "price": 35800,
-      "list_price": 46000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000233171&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "쿠폰",
-        "오늘드림"
-      ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0023/A00000023317147ko.png?l=ko"
-    },
-    {
-      "rank": 30,
-      "brand": "헤트라스",
-      "name": "[품절대란템] 헤트라스 고체탈취제 300g 2개입 5종",
-      "price": 18500,
-      "list_price": 18800,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000261733&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "오늘드림"
-      ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0026/A00000026173313ko.png?l=ko"
-    },
-    {
-      "rank": 31,
-      "brand": "구달",
-      "name": "[1+1+1/1등 선크림/화잘먹] 구달 맑은 어성초 진정 수분 선크림 40ml*3개입 트리플 기획",
-      "price": 20900,
-      "list_price": 30000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000219553&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "쿠폰",
-        "오늘드림"
-      ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0021/A00000021955355ko.jpg?l=ko"
-    },
-    {
-      "rank": 32,
-      "brand": "닥터엘시아",
-      "name": "[어워즈 수상/2개 구성] 닥터엘시아 345 릴리프 크림 50ml 더블 한정 기획(+345 세럼15ml)",
-      "price": 34900,
-      "list_price": 43500,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005414&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "오늘드림"
-      ],
-      "price_range": false,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100541408ko.jpg?l=ko"
-    },
-    {
-      "rank": 33,
-      "brand": "셀리맥스",
-      "name": "[모공탄력/수분장벽/숙면팩] 셀리맥스 더 비타 A 레티날 샷 타이트닝 듀얼 크림 50ml",
-      "price": 29600,
-      "list_price": 37000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000261065&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "오늘드림"
-      ],
-      "price_range": false,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0026/A00000026106505ko.jpg?l=ko"
-    },
-    {
-      "rank": 34,
-      "brand": "온그리디언츠",
-      "name": "[오션 PICK]온그리디언츠 베리베리 핑크 비타 캡슐 로션 150ml",
-      "price": 19500,
-      "list_price": 28000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001009307&dispCatNo=90000010009",
-      "flags": [
-        "쿠폰",
-        "오늘드림"
-      ],
-      "price_range": false,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100930703ko.jpg?l=ko"
-    },
-    {
-      "rank": 35,
-      "brand": "브링그린",
-      "name": "[2026 어워즈]브링그린 징크테카 트러블 세럼 50ml 리필 어워즈 한정 기획(안경만두 리유저블백 랜덤증정)",
-      "price": 28800,
-      "list_price": 56100,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000200646&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "증정",
-        "오늘드림"
-      ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0020/A000000200646174ko.jpg?l=ko"
-    },
-    {
-      "rank": 36,
-      "brand": "닥터지",
-      "name": "[수분진정/세럼증정] 닥터지 레드블레미쉬 클리어 수딩크림 EX 70ml기획 (+30ml+세럼10ml*2ea)",
-      "price": 25200,
-      "list_price": 38000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000255752&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "쿠폰",
-        "오늘드림"
-      ],
-      "price_range": false,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0025/A00000025575233ko.png?l=ko"
-    },
-    {
-      "rank": 37,
-      "brand": "얼터너티브스테레오",
-      "name": "[NEW/단독선런칭] 얼터너티브스테레오 립 포션 카라멜 글레이즈 8ml",
-      "price": 17100,
-      "list_price": 19000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000234394&dispCatNo=90000010009",
-      "flags": [
-        "쿠폰",
-        "오늘드림"
-      ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0023/A000000234394127ko.jpg?l=ko"
-    },
-    {
-      "rank": 38,
-      "brand": "폰즈",
-      "name": "[NEW/한정기획] 폰즈 립&아이 리무버 300ml 기획 (+50ML 리무버 + 화장솜 30매 증정)",
-      "price": 12500,
-      "list_price": 24500,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000135743&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "오늘드림"
-      ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0013/A00000013574316ko.jpg?l=ko"
-    },
-    {
-      "rank": 39,
-      "brand": "달바",
-      "name": "[26년 어워즈/1위 미스트] 달바 퍼스트 스프레이 세럼 펩타이드 100ml 어워즈 한정기획(+100ml +크림10g)",
-      "price": 33900,
-      "list_price": 59800,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001004341&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "오늘드림"
-      ],
-      "price_range": false,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100434110ko.png?l=ko"
-    },
-    {
-      "rank": 40,
-      "brand": "라보에이치",
-      "name": "[2026 어워즈] 라보에이치 두피강화클리닉 샴푸 750ml 어워즈 한정기획 (+100ml, 스케일러 30g)",
-      "price": 26900,
-      "list_price": 37000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005314&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "쿠폰",
-        "증정",
-        "오늘드림"
-      ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100531409ko.jpg?l=ko"
-    },
-    {
-      "rank": 41,
-      "brand": "에스쁘아",
-      "name": "[미니쿠션 증정기획] 에스쁘아 비글로우 파운데이션 30g 10 colors",
-      "price": 33500,
-      "list_price": 42000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000174064&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "증정",
-        "오늘드림"
-      ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0017/A000000174064117ko.jpg?l=ko"
-    },
-    {
-      "rank": 42,
       "brand": "메이크프렘",
       "name": "[12월 올영픽] 메이크프렘 세이프미 클렌징밀크 어워즈 한정기획 (리필200+PDRN밀크21ml+클렌징폼30ml)",
       "price": 21900,
@@ -628,67 +331,64 @@
       "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100414114ko.jpg?l=ko"
     },
     {
-      "rank": 43,
-      "brand": "데이지크",
-      "name": "[5년연속수상기념/아이라이너2종증정] 데이지크 섀도우 팔레트 24 colors (단품/기획)",
-      "price": 26900,
+      "rank": 23,
+      "brand": "홀리카홀리카",
+      "name": "[해리포터 에디션/NEW기획세트] 홀리카홀리카 마이페이브 무드 아이 팔레트",
+      "price": 20900,
+      "list_price": 28000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005344&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100534405ko.jpg?l=ko"
+    },
+    {
+      "rank": 24,
+      "brand": "아누아",
+      "name": "[수지pick/단독기획] 아누아 데일리케어 마스크팩 5매 기획 8종(+1매)",
+      "price": 9500,
+      "list_price": 20000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000231836&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "증정",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0023/A00000023183647ko.png?l=ko"
+    },
+    {
+      "rank": 25,
+      "brand": "클리오",
+      "name": "[어워즈 기획] 클리오 프로아이팔레트 에어 단품/기획 (+섀도우 스틱 2종 증정)",
+      "price": 23800,
       "list_price": 34000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005345&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "쿠폰",
-        "증정",
-        "오늘드림"
-      ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100534512ko.jpg?l=ko"
-    },
-    {
-      "rank": 44,
-      "brand": "힌스",
-      "name": "[2026 어워즈/스웨이드 파우치 증정] 힌스 트루 디멘션 래디언스 밤 12 Colors 한정 기획",
-      "price": 21900,
-      "list_price": 29000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005324&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "증정",
-        "오늘드림"
-      ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100532407ko.jpg?l=ko"
-    },
-    {
-      "rank": 45,
-      "brand": "연작",
-      "name": "[2026 어워즈] 연작 스킨 퍼펙팅 프로텍티브 베이스 프렙 3종 25ml/40ml 기획",
-      "price": 28500,
-      "list_price": 33000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000213943&dispCatNo=90000010009",
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005047&dispCatNo=90000010009",
       "flags": [
         "세일",
         "오늘드림"
       ],
       "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0021/A000000213943131ko.jpg?l=ko"
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100504710ko.jpg?l=ko"
     },
     {
-      "rank": 46,
-      "brand": "롬앤",
-      "name": "[2026 어워즈/1등 틴트][리퀴드치크 기획] 롬앤 더 쥬시 래스팅 틴트 (기획/단품)",
-      "price": 9900,
-      "list_price": 13000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005256&dispCatNo=90000010009",
+      "rank": 26,
+      "brand": "에뛰드",
+      "name": "[2026 어워즈 수상] 에뛰드 컬 픽스 마스카라 1+1 어워즈 한정 기획 (+ 스키니 메탈 마스카라 증정)",
+      "price": 15500,
+      "list_price": 16000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000238632&dispCatNo=90000010009",
       "flags": [
         "세일",
-        "증정",
         "오늘드림"
       ],
       "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100525617ko.jpg?l=ko"
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0023/A00000023863288ko.png?l=ko"
     },
     {
-      "rank": 47,
+      "rank": 27,
       "brand": "셀리맥스",
       "name": "[어워즈 한정] 셀리맥스 더 비타 A 레티날 샷 타이트닝 부스터 15ml 기획 (3ml*2ea + TXA크림 7ml)",
       "price": 21900,
@@ -703,127 +403,7 @@
       "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100542402ko.jpg?l=ko"
     },
     {
-      "rank": 48,
-      "brand": "로지킴",
-      "name": "[2026 어워즈 수상/미출시 증정] 로지킴 PDRN 틴티드 립 앰플 10ml 단품/기획 10ml 14 colors",
-      "price": 20760,
-      "list_price": 24000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005045&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "증정",
-        "오늘드림"
-      ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100504516ko.jpg?l=ko"
-    },
-    {
-      "rank": 49,
-      "brand": "퓌",
-      "name": "[2026 어워즈/미니글로스 증정] 퓌 3D 볼류밍 글로스",
-      "price": 12900,
-      "list_price": 18000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005076&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "쿠폰",
-        "증정",
-        "오늘드림"
-      ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100507614ko.jpg?l=ko"
-    },
-    {
-      "rank": 50,
-      "brand": "메디큐브",
-      "name": "[110ML대용량/보습광채앰플]메디큐브 PDRN 핑크 펩타이드 앰플 50ml 2026 어워즈 한정기획",
-      "price": 25600,
-      "list_price": 50000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001003919&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "오늘드림"
-      ],
-      "price_range": false,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100391917ko.png?l=ko"
-    },
-    {
-      "rank": 51,
-      "brand": "아벤느",
-      "name": "[+펌프용기 증정] 아벤느 이드랑스 수분 에센스-인-로션 200ml  기획",
-      "price": 19900,
-      "list_price": 32000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001001884&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "오늘드림"
-      ],
-      "price_range": false,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100188408ko.jpg?l=ko"
-    },
-    {
-      "rank": 52,
-      "brand": "이지덤뷰티",
-      "name": "[연말한정/어워즈] 대웅제약 이지덤 스팟패치 골라담기 (퀵카밍/뷰티/PDRN/모공/릴리프) 트러블케어",
-      "price": 8400,
-      "list_price": 12900,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000110505&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "쿠폰",
-        "증정",
-        "오늘드림"
-      ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0011/A00000011050577ko.jpg?l=ko"
-    },
-    {
-      "rank": 53,
-      "brand": "네이밍",
-      "name": "[12월어워즈/인생피부표현] 네이밍 레이어드 핏 쿠션 기획 (+블러셔&볼류머 증정)",
-      "price": 27200,
-      "list_price": 34000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001004777&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "증정",
-        "오늘드림"
-      ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100477713ko.jpg?l=ko"
-    },
-    {
-      "rank": 54,
-      "brand": "헤라",
-      "name": "[2026 어워즈] [NEW단독컬러 출시] 헤라 센슈얼 누드 글로스 17 Colors 기획/단품",
-      "price": 34000,
-      "list_price": 40000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000177984&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "증정",
-        "오늘드림"
-      ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0017/A000000177984122ko.png?l=ko"
-    },
-    {
-      "rank": 55,
-      "brand": "메디큐브",
-      "name": "[1등모공각질패드/대용량한정기획] 메디큐브 제로 모공 패드 170매 한정기획",
-      "price": 27900,
-      "list_price": 33000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000255682&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "쿠폰",
-        "오늘드림"
-      ],
-      "price_range": false,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0025/A00000025568298ko.jpg?l=ko"
-    },
-    {
-      "rank": 56,
+      "rank": 28,
       "brand": "오프라 코스메틱",
       "name": "[쿠숭이콜라보/1등하라] 오프라 슬림 미니 하이라이터 (+히나쿠우 쿠숭이 콜라보 기획/단품)",
       "price": 26100,
@@ -838,7 +418,7 @@
       "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0026/A00000026386217ko.png?l=ko"
     },
     {
-      "rank": 57,
+      "rank": 29,
       "brand": "스킨푸드",
       "name": "[1+1/6년연속수상] 스킨푸드 캐롯 카로틴 카밍 워터 패드 어워즈 한정기획 (본품+본품+PDRN 패드 10매)",
       "price": 26200,
@@ -852,225 +432,69 @@
       "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100522302ko.jpg?l=ko"
     },
     {
-      "rank": 58,
+      "rank": 30,
+      "brand": "세타필",
+      "name": "[어워즈 수상템/크림 50g증정] 세타필 모이스춰라이징 로션 1L 어워즈 한정기획",
+      "price": 20000,
+      "list_price": 25600,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005427&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "쿠폰",
+        "증정",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100542709ko.jpg?l=ko"
+    },
+    {
+      "rank": 31,
+      "brand": "비디비치",
+      "name": "[리필+틴트 증정/72H 슬림커버] 비디비치 블랙 퍼펙션 커버 핏 쿠션",
+      "price": 35800,
+      "list_price": 46000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000233171&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "쿠폰",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0023/A00000023317147ko.png?l=ko"
+    },
+    {
+      "rank": 32,
       "brand": "토리든",
-      "name": "[2026어워즈] 토리든 다이브인 저분자 히알루론산 마스크 10매 어워즈 한정기획(+1매+인텐시브 마스크 1매)",
-      "price": 15000,
-      "list_price": 30000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005441&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "증정",
-        "오늘드림"
-      ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100544108ko.png?l=ko"
-    },
-    {
-      "rank": 59,
-      "brand": "미쟝센",
-      "name": "[12년연속수상] 미쟝센 퍼펙트 오리지널 세럼 110ml 대용량 더블기획 (110ml*2+15ml+헤어마스크 30ml)",
-      "price": 17600,
-      "list_price": 30000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001004494&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "쿠폰",
-        "증정",
-        "오늘드림"
-      ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100449413ko.png?l=ko"
-    },
-    {
-      "rank": 60,
-      "brand": "릴리바이레드",
-      "name": "[어워즈 한정 기획/치크밤 미니 증정] 릴리바이레드 러브빔 치크밤",
-      "price": 9800,
-      "list_price": 13000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001004489&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "오늘드림"
-      ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100448905ko.jpg?l=ko"
-    },
-    {
-      "rank": 61,
-      "brand": "넘버즈인",
-      "name": "[대용량140매] 넘버즈인 토너패드 리필기획 중 택 1 (1번/3번/5번)",
-      "price": 26900,
-      "list_price": 42000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000182630&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "오늘드림"
-      ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0018/A00000018263097ko.jpg?l=ko"
-    },
-    {
-      "rank": 62,
-      "brand": "롬앤",
-      "name": "[윤곽재창조] 롬앤 베러 댄 컨투어",
-      "price": 20200,
-      "list_price": 24000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000201055&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "쿠폰",
-        "증정",
-        "오늘드림"
-      ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0020/A00000020105589ko.jpg?l=ko"
-    },
-    {
-      "rank": 63,
-      "brand": "제로이드",
-      "name": "[대용량] 제로이드 인텐시브 크림 80ml + 50ml 기획",
-      "price": 36000,
-      "list_price": 40000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000231590&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "오늘드림"
-      ],
-      "price_range": false,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0023/A00000023159023ko.jpg?l=ko"
-    },
-    {
-      "rank": 64,
-      "brand": "쏘내추럴",
-      "name": "[베이스메이크업1위픽서] 쏘내추럴 올 데이 타이트 메이크업 세팅 픽서 120ml 더블기획 어워즈 한정기획",
-      "price": 33600,
-      "list_price": 42000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001004762&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "오늘드림"
-      ],
-      "price_range": false,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100476202ko.jpg?l=ko"
-    },
-    {
-      "rank": 65,
-      "brand": "얼터너티브스테레오",
-      "name": "[1등립라이너] 얼터너티브스테레오 무드 레이어 스틱 크레용 1.4g",
-      "price": 14400,
-      "list_price": 16000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000243859&dispCatNo=90000010009",
-      "flags": [
-        "쿠폰",
-        "오늘드림"
-      ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0024/A00000024385941ko.jpg?l=ko"
-    },
-    {
-      "rank": 66,
-      "brand": "아로마티카",
-      "name": "[2026어워즈][4년 연속 1위] 아로마티카 퓨어 앤 소프트 여성청결제 6종 택 1(어워즈한정/리필기획/리필팩)",
-      "price": 18700,
-      "list_price": 38000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005411&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "쿠폰",
-        "오늘드림"
-      ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100541104ko.jpg?l=ko"
-    },
-    {
-      "rank": 67,
-      "brand": "아렌시아",
-      "name": "[30ml+30ml / 강력토닝케어] 아렌시아 비타민 C 부스터 샷 30ml 더블기획",
-      "price": 29500,
-      "list_price": 46500,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000254661&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "오늘드림"
-      ],
-      "price_range": false,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0025/A00000025466119ko.jpg?l=ko"
-    },
-    {
-      "rank": 68,
-      "brand": "뮤스템",
-      "name": "[리뷰이벤트/민감장벽/저자극 젤클렌저] 뮤스템 퍼펙트 클렌저 480g (대용량)",
-      "price": 21600,
-      "list_price": 43000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000267403&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "쿠폰",
-        "오늘드림"
-      ],
-      "price_range": false,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0026/A00000026740313ko.jpg?l=ko"
-    },
-    {
-      "rank": 69,
-      "brand": "이즈앤트리",
-      "name": "이즈앤트리 참마 비건 밀크 클렌저 220ml 리필 기획",
-      "price": 19600,
-      "list_price": 31000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005353&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "쿠폰",
-        "증정",
-        "오늘드림"
-      ],
-      "price_range": false,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100535302ko.png?l=ko"
-    },
-    {
-      "rank": 70,
-      "brand": "라운드랩",
-      "name": "[5년 연속 1등] 라운드랩 자작나무 수분 선크림 50ml 1+1 어워즈 한정기획 (+톤업 선세럼 30ml)",
-      "price": 24500,
-      "list_price": 25000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005206&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "오늘드림"
-      ],
-      "price_range": false,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100520601ko.png?l=ko"
-    },
-    {
-      "rank": 71,
-      "brand": "크리니크",
-      "name": "[NEW 컬러/Kiii Kiii 수이 PICK] 크리니크 치크 팝 16 colors 기획/단품",
-      "price": 28800,
+      "name": "[NEW/1등수분세럼] 토리든 다이브인 저분자 히알루론산 세럼 50ml 리필 기획(+리필 50ml)",
+      "price": 27000,
       "list_price": 36000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000158991&dispCatNo=90000010009",
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000258291&dispCatNo=90000010009",
       "flags": [
+        "세일",
+        "증정",
+        "오늘드림"
+      ],
+      "price_range": false,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0025/A00000025829126ko.jpg?l=ko"
+    },
+    {
+      "rank": 33,
+      "brand": "라보에이치",
+      "name": "[2026 어워즈] 라보에이치 두피강화클리닉 샴푸 750ml 어워즈 한정기획 (+100ml, 스케일러 30g)",
+      "price": 26900,
+      "list_price": 37000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005314&dispCatNo=90000010009",
+      "flags": [
+        "세일",
         "쿠폰",
+        "증정",
         "오늘드림"
       ],
       "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0015/A000000158991159ko.jpg?l=ko"
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100531409ko.jpg?l=ko"
     },
     {
-      "rank": 72,
-      "brand": "투쿨포스쿨",
-      "name": "[해리포터 에디션] 투쿨포스쿨 스머징 트임 라이너 더블기획 (+맨드레이크 펜슬 히퍼 증정) / 단품",
-      "price": 12000,
-      "list_price": null,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000199182&dispCatNo=90000010009",
-      "flags": [
-        "오늘드림"
-      ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0019/A00000019918257ko.jpg?l=ko"
-    },
-    {
-      "rank": 73,
+      "rank": 34,
       "brand": "어바웃톤",
       "name": "[착붙밀착파데] 어바웃톤 스킨 레이어 핏 파운데이션 30ml 8종",
       "price": 20900,
@@ -1086,354 +510,136 @@
       "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0021/A00000021193634ko.jpg?l=ko"
     },
     {
-      "rank": 74,
-      "brand": "달바",
-      "name": "[26년 성분 업그레이드/피부진정] 달바 바이탈 스프레이 세럼 나이아신아마이드 5퍼센트 100ml 더블기획",
-      "price": 36900,
-      "list_price": 59800,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000260054&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "오늘드림"
-      ],
-      "price_range": false,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0026/A00000026005426ko.png?l=ko"
-    },
-    {
-      "rank": 75,
-      "brand": "바이오더마",
-      "name": "바이오더마 센시비오 H2O 500ml 2입",
-      "price": 31900,
-      "list_price": 42000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000013194&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "오늘드림"
-      ],
-      "price_range": false,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0001/A00000001319469ko.jpg?l=ko"
-    },
-    {
-      "rank": 76,
-      "brand": "디어달리아",
-      "name": "[1등블러쉬/수채화블러셔] 디어달리아 페탈 드롭 리퀴드 블러쉬 (+기획/본품)",
-      "price": 21250,
-      "list_price": 25000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000238828&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "오늘드림"
-      ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0023/A00000023882829ko.jpg?l=ko"
-    },
-    {
-      "rank": 77,
-      "brand": "웨이크메이크",
-      "name": "[해리포터 에디션]웨이크메이크 소프트 블러링 아이팔레트(단품)",
-      "price": 23800,
-      "list_price": 34000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000180532&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "오늘드림"
-      ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0018/A000000180532298ko.jpg?l=ko"
-    },
-    {
-      "rank": 78,
-      "brand": "동아제약",
-      "name": "[12월 올영픽] 동아제약 색소침착 프로 크림제 75ml 어워즈 한정기획(+15ml)",
-      "price": 36900,
-      "list_price": 73000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005216&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "쿠폰",
-        "증정",
-        "오늘드림"
-      ],
-      "price_range": false,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100521614ko.jpg?l=ko"
-    },
-    {
-      "rank": 79,
-      "brand": "바이오힐보",
-      "name": "[보습탄력/누적판매천만] 바이오힐보 프로바이오덤 3D리프팅 크림 50ml 기획 (어워즈/괄사/리필기획)",
-      "price": 39900,
-      "list_price": 70200,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000199701&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "증정",
-        "오늘드림"
-      ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0019/A000000199701128ko.jpg?l=ko"
-    },
-    {
-      "rank": 80,
-      "brand": "페리페라",
-      "name": "[2026 어워즈] 페리페라 스피디 스키니 브로우 & 브로우 마스카라  (단품/더블)",
-      "price": 6000,
-      "list_price": null,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000246286&dispCatNo=90000010009",
-      "flags": [
-        "오늘드림"
-      ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0024/A00000024628671ko.jpg?l=ko"
-    },
-    {
-      "rank": 81,
-      "brand": "마녀공장",
-      "name": "[8년 연속 수상] 마녀공장 퓨어 소이빈 클렌징오일 300ml 더블 어워즈 한정 기획 (+오일25ml)",
-      "price": 31200,
-      "list_price": 49000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001004545&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "쿠폰",
-        "증정",
-        "오늘드림"
-      ],
-      "price_range": false,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100454509ko.png?l=ko"
-    },
-    {
-      "rank": 82,
-      "brand": "일소",
-      "name": "[12월 올영픽/역대최다구성] 일소 슈퍼 멜팅 세범 소프트너 150ml 어워즈 한정기획(+스팀타올+솜40매+스파출라)",
-      "price": 18000,
-      "list_price": 26000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005480&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "쿠폰",
-        "오늘드림"
-      ],
-      "price_range": false,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100548001ko.jpg?l=ko"
-    },
-    {
-      "rank": 83,
-      "brand": "케라스타즈",
-      "name": "[2026 어워즈] 케라스타즈 시몽 테르미크 노워시 트리트먼트 150ml (기획/단품)",
-      "price": 52930,
-      "list_price": 67000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000212061&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "증정",
-        "오늘드림"
-      ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0021/A000000212061146ko.jpg?l=ko"
-    },
-    {
-      "rank": 84,
+      "rank": 35,
       "brand": "토리든",
-      "name": "[NEW/1등수분세럼] 토리든 다이브인 저분자 히알루론산 세럼 50ml 리필 기획(+리필 50ml)",
-      "price": 27000,
-      "list_price": 36000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000258291&dispCatNo=90000010009",
+      "name": "[2026어워즈] 토리든 다이브인 저분자 히알루론산 마스크 10매 어워즈 한정기획(+1매+인텐시브 마스크 1매)",
+      "price": 15000,
+      "list_price": 30000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005441&dispCatNo=90000010009",
       "flags": [
         "세일",
         "증정",
         "오늘드림"
       ],
-      "price_range": false,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0025/A00000025829126ko.jpg?l=ko"
-    },
-    {
-      "rank": 85,
-      "brand": "아누아",
-      "name": "[미미 PICK / 단독기획] 아누아 TXA 나이아신 흔적 세럼 30ml 더블기획",
-      "price": 26900,
-      "list_price": 64000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000226201&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "쿠폰",
-        "증정",
-        "오늘드림"
-      ],
-      "price_range": false,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0022/A00000022620115ko.png?l=ko"
-    },
-    {
-      "rank": 86,
-      "brand": "메디힐",
-      "name": "[15년연속 1위] 메디힐 에센셜 마스크팩 1매 고기능 7종 골라담기",
-      "price": 1000,
-      "list_price": 2000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000217620&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "오늘드림"
-      ],
       "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0021/A00000021762063ko.jpg?l=ko"
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100544108ko.png?l=ko"
     },
     {
-      "rank": 87,
-      "brand": "컬러그램",
-      "name": "[2026 어워즈][수분블러셔 증정] 컬러그램 누디 블러 틴트 27COLOR",
-      "price": 8800,
-      "list_price": 10000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000230581&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "오늘드림"
-      ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0023/A000000230581134ko.jpg?l=ko"
-    },
-    {
-      "rank": 88,
-      "brand": "클리오",
-      "name": "[해리포터 에디션] 클리오 샤프 쏘 심플 워터프루프 펜슬라이너 단품/더블기획 (+솔팅햇 거울키링)",
-      "price": 7700,
-      "list_price": 11000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000198343&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "오늘드림"
-      ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0019/A00000019834343ko.jpg?l=ko"
-    },
-    {
-      "rank": 89,
-      "brand": "도브",
-      "name": "[NEW/한정기획] 도브 바디 스크럽 298g 기획/ 단품 6종 택 1",
-      "price": 10500,
-      "list_price": 17900,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000186792&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "쿠폰",
-        "오늘드림"
-      ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0018/A00000018679267ko.png?l=ko"
-    },
-    {
-      "rank": 90,
-      "brand": "블랑네이처",
-      "name": "블랑네이처 아크네 클렌징폼 150ml+50ml 단품/기획",
-      "price": 21400,
-      "list_price": 23800,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000186409&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "오늘드림"
-      ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0018/A00000018640953ko.jpg?l=ko"
-    },
-    {
-      "rank": 91,
-      "brand": "페리페라",
-      "name": "[2026 어워즈] 페리페라 무드 글로이 틴트 32 Colors (+한정 크림치크 증정)",
-      "price": 9300,
-      "list_price": 13000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001003175&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "오늘드림"
-      ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100317506ko.jpg?l=ko"
-    },
-    {
-      "rank": 92,
-      "brand": "파제르",
-      "name": "파제르 투티프루티 120g 3종 택1",
-      "price": 2880,
-      "list_price": 3200,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000247668&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "오늘드림"
-      ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0024/A00000024766804ko.jpg?l=ko"
-    },
-    {
-      "rank": 93,
-      "brand": "달바",
-      "name": "[26년 어워즈/2년 연속 수상] 달바 퍼플 톤업 선크림 50ml+50ml 어워즈 한정기획 (+핑크선크림 총 26ml)",
-      "price": 31900,
-      "list_price": 51000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001004727&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "쿠폰",
-        "오늘드림"
-      ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100472713ko.png?l=ko"
-    },
-    {
-      "rank": 94,
-      "brand": "모로칸오일",
-      "name": "[1억병 판매] 모로칸오일 헤어 트리트먼트 50ml 단독 기획 세트/단품 (펌프포함)",
-      "price": 34440,
-      "list_price": 42000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000219700&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "쿠폰",
-        "오늘드림"
-      ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0021/A000000219700172ko.jpg?l=ko"
-    },
-    {
-      "rank": 95,
-      "brand": "바닐라코",
-      "name": "[1등 클렌징밤/블랙헤드] 바닐라코 클린잇제로 클렌징밤 100ml 2종 (택1)",
-      "price": 15600,
-      "list_price": 20000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000231950&dispCatNo=90000010009",
-      "flags": [
-        "세일",
-        "오늘드림"
-      ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0023/A00000023195078ko.png?l=ko"
-    },
-    {
-      "rank": 96,
-      "brand": "하트퍼센트",
-      "name": "[NEW컬러] 하트퍼센트 도트 온 무드 립펜슬 0.8g 28종 (단품/기획)",
-      "price": 14000,
+      "rank": 36,
+      "brand": "디오디너리",
+      "name": "[트러블모공] 디오디너리 나이아신아마이드 10% + 징크 1% 60ml",
+      "price": 15700,
       "list_price": null,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000174066&dispCatNo=90000010009",
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000158615&dispCatNo=90000010009",
       "flags": [
         "오늘드림"
       ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0017/A00000017406697ko.jpg?l=ko"
+      "price_range": false,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0015/A00000015861506ko.jpg?l=ko"
     },
     {
-      "rank": 97,
-      "brand": "케어플러스",
-      "name": "[9년 연속 1등] 케어플러스 상처 커버 스팟 패치(24매/102매 기획/102매/324매)",
-      "price": 5900,
-      "list_price": 6300,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000222781&dispCatNo=90000010009",
+      "rank": 37,
+      "brand": "차앤박",
+      "name": "[보습광채/대용량]차앤박 프로폴리스 에너지 액티브 앰플 30ml 리필기획(+70ml)",
+      "price": 38500,
+      "list_price": 62000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001002372&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "쿠폰",
+        "증정",
+        "오늘드림"
+      ],
+      "price_range": false,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100237213ko.jpg?l=ko"
+    },
+    {
+      "rank": 38,
+      "brand": "메디큐브",
+      "name": "[110ML대용량/보습광채앰플]메디큐브 PDRN 핑크 펩타이드 앰플 50ml 2026 어워즈 한정기획",
+      "price": 25600,
+      "list_price": 50000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001003919&dispCatNo=90000010009",
       "flags": [
         "세일",
         "오늘드림"
       ],
-      "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0022/A00000022278135ko.jpg?l=ko"
+      "price_range": false,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100391917ko.png?l=ko"
     },
     {
-      "rank": 98,
+      "rank": 39,
+      "brand": "아벤느",
+      "name": "[+펌프용기 증정] 아벤느 이드랑스 수분 에센스-인-로션 200ml  기획",
+      "price": 19900,
+      "list_price": 32000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001001884&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "오늘드림"
+      ],
+      "price_range": false,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100188408ko.jpg?l=ko"
+    },
+    {
+      "rank": 40,
+      "brand": "닥터엘시아",
+      "name": "[어워즈 수상/2개 구성] 닥터엘시아 345 릴리프 크림 50ml 더블 한정 기획(+345 세럼15ml)",
+      "price": 34900,
+      "list_price": 43500,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005414&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "오늘드림"
+      ],
+      "price_range": false,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100541408ko.jpg?l=ko"
+    },
+    {
+      "rank": 41,
+      "brand": "크리니크",
+      "name": "[NEW 컬러/Kiii Kiii 수이 PICK] 크리니크 치크 팝 16 colors 기획/단품",
+      "price": 28800,
+      "list_price": 36000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000158991&dispCatNo=90000010009",
+      "flags": [
+        "쿠폰",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0015/A000000158991159ko.jpg?l=ko"
+    },
+    {
+      "rank": 42,
+      "brand": "롬앤",
+      "name": "[2026 어워즈/1등 틴트][리퀴드치크 기획] 롬앤 더 쥬시 래스팅 틴트 (기획/단품)",
+      "price": 9900,
+      "list_price": 13000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005256&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "증정",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100525617ko.jpg?l=ko"
+    },
+    {
+      "rank": 43,
+      "brand": "바이오더마",
+      "name": "[인보라 PICK] 바이오더마 시카비오 포마드 100ml 더블 기획",
+      "price": 44800,
+      "list_price": 56000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001002235&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "오늘드림"
+      ],
+      "price_range": false,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100223502ko.jpg?l=ko"
+    },
+    {
+      "rank": 44,
       "brand": "아이오페",
       "name": "[2026 어워즈 / 입문 레티놀] 아이오페 슈퍼바운스 세럼 30+30mL 리필 기획",
       "price": 35900,
@@ -1448,7 +654,7 @@
       "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100547006ko.jpg?l=ko"
     },
     {
-      "rank": 99,
+      "rank": 45,
       "brand": "어바웃톤",
       "name": "[2026 어워즈/1+1 기획] 어바웃톤 블러 파우더 팩트 9g 7종 (단품/기획)",
       "price": 11900,
@@ -1463,19 +669,807 @@
       "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100478503ko.jpg?l=ko"
     },
     {
-      "rank": 100,
-      "brand": "에스쁘아",
-      "name": "[2026 어워즈] 에스쁘아 더마커버 블레미쉬 밤 40g 4colors SPF 50 PA++++",
-      "price": 23900,
-      "list_price": 30000,
-      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001004772&dispCatNo=90000010009",
+      "rank": 46,
+      "brand": "콜만",
+      "name": "[흡수체 까지 유기농 순면 100%] 콜만 생리대 중대형/중소형/팬티라이너 3종 택 1",
+      "price": 8400,
+      "list_price": 8600,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000117457&dispCatNo=90000010009",
+      "flags": [
+        "1+1",
+        "쿠폰",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0011/A00000011745763ko.jpg?l=ko"
+    },
+    {
+      "rank": 47,
+      "brand": "케라스타즈",
+      "name": "[2026 어워즈] 케라스타즈 시몽 테르미크 노워시 트리트먼트 150ml (기획/단품)",
+      "price": 52930,
+      "list_price": 67000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000212061&dispCatNo=90000010009",
       "flags": [
         "세일",
         "증정",
         "오늘드림"
       ],
       "price_range": true,
-      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100477201ko.jpg?l=ko"
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0021/A000000212061146ko.jpg?l=ko"
+    },
+    {
+      "rank": 48,
+      "brand": "닥터지",
+      "name": "[리뉴얼/1+1/속광볼륨] 닥터지 블랙 스네일 글로우 퍼밍 크림 50ml 더블 기획 (+20ml)",
+      "price": 28300,
+      "list_price": 58000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005540&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "쿠폰",
+        "증정",
+        "오늘드림"
+      ],
+      "price_range": false,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100554013ko.jpg?l=ko"
+    },
+    {
+      "rank": 49,
+      "brand": "디어달리아",
+      "name": "[1등블러쉬/수채화블러셔] 디어달리아 페탈 드롭 리퀴드 블러쉬 (+기획/본품)",
+      "price": 21250,
+      "list_price": 25000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000238828&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0023/A00000023882829ko.jpg?l=ko"
+    },
+    {
+      "rank": 50,
+      "brand": "구달",
+      "name": "[1+1+1/1등 선크림/화잘먹] 구달 맑은 어성초 진정 수분 선크림 40ml*3개입 트리플 기획",
+      "price": 20900,
+      "list_price": 30000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000219553&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "쿠폰",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0021/A00000021955355ko.jpg?l=ko"
+    },
+    {
+      "rank": 51,
+      "brand": "닥터지",
+      "name": "[수분진정/세럼증정] 닥터지 레드블레미쉬 클리어 수딩크림 EX 70ml기획 (+30ml+세럼10ml*2ea)",
+      "price": 25200,
+      "list_price": 38000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000255752&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "쿠폰",
+        "오늘드림"
+      ],
+      "price_range": false,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0025/A00000025575233ko.png?l=ko"
+    },
+    {
+      "rank": 52,
+      "brand": "아누아",
+      "name": "[2026 어워즈/단독기획] 아누아 피디알엔 세럼 30ml 더블 어워즈 기획 (+크림 30ml +마스크1매)",
+      "price": 29900,
+      "list_price": 57500,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001004697&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "증정",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100469704ko.jpg?l=ko"
+    },
+    {
+      "rank": 53,
+      "brand": "에스쁘아",
+      "name": "[미니쿠션 증정기획] 에스쁘아 비글로우 파운데이션 30g 10 colors",
+      "price": 33500,
+      "list_price": 42000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000174064&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "증정",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0017/A000000174064117ko.jpg?l=ko"
+    },
+    {
+      "rank": 54,
+      "brand": "퓌",
+      "name": "[미출시 하이라이터 증정] 퓌 올데이 커버 블랙 쿠션 리필 기획",
+      "price": 27900,
+      "list_price": 38000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000253122&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "쿠폰",
+        "증정",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0025/A00000025312261ko.png?l=ko"
+    },
+    {
+      "rank": 55,
+      "brand": "바이오힐보",
+      "name": "[진정보습/재구매율1위] 바이오힐보 판테셀 리페어시카 크림미스트 (어워즈기획/단품)",
+      "price": 23600,
+      "list_price": 25200,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000189004&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "증정",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0018/A00000018900461ko.jpg?l=ko"
+    },
+    {
+      "rank": 56,
+      "brand": "얼터너티브스테레오",
+      "name": "[NEW/단독선런칭] 얼터너티브스테레오 립 포션 카라멜 글레이즈 8ml",
+      "price": 17100,
+      "list_price": 19000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000234394&dispCatNo=90000010009",
+      "flags": [
+        "쿠폰",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0023/A000000234394127ko.jpg?l=ko"
+    },
+    {
+      "rank": 57,
+      "brand": "라라스윗",
+      "name": "[단독런칭 1+1] 라라스윗 단백질 쉐이크 4종(초코크런치, 곡물크런치, 딸기크런치, 고구마크런치)",
+      "price": 4900,
+      "list_price": null,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000268594&dispCatNo=90000010009",
+      "flags": [
+        "1+1",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0026/A00000026859421ko.jpg?l=ko"
+    },
+    {
+      "rank": 58,
+      "brand": "데이지크",
+      "name": "[5년연속수상기념/아이라이너2종증정] 데이지크 섀도우 팔레트 24 colors (단품/기획)",
+      "price": 26900,
+      "list_price": 34000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005345&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "쿠폰",
+        "증정",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100534512ko.jpg?l=ko"
+    },
+    {
+      "rank": 59,
+      "brand": "투쿨포스쿨",
+      "name": "[해리포터 에디션] 투쿨포스쿨 스머징 트임 라이너 더블기획 (+맨드레이크 펜슬 히퍼 증정) / 단품",
+      "price": 12000,
+      "list_price": null,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000199182&dispCatNo=90000010009",
+      "flags": [
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0019/A00000019918257ko.jpg?l=ko"
+    },
+    {
+      "rank": 60,
+      "brand": "에스트라",
+      "name": "에스트라 아토베리어365 로션 150ml 기획(+토너25ml+클렌징폼3g*3EA)",
+      "price": 29700,
+      "list_price": 33000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000264460&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "오늘드림"
+      ],
+      "price_range": false,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0026/A00000026446004ko.jpg?l=ko"
+    },
+    {
+      "rank": 61,
+      "brand": "브링그린",
+      "name": "[2026 어워즈]브링그린 징크테카 트러블 세럼 50ml 리필 어워즈 한정 기획(안경만두 리유저블백 랜덤증정)",
+      "price": 28800,
+      "list_price": 56100,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000200646&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "증정",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0020/A000000200646174ko.jpg?l=ko"
+    },
+    {
+      "rank": 62,
+      "brand": "레이어랩",
+      "name": "[1+1/속보습 장벽 세럼] 레이어랩 니오좀 판테놀 5% 세럼 30ml+30ml 더블 기획",
+      "price": 33800,
+      "list_price": 52000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000255852&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "쿠폰",
+        "오늘드림"
+      ],
+      "price_range": false,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0025/A00000025585219ko.jpg?l=ko"
+    },
+    {
+      "rank": 63,
+      "brand": "투에이엔",
+      "name": "투에이엔 베러 미 아이 팔레트 19 colors (기획/단품)",
+      "price": 19000,
+      "list_price": 23000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000200106&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0020/A000000200106130ko.jpg?l=ko"
+    },
+    {
+      "rank": 64,
+      "brand": "얼터너티브스테레오",
+      "name": "[1등립라이너] 얼터너티브스테레오 무드 레이어 스틱 크레용 1.4g",
+      "price": 14400,
+      "list_price": 16000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000243859&dispCatNo=90000010009",
+      "flags": [
+        "쿠폰",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0024/A00000024385941ko.jpg?l=ko"
+    },
+    {
+      "rank": 65,
+      "brand": "메디힐",
+      "name": "[양현종 PICK/화잘먹선세럼] 메디힐 마데카소사이드 수분 선세럼 50+50g 스페셜 한정기획 (+15g)",
+      "price": 22400,
+      "list_price": 34900,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000232672&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "쿠폰",
+        "증정",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0023/A00000023267278ko.jpg?l=ko"
+    },
+    {
+      "rank": 66,
+      "brand": "아이오페",
+      "name": "[스피큘 레티놀] 아이오페 레티놀 레티젝션 세럼 기획 20ml (+10ml)",
+      "price": 29900,
+      "list_price": 39000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000268161&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "오늘드림"
+      ],
+      "price_range": false,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0026/A00000026816110ko.jpg?l=ko"
+    },
+    {
+      "rank": 67,
+      "brand": "메디큐브",
+      "name": "[1등모공각질패드/대용량한정기획] 메디큐브 제로 모공 패드 170매 한정기획",
+      "price": 27900,
+      "list_price": 33000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000255682&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "쿠폰",
+        "오늘드림"
+      ],
+      "price_range": false,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0025/A00000025568298ko.jpg?l=ko"
+    },
+    {
+      "rank": 68,
+      "brand": "일리윤",
+      "name": "일리윤 세라마이드 아토 집중크림 150ML",
+      "price": 9900,
+      "list_price": 13500,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000217766&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "오늘드림"
+      ],
+      "price_range": false,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0021/A00000021776606ko.png?l=ko"
+    },
+    {
+      "rank": 69,
+      "brand": "클리오",
+      "name": "[해리포터 에디션] 클리오 샤프 쏘 심플 워터프루프 펜슬라이너 단품/더블기획 (+솔팅햇 거울키링)",
+      "price": 7700,
+      "list_price": 11000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000198343&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0019/A00000019834343ko.jpg?l=ko"
+    },
+    {
+      "rank": 70,
+      "brand": "정관장",
+      "name": "정관장 에브리타임 세븐베리/배/한라봉 플레이버 7포",
+      "price": 13000,
+      "list_price": 26000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000225001&dispCatNo=90000010009",
+      "flags": [
+        "쿠폰",
+        "증정",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0022/A00000022500125ko.jpg?l=ko"
+    },
+    {
+      "rank": 71,
+      "brand": "메디힐",
+      "name": "[15년연속 1위] 메디힐 에센셜 마스크팩 1매 고기능 7종 골라담기",
+      "price": 1000,
+      "list_price": 2000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000217620&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0021/A00000021762063ko.jpg?l=ko"
+    },
+    {
+      "rank": 72,
+      "brand": "넘버즈인",
+      "name": "[2026 어워즈] 넘버즈인 5번 글루타치온C 흔적 앰플 30ml 듀오 한정기획 (+5번필름팩3매)",
+      "price": 29900,
+      "list_price": 46000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001004758&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "오늘드림"
+      ],
+      "price_range": false,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100475809ko.jpg?l=ko"
+    },
+    {
+      "rank": 73,
+      "brand": "라곰",
+      "name": "[수분민감] 라곰 셀럽 마이크로 폼 클렌저 120mL x 2 단품/기획 택 1",
+      "price": 24600,
+      "list_price": 29000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000230821&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0023/A00000023082166ko.jpg?l=ko"
+    },
+    {
+      "rank": 74,
+      "brand": "라운드랩",
+      "name": "[7년수상/국민토너] 라운드랩 1025 독도 토너 500ml 어워즈 한정기획 (+토너 200ml +드롭세럼 20ml)",
+      "price": 29800,
+      "list_price": 45000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005354&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "오늘드림"
+      ],
+      "price_range": false,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100535402ko.png?l=ko"
+    },
+    {
+      "rank": 75,
+      "brand": "힌스",
+      "name": "[2026 어워즈/스웨이드 파우치 증정] 힌스 트루 디멘션 래디언스 밤 12 Colors 한정 기획",
+      "price": 21900,
+      "list_price": 29000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005324&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "증정",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100532407ko.jpg?l=ko"
+    },
+    {
+      "rank": 76,
+      "brand": "바닐라코",
+      "name": "[1등 클렌징밤/블랙헤드] 바닐라코 클린잇제로 클렌징밤 100ml 2종 (택1)",
+      "price": 15600,
+      "list_price": 20000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000231950&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0023/A00000023195078ko.png?l=ko"
+    },
+    {
+      "rank": 77,
+      "brand": "제로이드",
+      "name": "[대용량] 제로이드 인텐시브 크림 80ml + 50ml 기획",
+      "price": 40000,
+      "list_price": null,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000231590&dispCatNo=90000010009",
+      "flags": [
+        "오늘드림"
+      ],
+      "price_range": false,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0023/A00000023159023ko.jpg?l=ko"
+    },
+    {
+      "rank": 78,
+      "brand": "코스알엑스",
+      "name": "[23% 고함량 토닝]코스알엑스 어드밴스드 더 비타민C 23 세럼 20g 2입",
+      "price": 39900,
+      "list_price": 49000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000235050&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "오늘드림"
+      ],
+      "price_range": false,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0023/A00000023505018ko.jpg?l=ko"
+    },
+    {
+      "rank": 79,
+      "brand": "에스티로더",
+      "name": "에스티로더 갈색병 세럼 30ml 기획/단품",
+      "price": 112200,
+      "list_price": 132000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000241852&dispCatNo=90000010009",
+      "flags": [
+        "쿠폰",
+        "증정",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0024/A00000024185246ko.jpg?l=ko"
+    },
+    {
+      "rank": 80,
+      "brand": "넛세린",
+      "name": "[올영픽/어워즈]넛세린 아로마 넛 슬림핏 괄사 세럼 60ml 어워즈 단품/기획 3종 택1",
+      "price": 27900,
+      "list_price": 35000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005403&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "쿠폰",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100540307ko.jpg?l=ko"
+    },
+    {
+      "rank": 81,
+      "brand": "코스알엑스",
+      "name": "코스알엑스 더 6 펩타이드 스킨 부스터 세럼 더블기획 (+50ml)",
+      "price": 32200,
+      "list_price": 46000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005465&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "오늘드림"
+      ],
+      "price_range": false,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100546502ko.jpg?l=ko"
+    },
+    {
+      "rank": 82,
+      "brand": "좋은느낌",
+      "name": "좋은느낌 센서티브스킨 생리대 6종 택1 (중형/대형/특대형/라이너 롱/입는 오버나이트)",
+      "price": 7390,
+      "list_price": 8700,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000237596&dispCatNo=90000010009",
+      "flags": [
+        "1+1",
+        "쿠폰",
+        "증정",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0023/A00000023759612ko.jpg?l=ko"
+    },
+    {
+      "rank": 83,
+      "brand": "퓌",
+      "name": "[2026 어워즈/미니글로스 증정] 퓌 3D 볼류밍 글로스",
+      "price": 12900,
+      "list_price": 18000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005076&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "쿠폰",
+        "증정",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100507614ko.jpg?l=ko"
+    },
+    {
+      "rank": 84,
+      "brand": "좋은느낌",
+      "name": "좋은느낌 오리지널 울트라슬림 생리대 날개형 9종 택 1 (소형 / 중형 / 대형 / 수퍼롱)",
+      "price": 1230,
+      "list_price": 1800,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000014786&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "쿠폰",
+        "증정",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0001/A00000001478628ko.png?l=ko"
+    },
+    {
+      "rank": 85,
+      "brand": "프롬랩스",
+      "name": "[한정기획] 프롬랩스 단백질 흡착 트리트먼트 200ml 더블기획 (1회 만에 손상모 개선)",
+      "price": 29500,
+      "list_price": 37500,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000239676&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0023/A00000023967646ko.png?l=ko"
+    },
+    {
+      "rank": 86,
+      "brand": "아로마티카",
+      "name": "[2026어워즈][4년 연속 1위] 아로마티카 퓨어 앤 소프트 여성청결제 6종 택 1(어워즈한정/리필기획/리필팩)",
+      "price": 18700,
+      "list_price": 35000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005411&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "쿠폰",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100541104ko.jpg?l=ko"
+    },
+    {
+      "rank": 87,
+      "brand": "코스노리",
+      "name": "[2026 어워즈] 코스노리 이지 무드 체인저 5회분/1회분 (단품/기획)",
+      "price": 20800,
+      "list_price": 26000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005022&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "증정",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100502211ko.jpg?l=ko"
+    },
+    {
+      "rank": 88,
+      "brand": "테일러",
+      "name": "테일러 푸룬 딥워터 7종 (오리지널/레몬/매실/콤부차/자몽/초코파우더/블루베리)",
+      "price": 4500,
+      "list_price": null,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000165976&dispCatNo=90000010009",
+      "flags": [
+        "1+1",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0016/A00000016597633ko.jpg?l=ko"
+    },
+    {
+      "rank": 89,
+      "brand": "달바",
+      "name": "[26년 어워즈/1위 미스트] 달바 퍼스트 스프레이 세럼 펩타이드 100ml 어워즈 한정기획(+100ml +크림10g)",
+      "price": 33900,
+      "list_price": 59800,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001004341&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "오늘드림"
+      ],
+      "price_range": false,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100434110ko.png?l=ko"
+    },
+    {
+      "rank": 90,
+      "brand": "프레시안",
+      "name": "[2026어워즈] 프레시안 에그라이크 크림 블러쉬 어워즈 한정기획",
+      "price": 20700,
+      "list_price": 23000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005101&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100510110ko.png?l=ko"
+    },
+    {
+      "rank": 91,
+      "brand": "유세린",
+      "name": "[정품/올영단독] 유세린 아쿠아퍼 오인트먼트 449ml",
+      "price": 30900,
+      "list_price": 35900,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000238899&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "오늘드림"
+      ],
+      "price_range": false,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0023/A00000023889906ko.jpg?l=ko"
+    },
+    {
+      "rank": 92,
+      "brand": "라운드랩",
+      "name": "[5년 연속 1등] 라운드랩 자작나무 수분 선크림 50ml 1+1 어워즈 한정기획 (+톤업 선세럼 30ml)",
+      "price": 24500,
+      "list_price": 25000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005206&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "오늘드림"
+      ],
+      "price_range": false,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100520601ko.png?l=ko"
+    },
+    {
+      "rank": 93,
+      "brand": "필리밀리",
+      "name": "[뽀용냥 업그레이드 재출시] 필리밀리 속눈썹 골라담기 택1 (포인트가닥/노글루/컷팅/미들포인트/접착제)",
+      "price": 7000,
+      "list_price": 14000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000219331&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0021/A00000021933178ko.jpg?l=ko"
+    },
+    {
+      "rank": 94,
+      "brand": "케어플러스",
+      "name": "[9년 연속 1등] 케어플러스 상처 커버 스팟 패치(24매/102매 기획/102매/324매)",
+      "price": 5900,
+      "list_price": 6300,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000222781&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0022/A00000022278135ko.jpg?l=ko"
+    },
+    {
+      "rank": 95,
+      "brand": "바이오힐보",
+      "name": "[보습탄력/누적판매천만] 바이오힐보 프로바이오덤 3D리프팅 크림 50ml 기획 (어워즈/괄사/리필기획)",
+      "price": 39900,
+      "list_price": 70200,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000199701&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "증정",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0019/A000000199701128ko.jpg?l=ko"
+    },
+    {
+      "rank": 96,
+      "brand": "릴리바이레드",
+      "name": "[어워즈 한정 기획/치크밤 미니 증정] 릴리바이레드 러브빔 치크밤",
+      "price": 9800,
+      "list_price": 13000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001004489&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100448905ko.jpg?l=ko"
+    },
+    {
+      "rank": 97,
+      "brand": "바이오더마",
+      "name": "바이오더마 센시비오 H2O 500ml 2입",
+      "price": 31900,
+      "list_price": 42000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000013194&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "오늘드림"
+      ],
+      "price_range": false,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0001/A00000001319469ko.jpg?l=ko"
+    },
+    {
+      "rank": 98,
+      "brand": "VDL",
+      "name": "[NEW컬러/반반치크] VDL 치크스테인 블러셔/블러셔 듀오 6g",
+      "price": 18400,
+      "list_price": 23000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000184299&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0018/A00000018429993ko.png?l=ko"
+    },
+    {
+      "rank": 99,
+      "brand": "이즈앤트리",
+      "name": "이즈앤트리 참마 비건 밀크 클렌저 220ml 리필 기획",
+      "price": 19600,
+      "list_price": 31000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000001005353&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "쿠폰",
+        "증정",
+        "오늘드림"
+      ],
+      "price_range": true,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0100/A00000100535302ko.png?l=ko"
+    },
+    {
+      "rank": 100,
+      "brand": "아누아",
+      "name": "[미미 PICK / 단독기획] 아누아 TXA 나이아신 흔적 세럼 30ml 더블기획",
+      "price": 26900,
+      "list_price": 64000,
+      "url": "https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do?goodsNo=A000000226201&dispCatNo=90000010009",
+      "flags": [
+        "세일",
+        "쿠폰",
+        "증정",
+        "오늘드림"
+      ],
+      "price_range": false,
+      "image": "https://image.oliveyoung.co.kr/cfimages/cf-goods/uploads/images/thumbnails/400/10/0000/0022/A00000022620115ko.png?l=ko"
     }
   ]
 }
