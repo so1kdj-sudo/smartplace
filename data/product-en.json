@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T07:47:43+09:00",
+  "updated_at": "2026-12-30T07:55:04+09:00",
   "brands": {
     "VDL": "VDL",
     "구달": "Goodal",
@@ -193,7 +193,18 @@
     "리베르": "LIBER",
     "에스티로더": "Estée Lauder",
     "코스알엑스": "COSRX",
-    "테일러": "Taylor"
+    "테일러": "Taylor",
+    "더샘": "The Saem",
+    "듀이트리": "Dewytree",
+    "로레알 프로페셔널": "L'Oréal Professionnel",
+    "리덴스": "Ridens",
+    "리터니티": "RETURNITY",
+    "씨스터앤": "Sister Ann",
+    "아임미미": "I'M MEME",
+    "위시어": "WISHER",
+    "카이": "KAI",
+    "푸드올로지": "Foodology",
+    "하이뮨": "HIMMUNE"
   },
   "oliveyoung": {
     "[1+1+1/1등 선크림/화잘먹] 구달 맑은 어성초 진정 수분 선크림 40ml*3개입 트리플 기획": "[1+1+1 / No. 1 Sunscreen / Makeup Grip] Goodal Clear Heartleaf Calming Moisture Sunscreen 40ml x 3 Triple Set",
@@ -594,7 +605,31 @@
     "일리윤 세라마이드 아토 집중크림 150ML": "Illiyoon Ceramide Ato Concentrate Cream 150ml",
     "좋은느낌 오리지널 울트라슬림 생리대 날개형 9종 택 1 (소형 / 중형 / 대형 / 수퍼롱)": "Good Feel Original Ultra Slim Sanitary Pads with Wings, Choose 1 of 9 (Small / Regular / Large / Super Long)",
     "코스알엑스 더 6 펩타이드 스킨 부스터 세럼 더블기획 (+50ml)": "COSRX The 6 Peptide Skin Booster Serum Double Set (+50ml)",
-    "테일러 푸룬 딥워터 7종 (오리지널/레몬/매실/콤부차/자몽/초코파우더/블루베리)": "Taylor Prune Deep Water, 7 Types (Original / Lemon / Plum / Kombucha / Grapefruit / Choco Powder / Blueberry)"
+    "테일러 푸룬 딥워터 7종 (오리지널/레몬/매실/콤부차/자몽/초코파우더/블루베리)": "Taylor Prune Deep Water, 7 Types (Original / Lemon / Plum / Kombucha / Grapefruit / Choco Powder / Blueberry)",
+    "KAI 휴대용뷰러 4종 택1": "KAI Portable Eyelash Curler, Choose 1 of 4",
+    "[12/30 하루특가/2026 어워즈] 코스노리 이지 무드 체인저 5회분/1회분 (단품/기획)": "[12/30 One-Day Special / 2026 Awards] COSNORI Easy Mood Changer 5 Uses / 1 Use (Single/Set)",
+    "[12/30 하루특가] 하이뮨 프로틴 액티브 8종(밤티라미수/바닐라봉봉/밀크쉐이크/딥초코 등) 250ml*18입": "[12/30 One-Day Special] HIMMUNE Protein Active 8 Flavors (Chestnut Tiramisu / Vanilla Bongbong / Milkshake / Deep Choco, etc.) 250ml x 18",
+    "[1등모공패드] 메디큐브 제로 모공 패드 2.0 70매 (단품/기획)": "[No. 1 Pore Pad] Medicube Zero Pore Pad 2.0 70 Sheets (Single/Set)",
+    "[1등크림] 에스트라 아토베리어365 크림 80ml 기획(+토너25ml+클렌징폼3g*3EA)": "[No. 1 Cream] AESTURA Atobarrier 365 Cream 80ml Set (+ Toner 25ml + Cleansing Foam 3g x 3)",
+    "[2026 어워즈] [올영단독] 로레알 프로페셔널 에르네뜨 퓨어 헤어 스프레이 무향 300ml/500ml (기획/단품)": "[2026 Awards] [Olive Young Exclusive] L'Oréal Professionnel Elnett Pure Hair Spray Unscented 300ml/500ml (Set/Single)",
+    "[NEW/OY단독기획] 투크 워터프루프 슬림 아이라이너 18 colors (단품/기획)": "[NEW / Olive Young Exclusive Set] Tooq Waterproof Slim Eyeliner 18 Colors (Single/Set)",
+    "[강민경 PICK] 푸드올로지 마시는 파이버 맥싱 5포/10포 (5/10일분)": "[Kang Min-kyung's Pick] Foodology Drinking Fiber Maxing 5 Sticks / 10 Sticks (5 / 10 Days)",
+    "[나이아신아마이드] 리덴스 톤앤스팟 코렉터 앰플 30ml 더블기획": "[Niacinamide] Ridens Tone & Spot Corrector Ampoule 30ml Double Set",
+    "[누적판매390만개/치크팟증정] 더샘 커버 퍼펙션 트리플 팟 컨실러 4colors": "[3.9 Million Sold / Free Cheek Pot] The Saem Cover Perfection Triple Pot Concealer 4 Colors",
+    "[대용량] 제로이드 수딩 크림 80ml + 50ml 기획": "[Large Size] ZEROID Soothing Cream 80ml + 50ml Set",
+    "[리뉴얼/원조패드]코스알엑스 원스텝 패드 100매 4종 중 택1": "[Renewal / Original Pad] COSRX One Step Pad 100 Sheets, Choose 1 of 4",
+    "[밀착진정] 듀이트리 AC 딥 진정 마스크 1매 (열감/흔적)": "[Close-Fit Soothing] Dewytree AC Deep Calming Mask 1 Sheet (Heat / Marks)",
+    "[베러PICK/2+1] 위시어 리얼크리스피 프로틴바 4종 택 1": "[Better Pick / 2+1] WISHER Real Crispy Protein Bar, Choose 1 of 4",
+    "[보습탄력] 아비브 부활초 크림 뉴트리션 튜브 75ml 더블 기획": "[Moisture & Elasticity] Abib Resurrection Plant Cream Nutrition Tube 75ml Double Set",
+    "[쉐딩스틱/음영컨투어] 아임미미 멀티스틱 쉐딩(미니하이라이터 기획/단품)": "[Shading Stick / Contour] I'M MEME Multi Stick Shading (Mini Highlighter Set/Single)",
+    "[역대 최대 용량]프롬리에 EGF 워터 화잘먹 선앰플 56ml+30ml 기획/단품": "[Largest Volume Ever] Fromrie EGF Water Makeup Grip Sun Ampoule 56ml+30ml Set/Single",
+    "[원조율무팩] 리터니티 율무 요철모공 팩 120g 기획세트": "[Original Job's Tears Pack] RETURNITY Job's Tears Texture Pore Pack 120g Set",
+    "[최초런칭]일리윤 멀티베리어 페이셜 리페어 크림 80ml": "[First Launch] Illiyoon Multi Barrier Facial Repair Cream 80ml",
+    "[쿨링진정/대용량] 아로마티카 수딩 알로에 베라 젤 500ml": "[Cooling Soothing / Large Size] Aromatica Soothing Aloe Vera Gel 500ml",
+    "[투명광채톤업] 라로슈포제 유비데아 안뗄리오스 톤업 라이트 크림 30ml": "[Clear Glow Tone-Up] La Roche-Posay Uvidea Anthelios Tone-Up Light Cream 30ml",
+    "라로슈포제 유비데아 안뗄리오스 톤업 클리어 30ml": "La Roche-Posay Uvidea Anthelios Tone-Up Clear 30ml",
+    "바이오더마 시카비오 포마드 100ml 더블 기획": "Bioderma Cicabio Pomade 100ml Double Set",
+    "씨스터앤 더블이펙트 워터프루프 아이펜슬 10 colors": "Sister Ann Double Effect Waterproof Eye Pencil 10 Colors"
   },
   "daiso": {
     "2080 닥터크리닉 치석 치약 120 g": "2080 Dr. Clinic Tartar Toothpaste, 120 g",
@@ -812,6 +847,12 @@
     "일소 모공매실 세범소프트너 60 g": "ILSO Pore Maesil Sebum Softener 60 g",
     "주머니 핫팩 대용량 15개입": "Pocket Hot Pack, Large Capacity, 15 Pack",
     "투명 커버 북 파우치": "Clear Cover Book Pouch",
-    "파티온 멜라제로 퍼스트스텝 기미 앰플 30 ml": "Fation Mela Zero First Step Blemish Ampoule 30 ml"
+    "파티온 멜라제로 퍼스트스텝 기미 앰플 30 ml": "Fation Mela Zero First Step Blemish Ampoule 30 ml",
+    "NEW 맘스크린 위생백 중형 125매입": "NEW Mom's Screen Hygiene Bags, Medium, 125 Pack",
+    "식기 건조대용 다용도 바구니": "Multi-Purpose Basket for Dish Drying Rack",
+    "에탄올 청소포 50매입": "Ethanol Cleaning Wipes, 50 Pack",
+    "여행용 미니 판 고데기": "Travel Mini Flat Iron",
+    "여행용 확장형 접이식 토트백": "Travel Expandable Foldable Tote Bag",
+    "존슨즈 베이비 오일 200 ml": "Johnson's Baby Oil 200 ml"
   }
 }
