@@ -3,8 +3,8 @@
   "source_url": "https://www.daisomall.co.kr/ds/rank/C105",
   "ranking_type": "일간",
   "tab": "일간",
-  "collected_at": "2026-12-29",
-  "updated_at": "2026-12-29T07:44:42+09:00",
+  "collected_at": "2026-12-30",
+  "updated_at": "2026-12-30T07:50:52+09:00",
   "note": "'일간' 탭·전체 카테고리 기준, 상위 90위까지 수집(페이지가 스크롤에 따라 추가 로드됨). rating/reviews/purchase/viewers는 페이지에 표시된 값(리뷰 '9,999+'는 페이지 표시 상한). badges는 상품 이미지의 엠블럼(2026 BEST, SNS 핫템, 2026 ROOKIE, 국민득템, 천원의 행복, 생활꿀템, UV 차단 등)과 급상승 표시. image는 다이소몰 공식 상품 이미지 CDN 주소(2026-12-22 확인)이며, 원본 상품 이미지는 각 권리자에게 있습니다.",
   "items": [
     {
@@ -14,8 +14,8 @@
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1075034",
       "rating": 4.9,
       "reviews": "9,999+",
-      "purchase": "구매 57만+",
-      "viewers": "890명 보는 중",
+      "purchase": "구매 58만+",
+      "viewers": "943명 보는 중",
       "badges": [
         "2026 BEST",
         "SNS 핫템",
@@ -31,19 +31,23 @@
     },
     {
       "rank": 2,
-      "name": "[특별 입고] 휴대용 제기 세트",
+      "name": "[신상 크림 1위] 후시덤 흔적 리페어 캡슐 크림 60 g",
       "price": 5000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1033839",
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1087776",
       "rating": 4.8,
-      "reviews": "484",
-      "purchase": "구매 5.5천+",
-      "viewers": "145명 보는 중",
-      "badges": [],
-      "rising": false,
-      "flags": [
-        "택배배송"
+      "reviews": "2,114",
+      "purchase": "구매 4.4만+",
+      "viewers": "886명 보는 중",
+      "badges": [
+        "2026 ROOKIE",
+        "급상승"
       ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20231201/5r4Se1DFdE79p3QfmD7m1033839_00_005r4Se1DFdE79p3QfmD7m.jpg"
+      "rising": true,
+      "flags": [
+        "택배배송",
+        "오늘배송"
+      ],
+      "image": "https://cdn.daisomall.co.kr/file/PD/20260923/aPUvUUBraIafQ8GfpNFb1087776_00_03aPUvUUBraIafQ8GfpNFb.jpg"
     },
     {
       "rank": 3,
@@ -52,8 +56,8 @@
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1030480",
       "rating": 4.9,
       "reviews": "9,999+",
-      "purchase": "구매 111만+",
-      "viewers": "129명 보는 중",
+      "purchase": "구매 112만+",
+      "viewers": "136명 보는 중",
       "badges": [
         "국민득템",
         "급상승"
@@ -72,9 +76,9 @@
       "price": 5000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1083991",
       "rating": 4.9,
-      "reviews": "3,734",
-      "purchase": "구매 8.9만+",
-      "viewers": "837명 보는 중",
+      "reviews": "3,793",
+      "purchase": "구매 9만+",
+      "viewers": "944명 보는 중",
       "badges": [
         "2026 ROOKIE",
         "급상승"
@@ -88,13 +92,33 @@
     },
     {
       "rank": 5,
+      "name": "네오셀 알카라인 건전지 LR6 AA 16개입",
+      "price": 3000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1039566",
+      "rating": 4.9,
+      "reviews": "9,999+",
+      "purchase": "구매 22만+",
+      "viewers": null,
+      "badges": [
+        "급상승"
+      ],
+      "rising": true,
+      "flags": [
+        "택배배송",
+        "매장픽업",
+        "오늘배송"
+      ],
+      "image": "https://cdn.daisomall.co.kr/file/PD/20260402/eXGo28jAmgjgRlqFToLm1039566_00_00eXGo28jAmgjgRlqFToLm.jpg"
+    },
+    {
+      "rank": 6,
       "name": "후시덤 베리어 리페어 SOS크림 40 ml",
       "price": 5000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1079291",
       "rating": 4.8,
-      "reviews": "5,116",
-      "purchase": "구매 6.9만+",
-      "viewers": "540명 보는 중",
+      "reviews": "5,156",
+      "purchase": "구매 7만+",
+      "viewers": "444명 보는 중",
       "badges": [
         "급상승"
       ],
@@ -107,75 +131,14 @@
       "image": "https://cdn.daisomall.co.kr/file/PD/20260831/9j6UVuNZAnWV5wd54UR51079291_00_029j6UVuNZAnWV5wd54UR5.jpg"
     },
     {
-      "rank": 6,
-      "name": "충전식 전동 그라인더",
-      "price": 5000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1076405",
-      "rating": 4.8,
-      "reviews": "537",
-      "purchase": "구매 1.3만+",
-      "viewers": "428명 보는 중",
-      "badges": [
-        "급상승"
-      ],
-      "rising": true,
-      "flags": [
-        "택배배송",
-        "오늘배송"
-      ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20260922/pL5TWySekVPOH2nHSMWw1076405_00_00pL5TWySekVPOH2nHSMWw.jpg"
-    },
-    {
       "rank": 7,
-      "name": "[신상 립케어 1위] 후시덤 큐어 립 마스크",
-      "price": 3000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1079336",
-      "rating": 4.9,
-      "reviews": "1,562",
-      "purchase": "구매 3.2만+",
-      "viewers": "435명 보는 중",
-      "badges": [
-        "2026 ROOKIE",
-        "급상승"
-      ],
-      "rising": true,
-      "flags": [
-        "택배배송",
-        "매장픽업",
-        "오늘배송"
-      ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20260831/0N7uCMLebZqdbEHEMlEz1079336_00_020N7uCMLebZqdbEHEMlEz.jpg"
-    },
-    {
-      "rank": 8,
-      "name": "[앰플 1위] [기미잡티리셋]본셉 비타씨 동결 건조 더블샷 앰플 키트",
-      "price": 5000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1061918",
-      "rating": 4.8,
-      "reviews": "9,999+",
-      "purchase": "구매 24만+",
-      "viewers": "185명 보는 중",
-      "badges": [
-        "2026 BEST",
-        "급상승"
-      ],
-      "rising": true,
-      "flags": [
-        "택배배송",
-        "매장픽업",
-        "오늘배송"
-      ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20260918/cOjIuD2gIKa2yxTTz9tz1061918_00_00cOjIuD2gIKa2yxTTz9tz.jpg"
-    },
-    {
-      "rank": 9,
       "name": "후시덤 베리어 리페어 수분크림 50 ml",
       "price": 5000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1079292",
       "rating": 4.8,
-      "reviews": "5,351",
+      "reviews": "5,396",
       "purchase": "구매 6.3만+",
-      "viewers": "304명 보는 중",
+      "viewers": "272명 보는 중",
       "badges": [
         "급상승"
       ],
@@ -188,16 +151,15 @@
       "image": "https://cdn.daisomall.co.kr/file/PD/20260831/iLZmbcvxvECupJ3cRKkq1079292_00_02iLZmbcvxvECupJ3cRKkq.jpg"
     },
     {
-      "rank": 10,
-      "name": "[신상 크림 1위] 후시덤 흔적 리페어 캡슐 크림 60 g",
+      "rank": 8,
+      "name": "충전식 전동 그라인더",
       "price": 5000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1087776",
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1076405",
       "rating": 4.8,
-      "reviews": "2,080",
-      "purchase": "구매 4.3만+",
-      "viewers": "967명 보는 중",
+      "reviews": "548",
+      "purchase": "구매 1.4만+",
+      "viewers": "457명 보는 중",
       "badges": [
-        "2026 ROOKIE",
         "급상승"
       ],
       "rising": true,
@@ -205,17 +167,17 @@
         "택배배송",
         "오늘배송"
       ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20260923/aPUvUUBraIafQ8GfpNFb1087776_00_03aPUvUUBraIafQ8GfpNFb.jpg"
+      "image": "https://cdn.daisomall.co.kr/file/PD/20260922/pL5TWySekVPOH2nHSMWw1076405_00_00pL5TWySekVPOH2nHSMWw.jpg"
     },
     {
-      "rank": 11,
+      "rank": 9,
       "name": "[토너 1위] [퀵 수분충전]VT PDRN 광채 토너 200 ml",
       "price": 5000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1067495",
       "rating": 4.8,
       "reviews": "9,999+",
       "purchase": "구매 28만+",
-      "viewers": "214명 보는 중",
+      "viewers": "227명 보는 중",
       "badges": [
         "2026 BEST",
         "SNS 핫템",
@@ -230,14 +192,14 @@
       "image": "https://cdn.daisomall.co.kr/file/PD/20260908/3J2IVmbWFVgnei1tyfv71067495_00_003J2IVmbWFVgnei1tyfv7.jpg"
     },
     {
-      "rank": 12,
+      "rank": 10,
       "name": "본셉 레티놀 2500 IU 링클샷 퍼펙터 15 ml",
       "price": 5000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1055168",
       "rating": 4.8,
       "reviews": "9,999+",
       "purchase": "구매 16만+",
-      "viewers": "160명 보는 중",
+      "viewers": "176명 보는 중",
       "badges": [
         "SNS 핫템",
         "급상승"
@@ -251,93 +213,14 @@
       "image": "https://cdn.daisomall.co.kr/file/PD/20251218/d8NqIeDpOKYbm6p44Fzf1055168_00_00d8NqIeDpOKYbm6p44Fzf.jpg"
     },
     {
-      "rank": 13,
-      "name": "네오셀 알카라인 건전지 LR6 AA 16개입",
-      "price": 3000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1039566",
-      "rating": 4.9,
-      "reviews": "9,999+",
-      "purchase": "구매 22만+",
-      "viewers": "61명 보는 중",
-      "badges": [
-        "급상승"
-      ],
-      "rising": true,
-      "flags": [
-        "택배배송",
-        "매장픽업",
-        "오늘배송"
-      ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20260402/eXGo28jAmgjgRlqFToLm1039566_00_00eXGo28jAmgjgRlqFToLm.jpg"
-    },
-    {
-      "rank": 14,
-      "name": "리빙 뽑아쓰는 키친타월 150매입",
-      "price": 1000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1026654",
-      "rating": 4.9,
-      "reviews": "9,999+",
-      "purchase": "구매 77만+",
-      "viewers": "69명 보는 중",
-      "badges": [
-        "천원의 행복",
-        "급상승"
-      ],
-      "rising": true,
-      "flags": [
-        "택배배송",
-        "오늘배송"
-      ],
-      "image": "https://cdn.daisomall.co.kr/file/CMS/20261119/1026654_00_00l9nW5m6wNfhBI3s4oZZQ.jpg"
-    },
-    {
-      "rank": 15,
-      "name": "[미스트 1위] 마데카21 테카 솔루션 수딩 미스트 토너 200 ml",
-      "price": 5000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1044553",
-      "rating": 4.9,
-      "reviews": "9,999+",
-      "purchase": "구매 18만+",
-      "viewers": "171명 보는 중",
-      "badges": [
-        "2026 BEST",
-        "급상승"
-      ],
-      "rising": true,
-      "flags": [
-        "택배배송",
-        "오늘배송"
-      ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20260402/YAGyPq2hshglHl0qRLSj1044553_00_00YAGyPq2hshglHl0qRLSj.jpg"
-    },
-    {
-      "rank": 16,
-      "name": "투명 커버 북 파우치",
-      "price": 3000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1055028",
-      "rating": 4.8,
-      "reviews": "1,463",
-      "purchase": "구매 1.9만+",
-      "viewers": "258명 보는 중",
-      "badges": [
-        "급상승"
-      ],
-      "rising": true,
-      "flags": [
-        "택배배송",
-        "오늘배송"
-      ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20250711/3VyTrGLLkvEtHC7QPNmT1055028_00_043VyTrGLLkvEtHC7QPNmT.jpg"
-    },
-    {
-      "rank": 17,
+      "rank": 11,
       "name": "에끌라 깨끗한 물티슈 캡형 150매입",
       "price": 1000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1017947",
       "rating": 4.8,
       "reviews": "9,999+",
       "purchase": "구매 98만+",
-      "viewers": "70명 보는 중",
+      "viewers": "54명 보는 중",
       "badges": [
         "천원의 행복",
         "급상승"
@@ -351,36 +234,14 @@
       "image": "https://cdn.daisomall.co.kr/file/PD/20260402/rAnA04z3M9Ls80WF9cyw1017947_00_00rAnA04z3M9Ls80WF9cyw.jpg"
     },
     {
-      "rank": 18,
-      "name": "[샴푸 1위] 모다모다 블루비오틴 스칼프샴푸 300 ml",
+      "rank": 12,
+      "name": "[앰플 1위] [기미잡티리셋]본셉 비타씨 동결 건조 더블샷 앰플 키트",
       "price": 5000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1070654",
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1061918",
       "rating": 4.8,
-      "reviews": "6,622",
-      "purchase": "구매 9.4만+",
-      "viewers": "481명 보는 중",
-      "badges": [
-        "2026 BEST",
-        "SNS 핫템",
-        "급상승"
-      ],
-      "rising": true,
-      "flags": [
-        "택배배송",
-        "매장픽업",
-        "오늘배송"
-      ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20260707/YEw9uAeIOl1jI7HTK1WE1070654_00_00YEw9uAeIOl1jI7HTK1WE.png"
-    },
-    {
-      "rank": 19,
-      "name": "[수분앰플 1위] 더랩 바이 블랑두 클리어 히알 물광 부스터 앰플 30 ml",
-      "price": 5000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1060644",
-      "rating": 4.8,
-      "reviews": "9,758",
-      "purchase": "구매 13만+",
-      "viewers": "178명 보는 중",
+      "reviews": "9,999+",
+      "purchase": "구매 24만+",
+      "viewers": "137명 보는 중",
       "badges": [
         "2026 BEST",
         "급상승"
@@ -391,17 +252,17 @@
         "매장픽업",
         "오늘배송"
       ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20251231/wfPC4Z9JWor0Iq7HY3ZD1060644_00_00wfPC4Z9JWor0Iq7HY3ZD.jpg"
+      "image": "https://cdn.daisomall.co.kr/file/PD/20260918/cOjIuD2gIKa2yxTTz9tz1061918_00_00cOjIuD2gIKa2yxTTz9tz.jpg"
     },
     {
-      "rank": 20,
-      "name": "[장벽크림 1위] 바이 리얼베리어 세라베이스 카밍 모이스처라이징 크림 50 ml",
+      "rank": 13,
+      "name": "[미스트 1위] 마데카21 테카 솔루션 수딩 미스트 토너 200 ml",
       "price": 5000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1061529",
-      "rating": 4.8,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1044553",
+      "rating": 4.9,
       "reviews": "9,999+",
-      "purchase": "구매 12만+",
-      "viewers": "161명 보는 중",
+      "purchase": "구매 18만+",
+      "viewers": "167명 보는 중",
       "badges": [
         "2026 BEST",
         "급상승"
@@ -409,54 +270,12 @@
       "rising": true,
       "flags": [
         "택배배송",
-        "매장픽업",
         "오늘배송"
       ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20251231/FxVMJqI3Yb0oYpaik6KC1061529_00_00FxVMJqI3Yb0oYpaik6KC.jpg"
+      "image": "https://cdn.daisomall.co.kr/file/PD/20260402/YAGyPq2hshglHl0qRLSj1044553_00_00YAGyPq2hshglHl0qRLSj.jpg"
     },
     {
-      "rank": 21,
-      "name": "폼타입 매직클리너 550ml",
-      "price": 3000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1025197",
-      "rating": 4.6,
-      "reviews": "9,999+",
-      "purchase": "구매 22만+",
-      "viewers": "141명 보는 중",
-      "badges": [
-        "급상승"
-      ],
-      "rising": true,
-      "flags": [
-        "택배배송",
-        "매장픽업",
-        "오늘배송"
-      ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20231205/FKEPvmVSl3Z0N7lZYiSZ1025197_00_00FKEPvmVSl3Z0N7lZYiSZ.jpg"
-    },
-    {
-      "rank": 22,
-      "name": "요석 석회 강력 제거제 500 ml",
-      "price": 3000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1045002",
-      "rating": 4.7,
-      "reviews": "9,999+",
-      "purchase": "구매 26만+",
-      "viewers": "150명 보는 중",
-      "badges": [
-        "SNS 핫템",
-        "급상승"
-      ],
-      "rising": true,
-      "flags": [
-        "택배배송",
-        "매장픽업",
-        "오늘배송"
-      ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20260126/L9ioX64Hr6TX9UZO0Jsm1045002_00_00L9ioX64Hr6TX9UZO0Jsm.jpg"
-    },
-    {
-      "rank": 23,
+      "rank": 14,
       "name": "네오셀 알카라인 건전지 LR03 AAA 16개입",
       "price": 3000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1039567",
@@ -476,33 +295,76 @@
       "image": "https://cdn.daisomall.co.kr/file/PD/20241203/tfUIZQ5I7pp2wO8bNMtF1039567_00_00tfUIZQ5I7pp2wO8bNMtF.jpg"
     },
     {
-      "rank": 24,
-      "name": "신년양 푹신한 막힘 거실화 250 mm",
-      "price": 5000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1084192",
-      "rating": null,
-      "reviews": null,
-      "purchase": null,
-      "viewers": "234명 보는 중",
-      "badges": [
-        "급상승"
-      ],
-      "rising": true,
-      "flags": [
-        "택배배송",
-        "오늘배송"
-      ],
-      "image": "https://cdn.daisomall.co.kr/file/PM/20261222/OS0YWwU55NFB2w1YspCR1084192_00_00OS0YWwU55NFB2w1YspCR.jpg"
-    },
-    {
-      "rank": 25,
-      "name": "삼진제약 베러핏 고단백 저당쉐이크 곡물맛",
+      "rank": 15,
+      "name": "리빙 뽑아쓰는 키친타월 150매입",
       "price": 1000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=031386196",
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1026654",
+      "rating": 4.9,
+      "reviews": "9,999+",
+      "purchase": "구매 77만+",
+      "viewers": "76명 보는 중",
+      "badges": [
+        "천원의 행복",
+        "급상승"
+      ],
+      "rising": true,
+      "flags": [
+        "택배배송",
+        "오늘배송"
+      ],
+      "image": "https://cdn.daisomall.co.kr/file/CMS/20261119/1026654_00_00l9nW5m6wNfhBI3s4oZZQ.jpg"
+    },
+    {
+      "rank": 16,
+      "name": "[장벽크림 1위] 바이 리얼베리어 세라베이스 카밍 모이스처라이징 크림 50 ml",
+      "price": 5000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1061529",
       "rating": 4.8,
-      "reviews": "2,196",
-      "purchase": "구매 8.4만+",
-      "viewers": "93명 보는 중",
+      "reviews": "9,999+",
+      "purchase": "구매 12만+",
+      "viewers": "178명 보는 중",
+      "badges": [
+        "2026 BEST",
+        "급상승"
+      ],
+      "rising": true,
+      "flags": [
+        "택배배송",
+        "매장픽업",
+        "오늘배송"
+      ],
+      "image": "https://cdn.daisomall.co.kr/file/PD/20251231/FxVMJqI3Yb0oYpaik6KC1061529_00_00FxVMJqI3Yb0oYpaik6KC.jpg"
+    },
+    {
+      "rank": 17,
+      "name": "[수분앰플 1위] 더랩 바이 블랑두 클리어 히알 물광 부스터 앰플 30 ml",
+      "price": 5000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1060644",
+      "rating": 4.8,
+      "reviews": "9,777",
+      "purchase": "구매 13만+",
+      "viewers": "180명 보는 중",
+      "badges": [
+        "2026 BEST",
+        "급상승"
+      ],
+      "rising": true,
+      "flags": [
+        "택배배송",
+        "매장픽업",
+        "오늘배송"
+      ],
+      "image": "https://cdn.daisomall.co.kr/file/PD/20251231/wfPC4Z9JWor0Iq7HY3ZD1060644_00_00wfPC4Z9JWor0Iq7HY3ZD.jpg"
+    },
+    {
+      "rank": 18,
+      "name": "여행용 미니 판 고데기",
+      "price": 5000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1075651",
+      "rating": 4.4,
+      "reviews": "393",
+      "purchase": null,
+      "viewers": "101명 보는 중",
       "badges": [
         "급상승"
       ],
@@ -511,17 +373,80 @@
         "택배배송",
         "오늘배송"
       ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20261022/TGLcJZUOgpWWMSsGxl23031386196_00_00TGLcJZUOgpWWMSsGxl23.jpg"
+      "image": "https://cdn.daisomall.co.kr/file/PD/20260723/AL4HJXLnfA8jHpK8zHvZ1075651_00_00AL4HJXLnfA8jHpK8zHvZ.jpg"
     },
     {
-      "rank": 26,
+      "rank": 19,
+      "name": "요석 석회 강력 제거제 500 ml",
+      "price": 3000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1045002",
+      "rating": 4.7,
+      "reviews": "9,999+",
+      "purchase": "구매 26만+",
+      "viewers": "160명 보는 중",
+      "badges": [
+        "SNS 핫템",
+        "급상승"
+      ],
+      "rising": true,
+      "flags": [
+        "택배배송",
+        "매장픽업",
+        "오늘배송"
+      ],
+      "image": "https://cdn.daisomall.co.kr/file/PD/20260126/L9ioX64Hr6TX9UZO0Jsm1045002_00_00L9ioX64Hr6TX9UZO0Jsm.jpg"
+    },
+    {
+      "rank": 20,
+      "name": "[샴푸 1위] 모다모다 블루비오틴 스칼프샴푸 300 ml",
+      "price": 5000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1070654",
+      "rating": 4.8,
+      "reviews": "6,651",
+      "purchase": "구매 9.5만+",
+      "viewers": "458명 보는 중",
+      "badges": [
+        "2026 BEST",
+        "SNS 핫템",
+        "급상승"
+      ],
+      "rising": true,
+      "flags": [
+        "택배배송",
+        "매장픽업",
+        "오늘배송"
+      ],
+      "image": "https://cdn.daisomall.co.kr/file/PD/20260707/YEw9uAeIOl1jI7HTK1WE1070654_00_00YEw9uAeIOl1jI7HTK1WE.png"
+    },
+    {
+      "rank": 21,
+      "name": "폼타입 매직클리너 550ml",
+      "price": 3000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1025197",
+      "rating": 4.6,
+      "reviews": "9,999+",
+      "purchase": "구매 22만+",
+      "viewers": "133명 보는 중",
+      "badges": [
+        "급상승"
+      ],
+      "rising": true,
+      "flags": [
+        "택배배송",
+        "매장픽업",
+        "오늘배송"
+      ],
+      "image": "https://cdn.daisomall.co.kr/file/PD/20231205/FKEPvmVSl3Z0N7lZYiSZ1025197_00_00FKEPvmVSl3Z0N7lZYiSZ.jpg"
+    },
+    {
+      "rank": 22,
       "name": "층층이 서랍장 중형",
       "price": 3000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1065176",
       "rating": 4.8,
-      "reviews": "2,436",
+      "reviews": "2,444",
       "purchase": "구매 7.9만+",
-      "viewers": "148명 보는 중",
+      "viewers": "168명 보는 중",
       "badges": [
         "급상승"
       ],
@@ -534,33 +459,14 @@
       "image": "https://cdn.daisomall.co.kr/file/PD/20251028/8rne7oEDEn27r606U7yr1065176_00_008rne7oEDEn27r606U7yr.jpg"
     },
     {
-      "rank": 27,
-      "name": "신년양 꼭 껴안은 양 걸이인형",
-      "price": 3000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1089611",
-      "rating": null,
-      "reviews": null,
-      "purchase": null,
-      "viewers": "531명 보는 중",
-      "badges": [
-        "급상승"
-      ],
-      "rising": true,
-      "flags": [
-        "택배배송",
-        "오늘배송"
-      ],
-      "image": "https://cdn.daisomall.co.kr/file/PM/20261223/ZlWdCbQKlGM8SDXQ3x1Y1089611_00_00ZlWdCbQKlGM8SDXQ3x1Y.jpg"
-    },
-    {
-      "rank": 28,
-      "name": "삼진제약 베러핏 고단백 저당쉐이크 초코맛",
+      "rank": 23,
+      "name": "삼진제약 베러핏 고단백 저당쉐이크 곡물맛",
       "price": 1000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=031386195",
-      "rating": 4.7,
-      "reviews": "2,072",
-      "purchase": "구매 9.8만+",
-      "viewers": "132명 보는 중",
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=031386196",
+      "rating": 4.8,
+      "reviews": "2,223",
+      "purchase": "구매 8.5만+",
+      "viewers": "181명 보는 중",
       "badges": [
         "급상승"
       ],
@@ -569,17 +475,17 @@
         "택배배송",
         "오늘배송"
       ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20261102/9eNl5ftaKN8h0Jw2mEhk031386195_00_009eNl5ftaKN8h0Jw2mEhk.jpg"
+      "image": "https://cdn.daisomall.co.kr/file/PD/20261022/TGLcJZUOgpWWMSsGxl23031386196_00_00TGLcJZUOgpWWMSsGxl23.jpg"
     },
     {
-      "rank": 29,
-      "name": "[신상 립스틱 1위] [프로테아]바이플라워 글로우 립스틱 by 네이처리퍼블릭",
+      "rank": 24,
+      "name": "[신상 미스트 1위] 후시덤 베리어 리페어 크림미스트 100 ml",
       "price": 5000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1083568",
-      "rating": 4.7,
-      "reviews": "1,370",
-      "purchase": "구매 1.5만+",
-      "viewers": "528명 보는 중",
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1079290",
+      "rating": 4.8,
+      "reviews": "2,311",
+      "purchase": "구매 2.3만+",
+      "viewers": "198명 보는 중",
       "badges": [
         "2026 ROOKIE",
         "급상승"
@@ -590,15 +496,15 @@
         "매장픽업",
         "오늘배송"
       ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20260831/tgZBblN8NUX3tD2mhKJJ1083568_00_00tgZBblN8NUX3tD2mhKJJ.jpg"
+      "image": "https://cdn.daisomall.co.kr/file/PD/20260831/Y3Llcth9GdVwYEXvZMrE1079290_00_02Y3Llcth9GdVwYEXvZMrE.jpg"
     },
     {
-      "rank": 30,
+      "rank": 25,
       "name": "엠보싱 물티슈 110매입",
       "price": 1000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1071907",
       "rating": 4.8,
-      "reviews": "7,245",
+      "reviews": "7,268",
       "purchase": "구매 28만+",
       "viewers": null,
       "badges": [
@@ -614,14 +520,14 @@
       "image": "https://cdn.daisomall.co.kr/file/PD/20251104/i5gLTdZc1xKV0g9RNpGj1071907_00_00i5gLTdZc1xKV0g9RNpGj.jpg"
     },
     {
-      "rank": 31,
-      "name": "리쥬제프 색소 침착 완화 프로겔 25 ml",
-      "price": 5000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1091877",
-      "rating": 5.0,
-      "reviews": "1",
-      "purchase": null,
-      "viewers": "197명 보는 중",
+      "rank": 26,
+      "name": "삼진제약 베러핏 고단백 저당쉐이크 초코맛",
+      "price": 1000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=031386195",
+      "rating": 4.7,
+      "reviews": "2,097",
+      "purchase": "구매 10만+",
+      "viewers": "237명 보는 중",
       "badges": [
         "급상승"
       ],
@@ -630,7 +536,104 @@
         "택배배송",
         "오늘배송"
       ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20261201/VUfpc5YSMsNI6LfIV92m1091877_00_01VUfpc5YSMsNI6LfIV92m.png"
+      "image": "https://cdn.daisomall.co.kr/file/PD/20261102/9eNl5ftaKN8h0Jw2mEhk031386195_00_009eNl5ftaKN8h0Jw2mEhk.jpg"
+    },
+    {
+      "rank": 27,
+      "name": "[특별 입고] 휴대용 제기 세트",
+      "price": 5000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1033839",
+      "rating": 4.8,
+      "reviews": "484",
+      "purchase": "구매 5.8천+",
+      "viewers": "109명 보는 중",
+      "badges": [
+        "급상승"
+      ],
+      "rising": true,
+      "flags": [
+        "택배배송"
+      ],
+      "image": "https://cdn.daisomall.co.kr/file/PD/20231201/5r4Se1DFdE79p3QfmD7m1033839_00_005r4Se1DFdE79p3QfmD7m.jpg"
+    },
+    {
+      "rank": 28,
+      "name": "더랩 바이 블랑두 클리어 히알 물광 크림 50 ml",
+      "price": 5000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1060645",
+      "rating": 4.8,
+      "reviews": "9,005",
+      "purchase": "구매 10만+",
+      "viewers": "133명 보는 중",
+      "badges": [
+        "급상승"
+      ],
+      "rising": true,
+      "flags": [
+        "택배배송",
+        "매장픽업",
+        "오늘배송"
+      ],
+      "image": "https://cdn.daisomall.co.kr/file/PD/20251231/aTi0jw3qlVzLpZ0I2EIX1060645_00_00aTi0jw3qlVzLpZ0I2EIX.jpg"
+    },
+    {
+      "rank": 29,
+      "name": "데일리 키친타월 200매 8롤",
+      "price": 5000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1030479",
+      "rating": 4.8,
+      "reviews": "7,420",
+      "purchase": "구매 3.9만+",
+      "viewers": null,
+      "badges": [
+        "국민득템",
+        "급상승"
+      ],
+      "rising": true,
+      "flags": [
+        "택배배송"
+      ],
+      "image": "https://cdn.daisomall.co.kr/file/PD/20261014/M32Ajxd4jvIk3vzQhOnW1030479_00_00M32Ajxd4jvIk3vzQhOnW.jpg"
+    },
+    {
+      "rank": 30,
+      "name": "홈스타 3X 폼타입 락스와세제 (후로랄향)",
+      "price": 3000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1043315",
+      "rating": 4.9,
+      "reviews": "8,726",
+      "purchase": "구매 13만+",
+      "viewers": "67명 보는 중",
+      "badges": [
+        "급상승"
+      ],
+      "rising": true,
+      "flags": [
+        "택배배송",
+        "매장픽업",
+        "오늘배송"
+      ],
+      "image": "https://cdn.daisomall.co.kr/file/PD/20260630/1uyMh8ajgD358nLUUSXI1043315_00_001uyMh8ajgD358nLUUSXI.png"
+    },
+    {
+      "rank": 31,
+      "name": "[신상 두피앰플 1위] 모다모다 볼륨리페어 마사지 앰플 50 ml",
+      "price": 5000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1087719",
+      "rating": 4.8,
+      "reviews": "1,637",
+      "purchase": "구매 2.3만+",
+      "viewers": "180명 보는 중",
+      "badges": [
+        "2026 ROOKIE",
+        "급상승"
+      ],
+      "rising": true,
+      "flags": [
+        "택배배송",
+        "오늘배송"
+      ],
+      "image": "https://cdn.daisomall.co.kr/file/PD/20260825/c0mPOoh8lwl3kIYW0UPU1087719_00_00c0mPOoh8lwl3kIYW0UPU.jpg"
     },
     {
       "rank": 32,
@@ -640,7 +643,7 @@
       "rating": 4.9,
       "reviews": "9,999+",
       "purchase": "구매 56만+",
-      "viewers": "51명 보는 중",
+      "viewers": "165명 보는 중",
       "badges": [
         "2026 BEST",
         "SNS 핫템",
@@ -656,54 +659,32 @@
     },
     {
       "rank": 33,
-      "name": "[신상 미스트 1위] 후시덤 베리어 리페어 크림미스트 100 ml",
+      "name": "신년양 푹신한 막힘 거실화 250 mm",
       "price": 5000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1079290",
-      "rating": 4.8,
-      "reviews": "2,287",
-      "purchase": "구매 2.3만+",
-      "viewers": "177명 보는 중",
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1084192",
+      "rating": 5.0,
+      "reviews": "3",
+      "purchase": null,
+      "viewers": "178명 보는 중",
       "badges": [
-        "2026 ROOKIE",
         "급상승"
       ],
       "rising": true,
       "flags": [
         "택배배송",
-        "매장픽업",
         "오늘배송"
       ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20260831/Y3Llcth9GdVwYEXvZMrE1079290_00_02Y3Llcth9GdVwYEXvZMrE.jpg"
+      "image": "https://cdn.daisomall.co.kr/file/PM/20261222/OS0YWwU55NFB2w1YspCR1084192_00_00OS0YWwU55NFB2w1YspCR.jpg"
     },
     {
       "rank": 34,
-      "name": "[신상 두피앰플 1위] 모다모다 볼륨리페어 마사지 앰플 50 ml",
-      "price": 5000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1087719",
-      "rating": 4.8,
-      "reviews": "1,620",
-      "purchase": "구매 2.2만+",
-      "viewers": "163명 보는 중",
-      "badges": [
-        "2026 ROOKIE",
-        "급상승"
-      ],
-      "rising": true,
-      "flags": [
-        "택배배송",
-        "오늘배송"
-      ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20260825/c0mPOoh8lwl3kIYW0UPU1087719_00_00c0mPOoh8lwl3kIYW0UPU.jpg"
-    },
-    {
-      "rank": 35,
       "name": "[열탕 소독] 슬라이드 실리콘 지퍼백 1.5 L",
       "price": 2000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1072430",
       "rating": 4.8,
-      "reviews": "681",
-      "purchase": "구매 1.5만+",
-      "viewers": "248명 보는 중",
+      "reviews": "701",
+      "purchase": "구매 1.6만+",
+      "viewers": "347명 보는 중",
       "badges": [
         "생활꿀템",
         "급상승"
@@ -717,13 +698,113 @@
       "image": "https://cdn.daisomall.co.kr/file/PD/20260804/WMU99Ol2fjsYxfmWE1PF1072430_00_01WMU99Ol2fjsYxfmWE1PF.jpg"
     },
     {
+      "rank": 35,
+      "name": "기름때 제거용 인덕션 티슈 60매입",
+      "price": 2000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1060626",
+      "rating": 4.8,
+      "reviews": "8,124",
+      "purchase": "구매 13만+",
+      "viewers": "81명 보는 중",
+      "badges": [
+        "국민득템",
+        "급상승"
+      ],
+      "rising": true,
+      "flags": [
+        "택배배송",
+        "매장픽업",
+        "오늘배송"
+      ],
+      "image": "https://cdn.daisomall.co.kr/file/PD/20250711/mfJmLvgXzqIfxlyzBrjp1060626_00_00mfJmLvgXzqIfxlyzBrjp.jpg"
+    },
+    {
       "rank": 36,
+      "name": "더랩바이블랑두 클리어히알결광 스킨핏프렙 40 ml",
+      "price": 5000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1073406",
+      "rating": 4.8,
+      "reviews": "5,466",
+      "purchase": "구매 7.1만+",
+      "viewers": "197명 보는 중",
+      "badges": [
+        "급상승"
+      ],
+      "rising": true,
+      "flags": [
+        "택배배송",
+        "매장픽업",
+        "오늘배송"
+      ],
+      "image": "https://cdn.daisomall.co.kr/file/PD/20251126/YE3oVrS9efGJcoOHvQP21073406_00_01YE3oVrS9efGJcoOHvQP2.jpg"
+    },
+    {
+      "rank": 37,
+      "name": "욕실 청소 스펀지 10개입",
+      "price": 2000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1042303",
+      "rating": 4.8,
+      "reviews": "9,999+",
+      "purchase": "구매 17만+",
+      "viewers": "74명 보는 중",
+      "badges": [
+        "급상승"
+      ],
+      "rising": true,
+      "flags": [
+        "택배배송",
+        "매장픽업",
+        "오늘배송"
+      ],
+      "image": "https://cdn.daisomall.co.kr/file/PD/20260402/VOjPQ42JdSiPqFl3LcBA1042303_00_00VOjPQ42JdSiPqFl3LcBA.jpg"
+    },
+    {
+      "rank": 38,
+      "name": "템포 롤 화장지(24 m)",
+      "price": 500,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1023371",
+      "rating": 4.9,
+      "reviews": "7,490",
+      "purchase": "구매 64만+",
+      "viewers": "77명 보는 중",
+      "badges": [
+        "급상승"
+      ],
+      "rising": true,
+      "flags": [
+        "택배배송",
+        "매장픽업",
+        "오늘배송"
+      ],
+      "image": "https://cdn.daisomall.co.kr/file/PD/20260402/MYQDIQsCodJRsPYN0hLM1023371_00_00MYQDIQsCodJRsPYN0hLM.jpg"
+    },
+    {
+      "rank": 39,
+      "name": "신년양 꼭 껴안은 양 걸이인형",
+      "price": 3000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1089611",
+      "rating": 5.0,
+      "reviews": "1",
+      "purchase": null,
+      "viewers": "351명 보는 중",
+      "badges": [
+        "급상승"
+      ],
+      "rising": true,
+      "flags": [
+        "택배배송",
+        "오늘배송"
+      ],
+      "image": "https://cdn.daisomall.co.kr/file/PM/20261223/ZlWdCbQKlGM8SDXQ3x1Y1089611_00_00ZlWdCbQKlGM8SDXQ3x1Y.jpg"
+    },
+    {
+      "rank": 40,
       "name": "사선형 롤클리너 리필 16 cm 5개입",
       "price": 5000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1036956",
       "rating": 4.9,
-      "reviews": "6,337",
-      "purchase": "구매 6.1만+",
+      "reviews": "6,355",
+      "purchase": "구매 6.2만+",
       "viewers": null,
       "badges": [
         "국민득템",
@@ -738,112 +819,14 @@
       "image": "https://cdn.daisomall.co.kr/file/PD/20240621/20QQh6iYEP1izV1wKm9C1036956_00_0020QQh6iYEP1izV1wKm9C.jpg"
     },
     {
-      "rank": 37,
-      "name": "리쥬제프 색소 침착 완화 프로 크림 50 g",
-      "price": 5000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1091881",
-      "rating": 4.8,
-      "reviews": "4",
-      "purchase": null,
-      "viewers": "226명 보는 중",
-      "badges": [
-        "급상승"
-      ],
-      "rising": true,
-      "flags": [
-        "택배배송",
-        "오늘배송"
-      ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20261221/MqdH3nZi7HBfEpdlC2MM1091881_00_01MqdH3nZi7HBfEpdlC2MM.png"
-    },
-    {
-      "rank": 38,
-      "name": "기름때 제거용 인덕션 티슈 60매입",
-      "price": 2000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1060626",
-      "rating": 4.8,
-      "reviews": "8,101",
-      "purchase": "구매 13만+",
-      "viewers": "83명 보는 중",
-      "badges": [
-        "국민득템",
-        "급상승"
-      ],
-      "rising": true,
-      "flags": [
-        "택배배송",
-        "매장픽업",
-        "오늘배송"
-      ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20250711/mfJmLvgXzqIfxlyzBrjp1060626_00_00mfJmLvgXzqIfxlyzBrjp.jpg"
-    },
-    {
-      "rank": 39,
-      "name": "데일리 키친타월 200매 8롤",
-      "price": 5000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1030479",
-      "rating": 4.8,
-      "reviews": "7,392",
-      "purchase": "구매 3.8만+",
-      "viewers": null,
-      "badges": [
-        "국민득템",
-        "급상승"
-      ],
-      "rising": true,
-      "flags": [
-        "택배배송"
-      ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20261014/M32Ajxd4jvIk3vzQhOnW1030479_00_00M32Ajxd4jvIk3vzQhOnW.jpg"
-    },
-    {
-      "rank": 40,
-      "name": "홈스타 3X 폼타입 락스와세제 (후로랄향)",
-      "price": 3000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1043315",
-      "rating": 4.9,
-      "reviews": "8,708",
-      "purchase": "구매 13만+",
-      "viewers": "63명 보는 중",
-      "badges": [
-        "급상승"
-      ],
-      "rising": true,
-      "flags": [
-        "택배배송",
-        "매장픽업",
-        "오늘배송"
-      ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20260630/1uyMh8ajgD358nLUUSXI1043315_00_001uyMh8ajgD358nLUUSXI.png"
-    },
-    {
       "rank": 41,
-      "name": "리쥬제프 장벽 집중 케어 프로 크림 50 g",
-      "price": 5000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1091880",
-      "rating": 4.7,
-      "reviews": "3",
-      "purchase": null,
-      "viewers": "194명 보는 중",
-      "badges": [
-        "급상승"
-      ],
-      "rising": true,
-      "flags": [
-        "택배배송",
-        "오늘배송"
-      ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20261221/ffbXh9n0biQb1rfgtCUs1091880_00_01ffbXh9n0biQb1rfgtCUs.png"
-    },
-    {
-      "rank": 42,
       "name": "충전식 핸디 무선 청소기 일자형",
       "price": 5000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1075674",
-      "rating": 4.4,
-      "reviews": "206",
+      "rating": 4.5,
+      "reviews": "215",
       "purchase": null,
-      "viewers": "135명 보는 중",
+      "viewers": "322명 보는 중",
       "badges": [
         "급상승"
       ],
@@ -855,15 +838,54 @@
       "image": "https://cdn.daisomall.co.kr/file/PM/20261130/pZsAoDDWubiESrFgbZFM1075674_00_00pZsAoDDWubiESrFgbZFM.jpg"
     },
     {
-      "rank": 43,
-      "name": "더랩 바이 블랑두 클리어 히알 물광 크림 50 ml",
+      "rank": 42,
+      "name": "주머니 핫팩 대용량 15개입",
       "price": 5000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1060645",
-      "rating": 4.8,
-      "reviews": "8,979",
-      "purchase": "구매 10만+",
-      "viewers": "121명 보는 중",
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1025137",
+      "rating": 4.7,
+      "reviews": "927",
+      "purchase": "구매 1.1만+",
+      "viewers": "95명 보는 중",
       "badges": [
+        "급상승"
+      ],
+      "rising": true,
+      "flags": [
+        "택배배송"
+      ],
+      "image": "https://cdn.daisomall.co.kr/file/PD/20251024/xom0s0DKcsfXxV97s7fV1025137_00_00xom0s0DKcsfXxV97s7fV.jpg"
+    },
+    {
+      "rank": 43,
+      "name": "니트릴 장갑 120매 M 블랙",
+      "price": 5000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1073293",
+      "rating": 4.9,
+      "reviews": "1,026",
+      "purchase": "구매 1.9만+",
+      "viewers": null,
+      "badges": [
+        "국민득템",
+        "급상승"
+      ],
+      "rising": true,
+      "flags": [
+        "택배배송",
+        "오늘배송"
+      ],
+      "image": "https://cdn.daisomall.co.kr/file/PD/20260206/HAMmegSHGZ4DI3i2VCCY1073293_00_00HAMmegSHGZ4DI3i2VCCY.jpg"
+    },
+    {
+      "rank": 44,
+      "name": "팩미인 하이드로겔 브이 마스크팩",
+      "price": 1000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1018161",
+      "rating": 4.7,
+      "reviews": "6,833",
+      "purchase": "구매 20만+",
+      "viewers": "91명 보는 중",
+      "badges": [
+        "SNS 핫템",
         "급상승"
       ],
       "rising": true,
@@ -872,16 +894,16 @@
         "매장픽업",
         "오늘배송"
       ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20251231/aTi0jw3qlVzLpZ0I2EIX1060645_00_00aTi0jw3qlVzLpZ0I2EIX.jpg"
+      "image": "https://cdn.daisomall.co.kr/file/PD/20260402/jWlvni2GKY49vZYa3f3w1018161_00_00jWlvni2GKY49vZYa3f3w.jpg"
     },
     {
-      "rank": 44,
-      "name": "템포 롤 화장지(24 m)",
-      "price": 500,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1023371",
+      "rank": 45,
+      "name": "뽑아쓰는 키친타월 150매입",
+      "price": 1000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1060065",
       "rating": 4.9,
-      "reviews": "7,467",
-      "purchase": "구매 64만+",
+      "reviews": "6,633",
+      "purchase": "구매 19만+",
       "viewers": null,
       "badges": [
         "급상승"
@@ -892,36 +914,17 @@
         "매장픽업",
         "오늘배송"
       ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20260402/MYQDIQsCodJRsPYN0hLM1023371_00_00MYQDIQsCodJRsPYN0hLM.jpg"
-    },
-    {
-      "rank": 45,
-      "name": "더랩바이블랑두 클리어히알속광 부스팅로션 100 ml",
-      "price": 5000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1087761",
-      "rating": 4.8,
-      "reviews": "785",
-      "purchase": "구매 1.5만+",
-      "viewers": "193명 보는 중",
-      "badges": [
-        "급상승"
-      ],
-      "rising": true,
-      "flags": [
-        "택배배송",
-        "오늘배송"
-      ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20261016/1264gNl7Pw4kIhR7esf21087761_00_011264gNl7Pw4kIhR7esf2.jpg"
+      "image": "https://cdn.daisomall.co.kr/file/CMS/20261119/1060065_00_00HnplTFt2uoqBhtHvPt7r.jpg"
     },
     {
       "rank": 46,
-      "name": "신년양 부적 발매트 70 X 45 cm",
+      "name": "온열 뷰러 눈썹 고데기",
       "price": 5000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1088351",
-      "rating": 5.0,
-      "reviews": "4",
-      "purchase": null,
-      "viewers": "326명 보는 중",
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1072571",
+      "rating": 4.8,
+      "reviews": "4,779",
+      "purchase": "구매 4.8만+",
+      "viewers": "132명 보는 중",
       "badges": [
         "급상승"
       ],
@@ -929,17 +932,58 @@
       "flags": [
         "택배배송"
       ],
-      "image": "https://cdn.daisomall.co.kr/file/CMS/20261224/1088351_00_003Ltpbu74uviWiNJcwKug.jpg"
+      "image": "https://cdn.daisomall.co.kr/file/PD/20260731/3xmRdSWFjxZ705TPv6FL1072571_00_003xmRdSWFjxZ705TPv6FL.jpg"
     },
     {
       "rank": 47,
+      "name": "[신상 리프팅마스크 1위] 본셉 레티놀 더블 브이핏 겔마스크 1매 22 g",
+      "price": 2000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1072418",
+      "rating": 4.8,
+      "reviews": "2,958",
+      "purchase": "구매 10만+",
+      "viewers": "76명 보는 중",
+      "badges": [
+        "2026 ROOKIE",
+        "급상승"
+      ],
+      "rising": true,
+      "flags": [
+        "택배배송",
+        "매장픽업",
+        "오늘배송"
+      ],
+      "image": "https://cdn.daisomall.co.kr/file/PD/20251223/7vjXali5USMdt3tkeAsb1072418_00_007vjXali5USMdt3tkeAsb.jpg"
+    },
+    {
+      "rank": 48,
+      "name": "니트릴 장갑 120매 L 블랙",
+      "price": 5000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1073296",
+      "rating": 4.9,
+      "reviews": "882",
+      "purchase": "구매 1.5만+",
+      "viewers": null,
+      "badges": [
+        "국민득템",
+        "급상승"
+      ],
+      "rising": true,
+      "flags": [
+        "택배배송",
+        "오늘배송"
+      ],
+      "image": "https://cdn.daisomall.co.kr/file/PD/20260206/MHiuOyW4paphgCYs0wvE1073296_00_00MHiuOyW4paphgCYs0wvE.jpg"
+    },
+    {
+      "rank": 49,
       "name": "3M 스카치 스탬프형 풀테이프 7 mm X 6 m",
       "price": 3000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1082582",
       "rating": 4.7,
-      "reviews": "1,080",
+      "reviews": "1,093",
       "purchase": "구매 2.4만+",
-      "viewers": "154명 보는 중",
+      "viewers": "159명 보는 중",
       "badges": [
         "급상승"
       ],
@@ -952,51 +996,16 @@
       "image": "https://cdn.daisomall.co.kr/file/PD/20260825/zn3d3cRz22Ri8xonR0Pu1082582_00_00zn3d3cRz22Ri8xonR0Pu.jpg"
     },
     {
-      "rank": 48,
-      "name": "주머니 핫팩 대용량 15개입",
-      "price": 5000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1025137",
-      "rating": 4.7,
-      "reviews": "910",
-      "purchase": "구매 1만+",
-      "viewers": "68명 보는 중",
-      "badges": [
-        "급상승"
-      ],
-      "rising": true,
-      "flags": [
-        "택배배송"
-      ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20251024/xom0s0DKcsfXxV97s7fV1025137_00_00xom0s0DKcsfXxV97s7fV.jpg"
-    },
-    {
-      "rank": 49,
-      "name": "신년양 패브릭 북커버 신국판",
-      "price": 2000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1088344",
-      "rating": 5.0,
-      "reviews": "2",
-      "purchase": null,
-      "viewers": "726명 보는 중",
-      "badges": [
-        "급상승"
-      ],
-      "rising": true,
-      "flags": [
-        "택배배송"
-      ],
-      "image": "https://cdn.daisomall.co.kr/file/CMS/20261222/1088344_00_006KSzo6PISQJCK2zKgO85.jpg"
-    },
-    {
       "rank": 50,
-      "name": "욕실 청소 스펀지 10개입",
-      "price": 2000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1042303",
+      "name": "[크림 1위] [영양광채]VT PDRN 광채 크림 50 ml",
+      "price": 5000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1067498",
       "rating": 4.8,
-      "reviews": "9,999+",
-      "purchase": "구매 17만+",
-      "viewers": "95명 보는 중",
+      "reviews": "7,277",
+      "purchase": "구매 11만+",
+      "viewers": "69명 보는 중",
       "badges": [
+        "2026 BEST",
         "급상승"
       ],
       "rising": true,
@@ -1005,7 +1014,7 @@
         "매장픽업",
         "오늘배송"
       ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20260402/VOjPQ42JdSiPqFl3LcBA1042303_00_00VOjPQ42JdSiPqFl3LcBA.jpg"
+      "image": "https://cdn.daisomall.co.kr/file/PD/20251226/wj1JQs4g8q0tBuz4c7jF1067498_00_01wj1JQs4g8q0tBuz4c7jF.jpg"
     },
     {
       "rank": 51,
@@ -1013,9 +1022,9 @@
       "price": 3000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1079335",
       "rating": 4.8,
-      "reviews": "1,598",
-      "purchase": "구매 1.7만+",
-      "viewers": "289명 보는 중",
+      "reviews": "1,617",
+      "purchase": "구매 1.8만+",
+      "viewers": "239명 보는 중",
       "badges": [
         "급상승"
       ],
@@ -1033,9 +1042,9 @@
       "price": 1000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1066897",
       "rating": 4.8,
-      "reviews": "9,256",
+      "reviews": "9,265",
       "purchase": "구매 25만+",
-      "viewers": "79명 보는 중",
+      "viewers": "178명 보는 중",
       "badges": [
         "급상승"
       ],
@@ -1049,13 +1058,13 @@
     },
     {
       "rank": 53,
-      "name": "신년양 개운법 스티커 4매입",
-      "price": 1000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1087892",
-      "rating": 4.9,
-      "reviews": "46",
-      "purchase": null,
-      "viewers": "668명 보는 중",
+      "name": "더랩바이블랑두 클리어히알속광 부스팅로션 100 ml",
+      "price": 5000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1087761",
+      "rating": 4.8,
+      "reviews": "795",
+      "purchase": "구매 1.5만+",
+      "viewers": "235명 보는 중",
       "badges": [
         "급상승"
       ],
@@ -1064,18 +1073,19 @@
         "택배배송",
         "오늘배송"
       ],
-      "image": "https://cdn.daisomall.co.kr/file/PM/20261222/Kr83yYbethO05SygYLAl1087892_00_00Kr83yYbethO05SygYLAl.jpg"
+      "image": "https://cdn.daisomall.co.kr/file/PD/20261016/1264gNl7Pw4kIhR7esf21087761_00_011264gNl7Pw4kIhR7esf2.jpg"
     },
     {
       "rank": 54,
-      "name": "옥수수 망사 수세미",
-      "price": 1000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1041176",
-      "rating": 4.8,
-      "reviews": "9,999+",
-      "purchase": "구매 33만+",
-      "viewers": "65명 보는 중",
+      "name": "NEW 맘스크린 위생백 중형 400매입",
+      "price": 3000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1073113",
+      "rating": 4.9,
+      "reviews": "2,167",
+      "purchase": "구매 2.8만+",
+      "viewers": null,
       "badges": [
+        "국민득템",
         "급상승"
       ],
       "rising": true,
@@ -1083,210 +1093,17 @@
         "택배배송",
         "오늘배송"
       ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20240201/3OvbTGL9e0a4C8h8Ugfo1041176_00_003OvbTGL9e0a4C8h8Ugfo.jpg"
+      "image": "https://cdn.daisomall.co.kr/file/PD/20260324/ogYcFpIKWkJwbg7EkPlU1073113_00_00ogYcFpIKWkJwbg7EkPlU.jpg"
     },
     {
       "rank": 55,
-      "name": "온열 뷰러 눈썹 고데기",
-      "price": 5000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1072571",
-      "rating": 4.8,
-      "reviews": "4,753",
-      "purchase": "구매 4.8만+",
-      "viewers": "85명 보는 중",
-      "badges": [
-        "급상승"
-      ],
-      "rising": true,
-      "flags": [
-        "택배배송"
-      ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20260731/3xmRdSWFjxZ705TPv6FL1072571_00_003xmRdSWFjxZ705TPv6FL.jpg"
-    },
-    {
-      "rank": 56,
-      "name": "더랩바이블랑두 클리어히알결광 스킨핏프렙 40 ml",
-      "price": 5000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1073406",
-      "rating": 4.8,
-      "reviews": "5,457",
-      "purchase": "구매 7.1만+",
-      "viewers": "151명 보는 중",
-      "badges": [
-        "급상승"
-      ],
-      "rising": true,
-      "flags": [
-        "택배배송",
-        "매장픽업",
-        "오늘배송"
-      ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20251126/YE3oVrS9efGJcoOHvQP21073406_00_01YE3oVrS9efGJcoOHvQP2.jpg"
-    },
-    {
-      "rank": 57,
-      "name": "신년양 마스킹지 스티커 4매입",
-      "price": 1000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1087890",
-      "rating": 5.0,
-      "reviews": "41",
-      "purchase": null,
-      "viewers": "496명 보는 중",
-      "badges": [
-        "급상승"
-      ],
-      "rising": true,
-      "flags": [
-        "택배배송",
-        "오늘배송"
-      ],
-      "image": "https://cdn.daisomall.co.kr/file/PM/20261222/qIIQ1tketEjkTdyo0DTX1087890_00_00qIIQ1tketEjkTdyo0DTX.jpg"
-    },
-    {
-      "rank": 58,
-      "name": "[크림 1위] [영양광채]VT PDRN 광채 크림 50 ml",
-      "price": 5000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1067498",
-      "rating": 4.8,
-      "reviews": "7,263",
-      "purchase": "구매 11만+",
-      "viewers": "74명 보는 중",
-      "badges": [
-        "2026 BEST",
-        "급상승"
-      ],
-      "rising": true,
-      "flags": [
-        "택배배송",
-        "매장픽업",
-        "오늘배송"
-      ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20251226/wj1JQs4g8q0tBuz4c7jF1067498_00_01wj1JQs4g8q0tBuz4c7jF.jpg"
-    },
-    {
-      "rank": 59,
-      "name": "똑딱이 망토 누빔 담요 175 X 56 cm 블랙",
-      "price": 5000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1080058",
-      "rating": 4.5,
-      "reviews": "192",
-      "purchase": null,
-      "viewers": "364명 보는 중",
-      "badges": [
-        "급상승"
-      ],
-      "rising": true,
-      "flags": [
-        "택배배송"
-      ],
-      "image": "https://cdn.daisomall.co.kr/file/PM/20261020/n03MZA0oggt7iYzfeoZl1080058_00_00n03MZA0oggt7iYzfeoZl.jpg"
-    },
-    {
-      "rank": 60,
-      "name": "신년양 모니터 걸이인형 회색 양",
-      "price": 2000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1089610",
-      "rating": 5.0,
-      "reviews": "3",
-      "purchase": null,
-      "viewers": "303명 보는 중",
-      "badges": [
-        "급상승"
-      ],
-      "rising": true,
-      "flags": [
-        "택배배송",
-        "오늘배송"
-      ],
-      "image": "https://cdn.daisomall.co.kr/file/CMS/20261223/ASDASDb36CkVRbciaijes8C33B.jpg"
-    },
-    {
-      "rank": 61,
-      "name": "[와이드형] 스테인리스 물 빠짐 수세미 거치대 30 X 10 X 11 cm",
-      "price": 5000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1072155",
-      "rating": 4.8,
-      "reviews": "800",
-      "purchase": "구매 8.5천+",
-      "viewers": "265명 보는 중",
-      "badges": [
-        "SNS 핫템",
-        "급상승"
-      ],
-      "rising": true,
-      "flags": [
-        "택배배송",
-        "매장픽업",
-        "오늘배송"
-      ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20260629/UHuWs5UezUoppqIBQoqG1072155_00_00UHuWs5UezUoppqIBQoqG.jpg"
-    },
-    {
-      "rank": 62,
-      "name": "신년양 메모리폼 방석 40 cm",
-      "price": 5000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1084190",
-      "rating": 5.0,
-      "reviews": "3",
-      "purchase": null,
-      "viewers": "169명 보는 중",
-      "badges": [
-        "급상승"
-      ],
-      "rising": true,
-      "flags": [
-        "택배배송"
-      ],
-      "image": "https://cdn.daisomall.co.kr/file/CMS/20261223/1084190_00_00kYdRLlg4OIH21g4Ie2D4.jpg"
-    },
-    {
-      "rank": 63,
-      "name": "대웅제약 rTG 오메가3 30캡슐 30일분",
-      "price": 5000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=600000145",
-      "rating": 4.8,
-      "reviews": "7,984",
-      "purchase": "구매 6만+",
-      "viewers": null,
-      "badges": [
-        "급상승"
-      ],
-      "rising": true,
-      "flags": [
-        "택배배송",
-        "매장픽업",
-        "오늘배송"
-      ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20250408/OHEcumxqCcJ047eosRhh600000145_00_00OHEcumxqCcJ047eosRhh.png"
-    },
-    {
-      "rank": 64,
-      "name": "마데카21 테카 솔루션 수딩 크림 50 ml",
-      "price": 5000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1044554",
-      "rating": 4.8,
-      "reviews": "9,999+",
-      "purchase": "구매 9.1만+",
-      "viewers": "54명 보는 중",
-      "badges": [
-        "급상승"
-      ],
-      "rising": true,
-      "flags": [
-        "택배배송",
-        "오늘배송"
-      ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20260402/zs4IuvvzXTUWWtsmvRi61044554_00_00zs4IuvvzXTUWWtsmvRi6.jpg"
-    },
-    {
-      "rank": 65,
       "name": "직사각 바구니 4호 24 X 32 X 12 cm",
       "price": 3000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1067843",
       "rating": 4.8,
-      "reviews": "933",
+      "reviews": "937",
       "purchase": "구매 4.5만+",
-      "viewers": "110명 보는 중",
+      "viewers": "99명 보는 중",
       "badges": [
         "국민득템",
         "급상승"
@@ -1299,16 +1116,112 @@
       "image": "https://cdn.daisomall.co.kr/file/PD/20251204/AZoHl2hz6BLDwC5MU6xb1067843_00_00AZoHl2hz6BLDwC5MU6xb.jpg"
     },
     {
-      "rank": 66,
-      "name": "[신상 리프팅마스크 1위] 본셉 레티놀 더블 브이핏 겔마스크 1매 22 g",
-      "price": 2000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1072418",
+      "rank": 56,
+      "name": "옥수수 망사 수세미",
+      "price": 1000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1041176",
       "rating": 4.8,
-      "reviews": "2,954",
-      "purchase": "구매 10만+",
-      "viewers": "95명 보는 중",
+      "reviews": "9,999+",
+      "purchase": "구매 33만+",
+      "viewers": "68명 보는 중",
+      "badges": [
+        "급상승"
+      ],
+      "rising": true,
+      "flags": [
+        "택배배송",
+        "오늘배송"
+      ],
+      "image": "https://cdn.daisomall.co.kr/file/PD/20240201/3OvbTGL9e0a4C8h8Ugfo1041176_00_003OvbTGL9e0a4C8h8Ugfo.jpg"
+    },
+    {
+      "rank": 57,
+      "name": "[신상 트리트먼트팩 1위] 정직한실험실 엑스퍼트 너리싱 헤어마스크 250 ml",
+      "price": 5000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1076110",
+      "rating": 4.8,
+      "reviews": "4,847",
+      "purchase": "구매 5.4만+",
+      "viewers": "74명 보는 중",
       "badges": [
         "2026 ROOKIE",
+        "급상승"
+      ],
+      "rising": true,
+      "flags": [
+        "택배배송",
+        "오늘배송"
+      ],
+      "image": "https://cdn.daisomall.co.kr/file/PD/20260421/HehzRtIoWpVaEyJr66gn1076110_00_00HehzRtIoWpVaEyJr66gn.jpg"
+    },
+    {
+      "rank": 58,
+      "name": "투명 커버 북 파우치",
+      "price": 3000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1055028",
+      "rating": 4.8,
+      "reviews": "1,472",
+      "purchase": "구매 1.9만+",
+      "viewers": "279명 보는 중",
+      "badges": [
+        "급상승"
+      ],
+      "rising": true,
+      "flags": [
+        "택배배송",
+        "오늘배송"
+      ],
+      "image": "https://cdn.daisomall.co.kr/file/PD/20250711/3VyTrGLLkvEtHC7QPNmT1055028_00_043VyTrGLLkvEtHC7QPNmT.jpg"
+    },
+    {
+      "rank": 59,
+      "name": "마데카21 테카 솔루션 수딩 크림 50 ml",
+      "price": 5000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1044554",
+      "rating": 4.8,
+      "reviews": "9,999+",
+      "purchase": "구매 9.1만+",
+      "viewers": null,
+      "badges": [
+        "급상승"
+      ],
+      "rising": true,
+      "flags": [
+        "택배배송",
+        "오늘배송"
+      ],
+      "image": "https://cdn.daisomall.co.kr/file/PD/20260402/zs4IuvvzXTUWWtsmvRi61044554_00_00zs4IuvvzXTUWWtsmvRi6.jpg"
+    },
+    {
+      "rank": 60,
+      "name": "니트릴 장갑 120매 M 화이트",
+      "price": 5000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1073292",
+      "rating": 4.9,
+      "reviews": "1,211",
+      "purchase": "구매 2.4만+",
+      "viewers": null,
+      "badges": [
+        "국민득템",
+        "급상승"
+      ],
+      "rising": true,
+      "flags": [
+        "택배배송",
+        "오늘배송"
+      ],
+      "image": "https://cdn.daisomall.co.kr/file/PD/20260206/s6youRPDnS9apy136ytt1073292_00_00s6youRPDnS9apy136ytt.jpg"
+    },
+    {
+      "rank": 61,
+      "name": "홈스타맥스 싱크대 배수관 클리너",
+      "price": 5000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1032042",
+      "rating": 4.8,
+      "reviews": "2,623",
+      "purchase": "구매 3.1만+",
+      "viewers": "60명 보는 중",
+      "badges": [
         "급상승"
       ],
       "rising": true,
@@ -1317,17 +1230,237 @@
         "매장픽업",
         "오늘배송"
       ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20251223/7vjXali5USMdt3tkeAsb1072418_00_007vjXali5USMdt3tkeAsb.jpg"
+      "image": "https://cdn.daisomall.co.kr/file/PD/20260810/uPuyrRC1mEVjPpiiBY1m1032042_00_00uPuyrRC1mEVjPpiiBY1m.jpg"
+    },
+    {
+      "rank": 62,
+      "name": "[열탕 소독] 슬라이드 실리콘 지퍼백 1 L",
+      "price": 2000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1072429",
+      "rating": 4.8,
+      "reviews": "547",
+      "purchase": "구매 1.1만+",
+      "viewers": "173명 보는 중",
+      "badges": [
+        "생활꿀템",
+        "급상승"
+      ],
+      "rising": true,
+      "flags": [
+        "택배배송",
+        "매장픽업",
+        "오늘배송"
+      ],
+      "image": "https://cdn.daisomall.co.kr/file/PD/20260804/VgGOiylC8xg7EGvcmaXJ1072429_00_01VgGOiylC8xg7EGvcmaXJ.jpg"
+    },
+    {
+      "rank": 63,
+      "name": "식기 건조대용 다용도 바구니",
+      "price": 3000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1071592",
+      "rating": 4.8,
+      "reviews": "237",
+      "purchase": null,
+      "viewers": "115명 보는 중",
+      "badges": [
+        "급상승"
+      ],
+      "rising": true,
+      "flags": [
+        "택배배송",
+        "매장픽업",
+        "오늘배송"
+      ],
+      "image": "https://cdn.daisomall.co.kr/file/PD/20260716/S84GwDr0z4nJ5Yxuox1y1071592_00_00S84GwDr0z4nJ5Yxuox1y.jpg"
+    },
+    {
+      "rank": 64,
+      "name": "똑딱이 망토 누빔 담요 175 X 56 cm 블랙",
+      "price": 5000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1080058",
+      "rating": 4.5,
+      "reviews": "197",
+      "purchase": null,
+      "viewers": "305명 보는 중",
+      "badges": [
+        "급상승"
+      ],
+      "rising": true,
+      "flags": [
+        "택배배송"
+      ],
+      "image": "https://cdn.daisomall.co.kr/file/PM/20261020/n03MZA0oggt7iYzfeoZl1080058_00_00n03MZA0oggt7iYzfeoZl.jpg"
+    },
+    {
+      "rank": 65,
+      "name": "본셉 레티놀 500 IU 세럼 30 ml",
+      "price": 5000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1055167",
+      "rating": 4.8,
+      "reviews": "8,891",
+      "purchase": "구매 7.5만+",
+      "viewers": null,
+      "badges": [
+        "SNS 핫템",
+        "급상승"
+      ],
+      "rising": true,
+      "flags": [
+        "택배배송",
+        "매장픽업",
+        "오늘배송"
+      ],
+      "image": "https://cdn.daisomall.co.kr/file/PD/20251216/0lOXklS1nx5HxNuMya731055167_00_000lOXklS1nx5HxNuMya73.jpg"
+    },
+    {
+      "rank": 66,
+      "name": "에탄올 청소포 50매입",
+      "price": 2000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1050173",
+      "rating": 4.8,
+      "reviews": "5,260",
+      "purchase": "구매 8.8만+",
+      "viewers": null,
+      "badges": [
+        "급상승"
+      ],
+      "rising": true,
+      "flags": [
+        "택배배송",
+        "매장픽업",
+        "오늘배송"
+      ],
+      "image": "https://cdn.daisomall.co.kr/file/PD/20260625/cy709IGjr5fyopdvdTBt1050173_00_00cy709IGjr5fyopdvdTBt.jpg"
     },
     {
       "rank": 67,
+      "name": "[신상 토너 1위] 후시덤 흔적리페어 크림 토너 200 ml",
+      "price": 5000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1087774",
+      "rating": 4.8,
+      "reviews": "558",
+      "purchase": "구매 6.8천+",
+      "viewers": "134명 보는 중",
+      "badges": [
+        "2026 ROOKIE",
+        "급상승"
+      ],
+      "rising": true,
+      "flags": [
+        "택배배송",
+        "오늘배송"
+      ],
+      "image": "https://cdn.daisomall.co.kr/file/PD/20260923/o6OlsEWx3kD3sVewDWD11087774_00_01o6OlsEWx3kD3sVewDWD1.jpg"
+    },
+    {
+      "rank": 68,
+      "name": "[광채물먹]퍼피 광채쿠션 워터퍼프",
+      "price": 1000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1066900",
+      "rating": 4.8,
+      "reviews": "8,080",
+      "purchase": "구매 19만+",
+      "viewers": "78명 보는 중",
+      "badges": [
+        "급상승"
+      ],
+      "rising": true,
+      "flags": [
+        "택배배송",
+        "매장픽업",
+        "오늘배송"
+      ],
+      "image": "https://cdn.daisomall.co.kr/file/PD/20251231/ojMS2FqMYgJyAvgrYVeJ1066900_00_00ojMS2FqMYgJyAvgrYVeJ.jpg"
+    },
+    {
+      "rank": 69,
+      "name": "브러시＆퍼프 클리너 250 ml",
+      "price": 2000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1001270",
+      "rating": 4.8,
+      "reviews": "5,567",
+      "purchase": "구매 4.4만+",
+      "viewers": null,
+      "badges": [
+        "SNS 핫템",
+        "급상승"
+      ],
+      "rising": true,
+      "flags": [
+        "택배배송",
+        "매장픽업",
+        "오늘배송"
+      ],
+      "image": "https://cdn.daisomall.co.kr/file/PD/20260416/xxBzqs0eLtvCkzl24KiC1001270_00_00xxBzqs0eLtvCkzl24KiC.jpg"
+    },
+    {
+      "rank": 70,
+      "name": "자우버 알콜 스왑 100매입",
+      "price": 2000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1031967",
+      "rating": 4.9,
+      "reviews": "9,999+",
+      "purchase": "구매 6.3만+",
+      "viewers": null,
+      "badges": [
+        "급상승"
+      ],
+      "rising": true,
+      "flags": [
+        "택배배송",
+        "매장픽업",
+        "오늘배송"
+      ],
+      "image": "https://cdn.daisomall.co.kr/file/PD/20260402/vRP0ysvuBMA9hhevVXZL1031967_00_00vRP0ysvuBMA9hhevVXZL.jpg"
+    },
+    {
+      "rank": 71,
+      "name": "존슨즈 베이비 오일 200 ml",
+      "price": 5000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1038892",
+      "rating": 4.8,
+      "reviews": "1,769",
+      "purchase": "구매 1만+",
+      "viewers": "61명 보는 중",
+      "badges": [
+        "급상승"
+      ],
+      "rising": true,
+      "flags": [
+        "택배배송",
+        "매장픽업"
+      ],
+      "image": "https://cdn.daisomall.co.kr/file/PD/20250904/ZX78s5GdJvHddQkeLrgW1038892_00_01ZX78s5GdJvHddQkeLrgW.png"
+    },
+    {
+      "rank": 72,
+      "name": "[개수 UP] 테이크아웃 종이컵 380 ml 120개입",
+      "price": 5000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1072677",
+      "rating": 4.9,
+      "reviews": "1,739",
+      "purchase": "구매 2.7만+",
+      "viewers": null,
+      "badges": [
+        "국민득템",
+        "급상승"
+      ],
+      "rising": true,
+      "flags": [
+        "택배배송",
+        "매장픽업"
+      ],
+      "image": "https://cdn.daisomall.co.kr/file/PD/20251217/6v1CoU6JX9ilFOziNqd01072677_00_006v1CoU6JX9ilFOziNqd0.jpg"
+    },
+    {
+      "rank": 73,
       "name": "[기미타겟]메디필 멜라논엑스 기미크림 30 ml",
       "price": 5000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1068858",
       "rating": 4.7,
-      "reviews": "6,441",
+      "reviews": "6,451",
       "purchase": "구매 9.1만+",
-      "viewers": "61명 보는 중",
+      "viewers": null,
       "badges": [
         "SNS 핫템",
         "급상승"
@@ -1341,14 +1474,34 @@
       "image": "https://cdn.daisomall.co.kr/file/PD/20260721/B4F2mxOApDdehVn5siak1068858_00_00B4F2mxOApDdehVn5siak.jpg"
     },
     {
-      "rank": 68,
-      "name": "홈스타맥스 싱크대 배수관 클리너",
+      "rank": 74,
+      "name": "NEW 맘스크린 위생백 중형 125매입",
+      "price": 1000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1073111",
+      "rating": 4.9,
+      "reviews": "1,629",
+      "purchase": "구매 1만+",
+      "viewers": null,
+      "badges": [
+        "천원의 행복",
+        "급상승"
+      ],
+      "rising": true,
+      "flags": [
+        "택배배송",
+        "오늘배송"
+      ],
+      "image": "https://cdn.daisomall.co.kr/file/PD/20260324/J5UHo4BaeR0kHQ6jG1Y81073111_00_00J5UHo4BaeR0kHQ6jG1Y8.jpg"
+    },
+    {
+      "rank": 75,
+      "name": "일회용 부직포 행주 24X30cm 100매입",
       "price": 5000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1032042",
-      "rating": 4.8,
-      "reviews": "2,614",
-      "purchase": "구매 3.1만+",
-      "viewers": "53명 보는 중",
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1030672",
+      "rating": 4.9,
+      "reviews": "1,288",
+      "purchase": "구매 2.3만+",
+      "viewers": null,
       "badges": [
         "급상승"
       ],
@@ -1358,54 +1511,75 @@
         "매장픽업",
         "오늘배송"
       ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20260810/uPuyrRC1mEVjPpiiBY1m1032042_00_00uPuyrRC1mEVjPpiiBY1m.jpg"
+      "image": "https://cdn.daisomall.co.kr/file/PD/20240125/wEwvYU8hDTyznZBVNPay1030672_00_00wEwvYU8hDTyznZBVNPay.jpg"
     },
     {
-      "rank": 69,
-      "name": "[신상 트리트먼트팩 1위] 정직한실험실 엑스퍼트 너리싱 헤어마스크 250 ml",
+      "rank": 76,
+      "name": "신년양 부적 발매트 70 X 45 cm",
       "price": 5000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1076110",
-      "rating": 4.8,
-      "reviews": "4,838",
-      "purchase": "구매 5.3만+",
-      "viewers": "115명 보는 중",
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1088351",
+      "rating": 5.0,
+      "reviews": "7",
+      "purchase": null,
+      "viewers": "281명 보는 중",
       "badges": [
-        "2026 ROOKIE",
+        "급상승"
+      ],
+      "rising": true,
+      "flags": [
+        "택배배송"
+      ],
+      "image": "https://cdn.daisomall.co.kr/file/CMS/20261224/1088351_00_003Ltpbu74uviWiNJcwKug.jpg"
+    },
+    {
+      "rank": 77,
+      "name": "[100만개 판매] 네오플램 TPE 핸들 스테인리스 주방 가위",
+      "price": 3000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1051097",
+      "rating": 4.8,
+      "reviews": "6,531",
+      "purchase": "구매 7.4만+",
+      "viewers": "68명 보는 중",
+      "badges": [
         "급상승"
       ],
       "rising": true,
       "flags": [
         "택배배송",
+        "매장픽업",
         "오늘배송"
       ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20260421/HehzRtIoWpVaEyJr66gn1076110_00_00HehzRtIoWpVaEyJr66gn.jpg"
+      "image": "https://cdn.daisomall.co.kr/file/PD/20240530/wg13lxV4KpMXsRcWbvWF1051097_00_00wg13lxV4KpMXsRcWbvWF.jpg"
     },
     {
-      "rank": 70,
-      "name": "여행용 이너백 파우치",
+      "rank": 78,
+      "name": "홈스타 뿌리는 곰팡이 싹 500 ml",
       "price": 3000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1047363",
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1014010",
       "rating": 4.8,
-      "reviews": "3,433",
-      "purchase": "구매 2.8만+",
-      "viewers": "179명 보는 중",
-      "badges": [],
-      "rising": false,
+      "reviews": "6,522",
+      "purchase": "구매 6만+",
+      "viewers": null,
+      "badges": [
+        "급상승"
+      ],
+      "rising": true,
       "flags": [
         "택배배송",
+        "매장픽업",
         "오늘배송"
       ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20240726/EumlgrXtyApsXtMjJoDH1047363_00_00EumlgrXtyApsXtMjJoDH.jpg"
+      "image": "https://cdn.daisomall.co.kr/file/PD/20260714/rhFCzoCwapZ6hj3jOoFM1014010_00_00rhFCzoCwapZ6hj3jOoFM.jpg"
     },
     {
-      "rank": 71,
+      "rank": 79,
       "name": "삼진제약 베러핏 고단백 저당쉐이크 커피맛",
       "price": 1000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=031386203",
       "rating": 4.6,
-      "reviews": "2,187",
-      "purchase": "구매 8.7만+",
-      "viewers": "55명 보는 중",
+      "reviews": "2,202",
+      "purchase": "구매 8.8만+",
+      "viewers": "159명 보는 중",
       "badges": [
         "급상승"
       ],
@@ -1417,14 +1591,74 @@
       "image": "https://cdn.daisomall.co.kr/file/PD/20261027/fuuXFBiF5JL3ijm8o0M2031386203_00_00fuuXFBiF5JL3ijm8o0M2.jpg"
     },
     {
-      "rank": 72,
+      "rank": 80,
+      "name": "후시덤 흔적 리페어 나이아신 15 스팟 크림 20 ml",
+      "price": 3000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1087777",
+      "rating": 4.8,
+      "reviews": "1,136",
+      "purchase": "구매 1.5만+",
+      "viewers": "144명 보는 중",
+      "badges": [
+        "급상승"
+      ],
+      "rising": true,
+      "flags": [
+        "택배배송",
+        "오늘배송"
+      ],
+      "image": "https://cdn.daisomall.co.kr/file/PD/20260923/dsnXOAQDJOdBz8Hqy81a1087777_00_01dsnXOAQDJOdBz8Hqy81a.jpg"
+    },
+    {
+      "rank": 81,
+      "name": "VT 리들샷 500 페이셜 부스팅 퍼스트 앰플 2 ml*8개입",
+      "price": 5000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1057357",
+      "rating": 4.8,
+      "reviews": "6,433",
+      "purchase": "구매 6만+",
+      "viewers": null,
+      "badges": [
+        "급상승"
+      ],
+      "rising": true,
+      "flags": [
+        "택배배송",
+        "매장픽업",
+        "오늘배송"
+      ],
+      "image": "https://cdn.daisomall.co.kr/file/PD/20260903/enudAwqph38oKmPNOHcz1057357_00_01enudAwqph38oKmPNOHcz.jpg"
+    },
+    {
+      "rank": 82,
+      "name": "오뚜기 맛있는 공깃밥 200 g",
+      "price": 1000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=104515136",
+      "rating": 4.9,
+      "reviews": "3,442",
+      "purchase": "구매 9.3만+",
+      "viewers": null,
+      "badges": [
+        "천원의 행복",
+        "급상승"
+      ],
+      "rising": true,
+      "flags": [
+        "택배배송",
+        "매장픽업",
+        "오늘배송"
+      ],
+      "image": "https://cdn.daisomall.co.kr/file/PD/20260623/A2LzsFPYOWIJI7z7bnPF104515136_00_00A2LzsFPYOWIJI7z7bnPF.jpg"
+    },
+    {
+      "rank": 83,
       "name": "다용도 물티슈케이스",
       "price": 2000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1029927",
       "rating": 4.8,
-      "reviews": "7,105",
+      "reviews": "7,120",
       "purchase": "구매 6.4만+",
-      "viewers": "70명 보는 중",
+      "viewers": "83명 보는 중",
       "badges": [
         "국민득템",
         "급상승"
@@ -1438,164 +1672,14 @@
       "image": "https://cdn.daisomall.co.kr/file/PD/20240708/yFlti6wW9tSua109Z5dB1029927_00_04yFlti6wW9tSua109Z5dB.jpg"
     },
     {
-      "rank": 73,
-      "name": "[이지혜 PICK] 그레인온 카무트 브랜드 밀 효소 초당옥수수맛 20포 20일분",
-      "price": 5000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=994307093",
-      "rating": null,
-      "reviews": null,
-      "purchase": null,
-      "viewers": "69명 보는 중",
-      "badges": [
-        "급상승"
-      ],
-      "rising": true,
-      "flags": [
-        "택배배송",
-        "오늘배송"
-      ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20261223/HjgJ1iuzKKWNxPz5mWJW994307093_00_00HjgJ1iuzKKWNxPz5mWJW.jpg"
-    },
-    {
-      "rank": 74,
-      "name": "리쥬제프 장벽 집중케어 프로겔 25 ml",
-      "price": 5000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1091876",
-      "rating": 5.0,
-      "reviews": "1",
-      "purchase": null,
-      "viewers": "96명 보는 중",
-      "badges": [
-        "급상승"
-      ],
-      "rising": true,
-      "flags": [
-        "택배배송",
-        "오늘배송"
-      ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20261221/z2jlWfwBaewQUS2iV1VA1091876_00_01z2jlWfwBaewQUS2iV1VA.png"
-    },
-    {
-      "rank": 75,
-      "name": "신년양 인형 도어벨 달",
-      "price": 2000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1091120",
-      "rating": 5.0,
-      "reviews": "2",
-      "purchase": null,
-      "viewers": "329명 보는 중",
-      "badges": [
-        "급상승"
-      ],
-      "rising": true,
-      "flags": [
-        "택배배송"
-      ],
-      "image": "https://cdn.daisomall.co.kr/file/CMS/20261222/1091120_00_02OEFHEAih94T9LzYbVhpY.jpg"
-    },
-    {
-      "rank": 76,
-      "name": "삼진제약 베러핏 고단백 저당쉐이크 쑥맛",
-      "price": 1000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=031386197",
-      "rating": 4.7,
-      "reviews": "1,829",
-      "purchase": "구매 5.7만+",
-      "viewers": "54명 보는 중",
-      "badges": [],
-      "rising": false,
-      "flags": [
-        "택배배송",
-        "오늘배송"
-      ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20261113/3sElFqbJcOGdA0fyWes1031386197_00_003sElFqbJcOGdA0fyWes1.jpg"
-    },
-    {
-      "rank": 77,
-      "name": "마데카21 멜라 프로 나이아신 크림 미스트 200 ml",
-      "price": 5000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1087778",
-      "rating": null,
-      "reviews": null,
-      "purchase": null,
-      "viewers": "133명 보는 중",
-      "badges": [
-        "급상승"
-      ],
-      "rising": true,
-      "flags": [
-        "택배배송",
-        "오늘배송"
-      ],
-      "image": "https://cdn.daisomall.co.kr/file/CMS/20261218/1087778_00_025T1yxsqre9f1aw4Mchso.png"
-    },
-    {
-      "rank": 78,
-      "name": "니트릴 장갑 120매 M 블랙",
-      "price": 5000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1073293",
-      "rating": 4.9,
-      "reviews": "1,022",
-      "purchase": "구매 1.9만+",
-      "viewers": null,
-      "badges": [
-        "국민득템",
-        "급상승"
-      ],
-      "rising": true,
-      "flags": [
-        "택배배송",
-        "오늘배송"
-      ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20260206/HAMmegSHGZ4DI3i2VCCY1073293_00_00HAMmegSHGZ4DI3i2VCCY.jpg"
-    },
-    {
-      "rank": 79,
-      "name": "신년양 날개 핀뱃지 2개입 화이트",
-      "price": 1000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1088339",
-      "rating": 5.0,
-      "reviews": "11",
-      "purchase": null,
-      "viewers": "267명 보는 중",
-      "badges": [
-        "급상승"
-      ],
-      "rising": true,
-      "flags": [
-        "택배배송"
-      ],
-      "image": "https://cdn.daisomall.co.kr/file/CMS/20261223/1088339_00_00nfMaqYsCssD5nqhobakx.jpg"
-    },
-    {
-      "rank": 80,
-      "name": "[100만개 판매] 네오플램 TPE 핸들 스테인리스 주방 가위",
+      "rank": 84,
+      "name": "[피부결케어]VT 리들샷 100 페이셜 부스팅 퍼스트 앰플 2 ml*6개입",
       "price": 3000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1051097",
-      "rating": 4.8,
-      "reviews": "6,508",
-      "purchase": "구매 7.4만+",
-      "viewers": "79명 보는 중",
-      "badges": [
-        "급상승"
-      ],
-      "rising": true,
-      "flags": [
-        "택배배송",
-        "매장픽업",
-        "오늘배송"
-      ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20240530/wg13lxV4KpMXsRcWbvWF1051097_00_00wg13lxV4KpMXsRcWbvWF.jpg"
-    },
-    {
-      "rank": 81,
-      "name": "자우버 알콜 스왑 100매입",
-      "price": 2000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1031967",
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1049275",
       "rating": 4.9,
       "reviews": "9,999+",
-      "purchase": "구매 6.2만+",
-      "viewers": "53명 보는 중",
+      "purchase": "구매 12만+",
+      "viewers": "57명 보는 중",
       "badges": [
         "급상승"
       ],
@@ -1605,10 +1689,28 @@
         "매장픽업",
         "오늘배송"
       ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20260402/vRP0ysvuBMA9hhevVXZL1031967_00_00vRP0ysvuBMA9hhevVXZL.jpg"
+      "image": "https://cdn.daisomall.co.kr/file/PD/20251226/0XsdymYj3PJyHpuxNOsm1049275_00_010XsdymYj3PJyHpuxNOsm.jpg"
     },
     {
-      "rank": 82,
+      "rank": 85,
+      "name": "신년양 패브릭 북커버 신국판",
+      "price": 2000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1088344",
+      "rating": 4.9,
+      "reviews": "15",
+      "purchase": null,
+      "viewers": "573명 보는 중",
+      "badges": [
+        "급상승"
+      ],
+      "rising": true,
+      "flags": [
+        "택배배송"
+      ],
+      "image": "https://cdn.daisomall.co.kr/file/CMS/20261222/1088344_00_006KSzo6PISQJCK2zKgO85.jpg"
+    },
+    {
+      "rank": 86,
       "name": "2080 닥터크리닉 치석 치약 120 g",
       "price": 2000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1044427",
@@ -1627,35 +1729,51 @@
       "image": "https://cdn.daisomall.co.kr/file/PD/20260402/jCXYE4sYvykZSgtw7Ywr1044427_00_00jCXYE4sYvykZSgtw7Ywr.jpg"
     },
     {
-      "rank": 83,
-      "name": "[열탕 소독] 슬라이드 실리콘 지퍼백 1 L",
-      "price": 2000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1072429",
-      "rating": 4.8,
-      "reviews": "538",
-      "purchase": "구매 1만+",
-      "viewers": "134명 보는 중",
-      "badges": [
-        "생활꿀템",
-        "급상승"
-      ],
-      "rising": true,
-      "flags": [
-        "택배배송",
-        "매장픽업",
-        "오늘배송"
-      ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20260804/VgGOiylC8xg7EGvcmaXJ1072429_00_01VgGOiylC8xg7EGvcmaXJ.jpg"
-    },
-    {
-      "rank": 84,
-      "name": "신년양 핫팩 파우치",
-      "price": 1000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1084807",
-      "rating": 4.8,
-      "reviews": "6",
+      "rank": 87,
+      "name": "여행용 확장형 접이식 토트백",
+      "price": 5000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1077586",
+      "rating": 5.0,
+      "reviews": "11",
       "purchase": null,
-      "viewers": "474명 보는 중",
+      "viewers": "150명 보는 중",
+      "badges": [
+        "급상승"
+      ],
+      "rising": true,
+      "flags": [
+        "택배배송"
+      ],
+      "image": "https://cdn.daisomall.co.kr/file/CMS/20261216/1077586_00_009izvIXho31CcoZ8QMmQ3.jpg"
+    },
+    {
+      "rank": 88,
+      "name": "그레이 화이트 퍼즐 매트 30 X 30 cm 10개입",
+      "price": 5000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1042897",
+      "rating": 4.8,
+      "reviews": "733",
+      "purchase": "구매 1.4만+",
+      "viewers": null,
+      "badges": [
+        "급상승"
+      ],
+      "rising": true,
+      "flags": [
+        "택배배송",
+        "매장픽업"
+      ],
+      "image": "https://cdn.daisomall.co.kr/file/PD/20240409/KvnxGpSGzw4FTo5N1ho51042897_00_00KvnxGpSGzw4FTo5N1ho5.jpg"
+    },
+    {
+      "rank": 89,
+      "name": "삼진제약 베러핏 고단백 저당쉐이크 쑥맛",
+      "price": 1000,
+      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=031386197",
+      "rating": 4.7,
+      "reviews": "1,840",
+      "purchase": "구매 5.7만+",
+      "viewers": "62명 보는 중",
       "badges": [
         "급상승"
       ],
@@ -1664,15 +1782,15 @@
         "택배배송",
         "오늘배송"
       ],
-      "image": "https://cdn.daisomall.co.kr/file/PM/20261222/oDESu3hoI1NskbUgXVyr1084807_00_00oDESu3hoI1NskbUgXVyr.jpg"
+      "image": "https://cdn.daisomall.co.kr/file/PD/20261113/3sElFqbJcOGdA0fyWes1031386197_00_003sElFqbJcOGdA0fyWes1.jpg"
     },
     {
-      "rank": 85,
+      "rank": 90,
       "name": "잘 풀리는집 3겹 두루마리 화장지 12롤",
       "price": 5000,
       "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=60743",
       "rating": 4.8,
-      "reviews": "4,405",
+      "reviews": "4,414",
       "purchase": "구매 3만+",
       "viewers": null,
       "badges": [
@@ -1684,103 +1802,6 @@
         "매장픽업"
       ],
       "image": "https://cdn.daisomall.co.kr/file/PD/20260402/Xz57wvR7Yw0Q9SL6NOkN60743_00_00Xz57wvR7Yw0Q9SL6NOkN.jpg"
-    },
-    {
-      "rank": 86,
-      "name": "홈스타 뿌리는 곰팡이 싹 500 ml",
-      "price": 3000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1014010",
-      "rating": 4.8,
-      "reviews": "6,499",
-      "purchase": "구매 5.9만+",
-      "viewers": "64명 보는 중",
-      "badges": [
-        "급상승"
-      ],
-      "rising": true,
-      "flags": [
-        "택배배송",
-        "매장픽업",
-        "오늘배송"
-      ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20260714/rhFCzoCwapZ6hj3jOoFM1014010_00_00rhFCzoCwapZ6hj3jOoFM.jpg"
-    },
-    {
-      "rank": 87,
-      "name": "파티온 멜라제로 퍼스트스텝 기미 앰플 30 ml",
-      "price": 5000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1088395",
-      "rating": 5.0,
-      "reviews": "1",
-      "purchase": null,
-      "viewers": "76명 보는 중",
-      "badges": [
-        "급상승"
-      ],
-      "rising": true,
-      "flags": [
-        "택배배송",
-        "오늘배송"
-      ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20261211/bcBOYOLmwJaLAaU9KTig1088395_00_02bcBOYOLmwJaLAaU9KTig.jpg"
-    },
-    {
-      "rank": 88,
-      "name": "일소 모공매실 세범소프트너 60 g",
-      "price": 5000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1087753",
-      "rating": 4.8,
-      "reviews": "70",
-      "purchase": null,
-      "viewers": "267명 보는 중",
-      "badges": [
-        "급상승"
-      ],
-      "rising": true,
-      "flags": [
-        "택배배송",
-        "오늘배송"
-      ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20261105/zdHUSFXzym3kCJQNd9ZL1087753_00_01zdHUSFXzym3kCJQNd9ZL.jpg"
-    },
-    {
-      "rank": 89,
-      "name": "네오플램 뚜껑형 내열유리 계량 저장용기 500 ml",
-      "price": 3000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1077376",
-      "rating": 4.8,
-      "reviews": "1,655",
-      "purchase": "구매 1.6만+",
-      "viewers": "152명 보는 중",
-      "badges": [
-        "급상승"
-      ],
-      "rising": true,
-      "flags": [
-        "택배배송",
-        "매장픽업"
-      ],
-      "image": "https://cdn.daisomall.co.kr/file/PD/20260720/DfJj1EVeCKATD7fytKxU1077376_00_00DfJj1EVeCKATD7fytKxU.jpg"
-    },
-    {
-      "rank": 90,
-      "name": "뽑아쓰는 키친타월 150매입",
-      "price": 1000,
-      "url": "https://www.daisomall.co.kr/pd/pdr/SCR_PDR_0001?pdNo=1060065",
-      "rating": 4.9,
-      "reviews": "6,622",
-      "purchase": "구매 19만+",
-      "viewers": null,
-      "badges": [
-        "급상승"
-      ],
-      "rising": true,
-      "flags": [
-        "택배배송",
-        "매장픽업",
-        "오늘배송"
-      ],
-      "image": "https://cdn.daisomall.co.kr/file/CMS/20261119/1060065_00_00HnplTFt2uoqBhtHvPt7r.jpg"
     }
   ]
 }
