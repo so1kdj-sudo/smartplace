@@ -1972,3 +1972,25 @@ body[data-accent="daiso"] .rank-badge.is-top {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
+
+/* Dec 30: dual event banners on Buzz (SEOULCon + Kiehl's) */
+.buzz-banners .banner-pair {
+  display: grid;
+  gap: 10px;
+}
+
+@media (min-width: 880px) {
+  .buzz-banners .banner-pair {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .buzz-banners .banner-pair .card {
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+  }
+
+  .buzz-banners .banner-pair .banner-link {
+    margin-top: 4px;
+  }
+}
