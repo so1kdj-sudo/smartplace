@@ -1994,3 +1994,14 @@ body[data-accent="daiso"] .rank-badge.is-top {
     margin-top: 4px;
   }
 }
+
+/* Dec 30: Harry Potter confirmed-brand table on Buzz + two-card product grid on the Kiehl's guide */
+@media (min-width: 640px) {
+  .hp-brands td.cell-main {
+    width: 118px;
+  }
+
+  .product-grid-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
