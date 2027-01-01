@@ -26,7 +26,13 @@
   </url>
   <url>
     <loc>https://olivrank.com/guides.html</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://olivrank.com/guide-daiso-foreign-shoppers-data.html</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
