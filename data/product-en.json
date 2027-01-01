@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T07:45:59+09:00",
+  "updated_at": "2027-01-02T07:58:08+09:00",
   "brands": {
     "VDL": "VDL",
     "구달": "Goodal",
@@ -230,7 +230,11 @@
     "포뷰트": "Forbeaut",
     "휩드": "WHIPPED",
     "드리미": "Dreame",
-    "파티온": "Patio"
+    "파티온": "Patio",
+    "루나": "LUNA",
+    "아토팜": "ATOPALM",
+    "약손명가": "Yaksonmyeongga",
+    "폴라초이스": "Paula's Choice"
   },
   "oliveyoung": {
     "[1+1+1/1등 선크림/화잘먹] 구달 맑은 어성초 진정 수분 선크림 40ml*3개입 트리플 기획": "[1+1+1 / No. 1 Sunscreen / Makeup Grip] Goodal Clear Heartleaf Calming Moisture Sunscreen 40ml x 3 Triple Set",
@@ -792,7 +796,28 @@
     "아비브 어성초 흔적 에센스 패드 클리어터치 70매 리필기획 (+70매 리필)": "Abib Heartleaf Trace Essence Pad Clear Touch 70 Sheets Refill Set (+70 Sheets Refill)",
     "에스트라 에이시카365 수딩 리페어 마스크 pH4.5 5매입": "AESTURA A-Cica 365 Soothing Repair Mask pH4.5, 5 Sheets",
     "파티온 노스카나인 트러블 세럼 50ml 리필 기획 (+리필40ml+크림10ml)": "Patio No-Scar Nine Trouble Serum 50ml Refill Set (+ Refill 40ml + Cream 10ml)",
-    "헤라 UV프로텍터 부스팅 베이스 35ml": "HERA UV Protector Boosting Base 35ml"
+    "헤라 UV프로텍터 부스팅 베이스 35ml": "HERA UV Protector Boosting Base 35ml",
+    "[1+1] 토리든 패드 다이브인/밸런스풀 리필기획 2종 택 1(수분/진정)": "[1+1] Torriden Dive-In / Balanceful Pad Refill Set, Choose 1 of 2 (Hydrating / Soothing)",
+    "[1등품절템/웜쿨대통합] 프레시안 에그라이크 크림 블러쉬": "[No. 1 Sold-Out Item / Warm & Cool All-in-One] freshian Egg-like Cream Blush",
+    "[1월 올영픽/10매/5종] 아비브 약산성 pH 시트 마스크 핏 10매 (어성초/부활초/아쿠아/글루타치온좀/허니)": "[January Olive Young Pick / 10 Sheets / 5 Types] Abib Mild Acidic pH Sheet Mask Fit, 10 Sheets (Heartleaf / Resurrection Plant / Aqua / Glutathiosome / Honey)",
+    "[1월 올영픽] 유세린 하이알루론 아이크림 15ml 기획 (+진정장벽 마스크팩 1매+에피셀린 세럼 7ml)": "[January Olive Young Pick] Eucerin Hyaluron Eye Cream 15ml Set (+ Soothing Barrier Mask 1 Sheet + Epicellin Serum 7ml)",
+    "[1위 쿠션] 정샘물 에센셜 스킨 누더 쿠션 (본품+리필)": "[No. 1 Cushion] Jung Saem Mool Essential Skin Nuder Cushion (Full Size + Refill)",
+    "[3중 탄력밀도개선/입체 리프팅 효과]리쥬란 c-PDRN 부스터샷 겔마스크 5매": "[Triple Elasticity Density Improvement / 3D Lifting Effect] Rejuran c-PDRN Booster Shot Gel Mask, 5 Sheets",
+    "[NEW/신규컬러출시] 얼터너티브스테레오 무드 레이어 스틱 크레용 1.4g": "[NEW / New Colors] Alternative Stereo Mood Layer Stick Crayon 1.4g",
+    "[NEW단독컬러 출시] 헤라 센슈얼 누드 글로스 17 Colors 기획/단품": "[NEW Exclusive Colors] HERA Sensual Nude Gloss 17 Colors Set / Single",
+    "[국내1등/NEW 올리브그린 출시] 루나 롱래스팅 팁 컨실러 EX 21colors": "[No. 1 in Korea / NEW Olive Green] LUNA Long Lasting Tip Concealer EX, 21 Colors",
+    "[냉매쿨러] 브링그린 알로에 97% 수딩 젤쿨러기획 150ml 2입": "[Cooling Pack] Bring Green Aloe 97% Soothing Gel Cooler Set, 150ml, 2 Pack",
+    "[박지훈Pick] 메이크프렘 세이프 미 클렌징밀크 어워즈 한정기획 (리필200ml+PDRN밀크21ml+장벽폼30ml)": "[Park Ji-hoon's Pick] Make P:rem Safe Me Cleansing Milk Awards Limited Set (Refill 200ml + PDRN Milk 21ml + Barrier Foam 30ml)",
+    "[아이돌 대란템]아토팜 판테놀 크림 80ml 단품/기획 택1": "[Idol Hot Item] ATOPALM Panthenol Cream 80ml, Single / Set, Choose 1",
+    "[용량UP/총130ml] 달바 퍼플 톤업 선크림 65ml + 65ml 대용량 기획세트": "[More Volume / 130ml Total] d'Alba Purple Tone-Up Sunscreen 65ml + 65ml Large Set",
+    "[톤업 선베이스] 연작 스킨 퍼펙팅 글로우 프렙 베이스 30ml": "[Tone-Up Sun Base] YUNJAC Skin Perfecting Glow Prep Base 30ml",
+    "[파데프리/커버선쿠션]체이싱래빗 올어바웃 글로우 커버 선쿠션 15g (단품/핑거퍼프 증정기획)": "[Foundation-Free / Cover Sun Cushion] Chasing Rabbit All About Glow Cover Sun Cushion 15g (Single / Free Finger Puff Set)",
+    "[해리포터 에디션/NEW 기획] 홀리카홀리카 마이페이브 무드 아이 팔레트": "[Harry Potter Edition / NEW Set] Holika Holika My Fave Mood Eye Palette",
+    "[해리포터 에디션/NEW 젤테일] 홀리카홀리카 마이페이브 피스 젤테일": "[Harry Potter Edition / NEW Gel Tail] Holika Holika My Fave Piece Gel Tail",
+    "[해리포터 에디션/단 하루 특가] 홀리카홀리카 마이페이브 피스 컨실러/젤로베리2X": "[Harry Potter Edition / One-Day Special] Holika Holika My Fave Piece Concealer / Jello Berry 2X",
+    "[화잘먹/단독기획] 폴라초이스 바하 리퀴드 엑스폴리언트 118ml 기획 (+바하 리퀴드 30ml)": "[Makeup-Gripping / Exclusive Set] Paula's Choice BHA Liquid Exfoliant 118ml Set (+ BHA Liquid 30ml)",
+    "바이오더마 아토덤 울트라 크림 500ml 어워즈 한정기획 (+크림 200ml+핸드크림 50ml)": "Bioderma Atoderm Ultra Cream 500ml Awards Limited Set (+ Cream 200ml + Hand Cream 50ml)",
+    "약손명가 골기 프로그램 리프팅 밴드 기획(+브이핏패치2P+복부패치2P)": "Yaksonmyeongga Golgi Program Lifting Band Set (+ V-Fit Patch 2P + Abdomen Patch 2P)"
   },
   "daiso": {
     "2080 닥터크리닉 치석 치약 120 g": "2080 Dr. Clinic Tartar Toothpaste, 120 g",
@@ -1059,6 +1084,16 @@
     "태그 슬림브로우 펜슬 2호 애쉬브라운": "TAG Slim Brow Pencil, No. 2 Ash Brown",
     "후시덤 베리어 리페어 크림미스트 100 ml": "Hushiderm Barrier Repair Cream Mist, 100 ml",
     "후시덤 흔적 리페어 캡슐 크림 60 g": "Hushiderm Trace Repair Capsule Cream, 60 g",
-    "후시덤 흔적리페어 크림 토너 200 ml": "Hushiderm Trace Repair Cream Toner, 200 ml"
+    "후시덤 흔적리페어 크림 토너 200 ml": "Hushiderm Trace Repair Cream Toner, 200 ml",
+    "5핀 도시형 스파이크 아이젠": "5-Pin Urban Spike Crampons",
+    "VT 리들샷 페이셜 리페어 EGF 에센스 2 ml X 6개입": "VT Reedle Shot Facial Repair EGF Essence, 2 ml x 6 Pack",
+    "[#2 피치]꽁래쉬 노글루 속눈썹": "[#2 Peach] KKong Lash No-Glue False Eyelashes",
+    "방석형 핫팩": "Cushion-Type Hot Pack",
+    "숨 미용 티슈 280매입": "SOOM Beauty Tissue, 280 Sheets",
+    "스티커 보관 케이스 대형": "Sticker Storage Case, Large",
+    "에이솔루션 어성초 칼라민 진정콕 스팟 10 ml": "A-Solution Heartleaf Calamine Soothing Spot 10 ml",
+    "종이 호일 30cmX33m": "Paper Foil, 30 cm x 33 m",
+    "줌 바이 정샘물 광프렙 부스터 30 ml": "JSM by Jung Saem Mool Glow Prep Booster, 30 ml",
+    "포켓 티슈 10매 X 6개입": "Pocket Tissue, 10 Sheets x 6 Pack"
   }
 }
